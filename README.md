@@ -4,7 +4,7 @@
 
 <p align="center">Keyboard configurator for VIA keyboards · Програма для налаштування клавіатур · Программа для настройки клавиатур</p>
 
-<p align="center"><a href="https://t.me/softerkeysbot"><b>⬇ Download in Telegram: @softerkeysbot</b></a> · <a href="https://t.me/SofterKeys"><b>✈ Telegram: t.me/SofterKeys</b></a></p>
+<p align="center"><a href="https://t.me/softerkeysbot"><b>⬇ Download in Telegram: @softerkeysbot</b></a> · <a href="https://t.me/+wEOKl1r71ys0NDdi"><b>✈ Telegram: t.me/+wEOKl1r71ys0NDdi</b></a></p>
 
 ---
 
