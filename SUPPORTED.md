@@ -1,10 +1,11 @@
 # Какие клавиатуры поддерживает SofterKeys
 
-Обновлено: 2026-11-27 · всего моделей в списке: **2063**.
+Обновлено: 2026-12-29 · всего моделей в списке: **4301**.
 
 - **Любая клавиатура с прошивкой Vial** — схема читается из самой клавиатуры, в списке их нет, потому что подходят все.
 - **Клавиатуры из базы VIA** (ниже) — программа сама скачивает схему, ничего искать не нужно.
 - **Встроенные** — работают даже без интернета.
+- **QMK** (отметка 🔧) — схема есть, но на клавиатуре должна стоять прошивка с поддержкой VIA.
 - **Любая клавиатура** (Logitech, Razer, AULA, ноутбучная…) — работают «Тест клавиш», «Переназначение», «Игры» и «Активность» (Windows).
 
 ⚡ — аналоговые клавиши (магнитные Hall effect или электроёмкостные EC): в разделе «Функции клавиатуры» есть точка срабатывания / Rapid Trigger. ✚ — есть свои функции производителя.
@@ -12,8 +13,112 @@
 ## Встроенные
 
 - CIDOO QK75 `36b0:30cc`
+- Akko 5075 `fffe:000b`
+- Akko 5075B VIA `342d:e4d7`
+- Akko 5075B VIA (ISO) `342d:e4f6`
+- Akko 5087 `fffe:000c`
+- Akko Gem 01 `342d:e4e3`
+- Akko Gem 02 `342d:e4dd`
+- Akko Mineral 01 `342d:e4e1`
+- Akko Mineral 02 `342d:e4db`
+- Akko MOD007 V3 `fffe:000f`
+- Akko MU02 (ISO) `342d:e4cc`
+- Akko YU01 `342d:e48b`
 - Attack Shark × Ajazz AKS068 `320f:5055`
+- CIDOO ABM066 `320f:5055`
+- CIDOO ABM066 `320f:5088`
+- CIDOO ABM081 Stellar `320f:5055`
+- CIDOO ABM098 `320f:5055`
+- CIDOO ABM098 `320f:5088`
+- CIDOO Nebula `320f:5055`
+- CIDOO Nebula `320f:5088`
+- CIDOO QK100 `36b0:3123`
+- CIDOO QK104 Pro `36b0:3122`
+- CIDOO QK21 `36b0:3146`
+- CIDOO QK61 `36b0:3035`
+- CIDOO QK87 `36b0:3121`
+- CIDOO QK98 `36b0:3148`
+- CIDOO V21 `320f:5055`
+- CIDOO V21 `320f:5088`
+- CIDOO V33 `28e9:3007`
+- CIDOO V65 PRO `320f:5055`
+- CIDOO V65 V2 `320f:5055`
+- CIDOO V65 V3 `320f:5055`
+- CIDOO V65 V3 `320f:5088`
+- CIDOO V68 `320f:5088`
+- CIDOO V75 `320f:5055`
+- CIDOO V75 `320f:5088`
+- CIDOO V75 Plus `320f:5055`
+- CIDOO V75 Plus `320f:5088`
+- CIDOO V75 Pro `320f:5055`
+- CIDOO V75 Pro `320f:5088`
+- CIDOO V87 `320f:5055`
+- CIDOO V87 `320f:5088`
+- CIDOO V98 `28e9:3004`
+- Epomaker Alice (набор DIY) `0086:0508`
+- Epomaker Alice40 `36b0:3128`
+- Epomaker Alice66 `36b0:300a`
+- Epomaker bamboo75 `36b0:313d`
+- Epomaker Carbon60 `342d:e4d1`
+- Epomaker CYPHER 21 `342d:e505`
+- Epomaker EK21 `36b0:3066`
+- Epomaker G84 `36b0:3075`
+- Epomaker Galaxy68 `36b0:306a`
+- Epomaker Galaxy100 (до октября 2025) `342d:e489`
+- Epomaker Galaxy100 KR `36b0:30c6`
+- Epomaker Galaxy100 Lite `36b0:3055`
+- Epomaker Galaxy100 Lite KR `36b0:30df`
+- Epomaker Galaxy100 Lite RU `36b0:30e3`
+- Epomaker Galaxy100 `36b0:30d4`
+- Epomaker Galaxy65 `28e9:3165`
+- Epomaker Galaxy75 `36b0:3120`
+- Epomaker Hack59 `36b0:301e`
+- Epomaker Hack70 `36b0:3081`
+- Epomaker Luma100 `342d:e506`
+- Epomaker Luma40 `36b0:30c4`
+- Epomaker Luma84 `342d:e4d2`
+- Epomaker Mini Cat 69 `aa96:aa80`
+- NIZ N87 `0481:0002`
+- Epomaker P65 `36b0:3043`
+- Epomaker P87 `36b0:3026`
+- Epomaker QK108 `36b0:30af`
+- Epomaker QK81 `36b0:304a`
+- Epomaker RT82 `36b0:30a3`
+- Epomaker RT98 `36b0:30b9`
+- Skyloong GK87 `1ea7:6a87`
+- Epomaker Split65 `342d:e4c6`
+- Epomaker Split70 `342d:e491`
+- Epomaker TH26 `36b0:31ac`
+- Epomaker TH33 `36b0:30aa`
+- Epomaker TH40 `36b0:304e`
+- Epomaker TH85 `36b0:305b`
+- Epomaker Tide Alice `342d:e48a`
+- Epomaker Tide 49 `342d:e47a`
+- Epomaker TIDE 65 `342d:e463`
+- Epomaker TIDE 75 `342d:e471`
+- AULA F65 `258a:010c`
+- AULA F75 Ultra `fffe:00a9`
 - MCHOSE GX87 `fffe:006f`
+- MonsGeek M1 V5 `342d:e4c5`
+- MonsGeek M1 V5 (ISO) `342d:e4c2`
+- MonsGeek M1W `3555:3670`
+- MonsGeek M2 `fffe:0008`
+- MonsGeek M2 V5 `342d:e4d3`
+- MonsGeek M3 `fffe:0009`
+- MonsGeek M7 `fffe:0021`
+- NuPhy Air60 V2 `19f5:3255`
+- NuPhy Air75 V2 `19f5:3246`
+- NuPhy Air96 V2 `19f5:3266`
+- NuPhy Gem80 `19f5:3275`
+- NuPhy Halo65 V2 `19f5:3315`
+- NuPhy Halo75 V2 `19f5:32f5`
+- NuPhy Halo96 V2 `19f5:3302`
+- NuPhy Kick75 `19f5:32d5`
+- NuPhy Nos75 `19f5:3235`
+- Varmilo Minilo75 `19f5:3305`
+- Varmilo Minilo98 `19f5:3301`
+- Varmilo VA100 `19f5:3303`
+- Varmilo VA80 `19f5:3304`
 
 ## Аналоговые (магнитные и EC) — 53
 
@@ -50,9 +155,9 @@
 - EC Type-B `6369:6baa`
 - EC1-AT `6369:6bce`
 - Hybrid Blue Ridge `6369:6bd0`
+- Hybrid Enso-E `6369:6be8`
 - Hybrid Enso-E `6369:6bf4`
 - Hybrid Enso-E `6369:6bfb`
-- Hybrid Enso-E `6369:6be8`
 - Hybrid is0GR `6369:6bda`
 - Hybrid Kenban de GO! `6369:6bec`
 - Hybrid Little Man 40 `6369:6bea`
@@ -65,24 +170,28 @@
 - OGR FRL EC `6369:6bdd`
 - Raita EC `6369:6b83`
 - RF R1 8-9Xu `6369:6b8b`
-- Type-K EC `6369:6bb4`
 - Type-K EC `6369:6bcc`
+- Type-K EC `6369:6bb4`
 - Type-K EC `6369:6bf8`
 - Vero EC `6369:6bc1`
 - Virgo EC `6369:6bc0`
 
 ## Все по алфавиту
 
-### 0–9 и другие (28)
+### 0–9 и другие (49)
 
 - _33 Rev1 `7431:3301`
 - _33 Rev2 `7431:3302`
 - [1 x 4] + 1 Macropad `4152:4f46`
+- [null] ST110 r2 🔧 `feed:0000`
 - +84 Classic TKL `584c:84a2`
 - 0-Sixty by ven0mtr0n `7654:0060`
 - 0xCB 1337 `cb00:1337`
 - 0xCB Static `cb00:a455`
+- 108Key-TrackPoint 🔧 `1234:5678`
 - 10bleoledhub `7c88:7c99`
+- 18438880 Latin6rgb 🔧 `7c88:7c96`
+- 1up Keyboards Four Banger 🔧 `feed:2004`
 - 1up Slider8 ✚ `6f75:5611`
 - 1up_pi60_rgb_v2 `6f75:5612`
 - 1up60hse `6f75:6873`
@@ -90,9 +199,18 @@
 - 1up60rgb `6f75:7267`
 - 1upocarina ✚ `6f75:5607`
 - 21XX MX ✚ `6369:6be1`
+- 3-Key-Ecosystem 2key2 🔧 `1209:3304`
+- 3araht bandominedoni 🔧 `feed:f4b5`
+- 3araht chromatonemini 🔧 `feed:f4b4`
+- 3araht giabalanai 🔧 `feed:f4b0`
 - 3dortho14u `6662:3d14`
 - 3dp660 `676f:3660`
 - 3X3 Macro `6369:6be5`
+- 40 Percent Club Gherkin 🔧 `4025:6060`
+- 40 Percent Club Tomato 🔧 `4025:546f`
+- 40percent.club ut47 🔧 `4025:7574`
+- 40percentclub 4pack 🔧 `4025:0000`
+- 4sStylZ and others makers AEK64 🔧 `feed:6464`
 - 61Key by 0xC7 `e117:6161`
 - 65%_Y&R `aa96:aa88`
 - 67mk_E `a68c:d03e`
@@ -103,26 +221,51 @@
 - 7sKB `04d8:eb5f`
 - 7splus `04d8:eae7`
 - 7V Hotswap `7074:0014`
+- 80Retros GB40 `36b0:305e`
+- 87 TKL `1ea7:cd87`
+- 8bits4ever Amiga-1200 🔧 `feed:0000`
+- 8bits4ever MiSS-1200 🔧 `ffff:0000`
+- 8bits4ever MiSTress1200 🔧 `ffff:0000`
+- 8o7wer 30wer 🔧 `1234:5678`
+- 大橘子外设 (Large orange peripherals) Org60 🔧 `feed:6060`
+- 雷神K68 `320f:aa10`
 
-### A (104)
+### A (230)
 
+- a_marmot orbweaver 🔧 `feed:0000`
+- a-jazz akc084 🔧 `414a:0084`
+- A.Okay! MID.1 🔧 `1001:414f`
 - aanzee `21ff:aa01`
+- Abec13 45ATS 🔧 `ab13:4511`
+- abhiakl rd_61_qmk 🔧 `feed:7421`
+- abko ak84bt 🔧 `7654:4321`
 - Absinthe `b00b:feed`
 - Absolute Designs 65 `7074:0010`
+- AbstractKB Ellipse 🔧 `feed:0001`
 - Ace of Spades TKL `504b:1000`
 - Acheron Athena `ac11:6584`
 - Acheron Athena rev. Beta `ac11:6585`
 - Acheron Austin `ac11:4175`
 - Acheron Project Elongate `4150:454d`
+- Acheron Project Elongate `4150:454c`
 - Acheron Shark `ac11:5368`
 - Acheron Themis 87H rev. Alpha `ac11:5448`
 - Acheron Themis 87HTSC rev. Alpha `ac11:5449`
 - Acheron Themis 88H-T-SC rev. Alpha `ac11:5450`
 - AcheronProject Apollo87H Rev. Delta `4150:8775`
+- AcheronProject Apollo87H rev. Gamma 🔧 `4150:8774`
 - AcheronProject Apollo87H-T-SC Rev. Alpha `4150:8776`
 - AcheronProject Apollo88H-T-SC Rev. Alpha `4150:8873`
+- AcheronProject ArcticPCB 🔧 `4150:4152`
+- AcheronProject KeebsPCB 🔧 `4150:4b45`
+- AcheronProject Lasgweloth 🔧 `4150:7641`
+- AcheronProject SharkPCB rev. Beta 🔧 `ac11:5369`
+- Acid & Co Stellaron TKL 🔧 `4c27:2902`
+- Ada infinity81 🔧 `ada0:0081`
+- ada1800mini 🔧 `ada0:1800`
 - Adafruit MacroPad RP2040 `239a:0108`
 - Adam64 ✚ `586a:b001`
+- ADB to USB Keyboard Converter 🔧 `feed:0adb`
 - AddOn `9624:0012`
 - Adelais En Ciel Rev.3 `4d4c:aec3`
 - Adelais en Ciel' `4d4c:aec1`
@@ -132,6 +275,7 @@
 - Adelais Rev.3 `4d4c:ad02`
 - Adelheid `f100:ad78`
 - Adelie `ca04:0005`
+- Adereth Dactyl 🔧 `feed:1308`
 - AEboards AEGIS `4145:0807`
 - AEBoards Constellation `4145:065c`
 - AEBoards Constellation Rev3 `4145:065d`
@@ -144,75 +288,184 @@
 - AELITH `b16b:e460`
 - Aella `ca04:0007`
 - aeroboard `8954:8870`
+- AfternoonLabs Gust 🔧 `616c:0002`
+- AfternoonLabs OceanBreeze 🔧 `616c:0003`
 - Ahgase `706c:7902`
+- ai_miao75 `342d:e3a2`
+- ai03 Design Studio Duet Switch Tester 🔧 `a103:0028`
+- ai03 Keyboard Designs Orbit 🔧 `a103:0003`
+- AidanSmith.dev aidansmithdotdev/Sango 🔧 `a059:2567`
+- AJAZZ AK820 Pro `0c45:8009`
 - ak84bt ✚ `369b:0031`
+- AKB Raine 🔧 `feed:6060`
 - akb/ogr `414b:4f47`
 - akb/ogrn `414b:4f4e`
 - akb/vero `4150:5645`
+- akegata denki device one 🔧 `feed:add0`
 - AkemiPad ✚ `4450:0004`
 - AKIRA `4b59:414b`
+- Akko 5075 `fffe:000b`
+- Akko 5075B VIA `342d:e4d7`
+- Akko 5075B VIA (ISO) `342d:e4f6`
+- Akko 5087 `fffe:000c`
+- AKKO 5098B `3151:4015`
 - Akko 5108 ✚ `fffe:000d`
 - Akko ACR87 ✚ `fffe:0010`
+- Akko Gem 01 `342d:e4e3`
+- Akko Gem 02 `342d:e4dd`
+- Akko Mineral 01 `342d:e4e1`
+- Akko Mineral 02 `342d:e4db`
+- Akko MOD007 V3 `fffe:000f`
+- Akko MU02 (ISO) `342d:e4cc`
 - Akko Top40 ✚ `fffe:000e`
+- Akko YU01 `342d:e48b`
 - AL1 `544c:6050`
+- AL68 Keyboard `414a:304e`
+- AL68 Keyboard `4d4b:304e`
+- AL80 Keyboard `28e9:30af`
 - Alas `8968:414c`
 - Albacore `736d:000a`
 - aleth42 `04d8:eac8`
 - Alexa `7667:0005`
 - Alexa Solder `7667:0006`
+- Alexander (Sasha) Karmanov ThumbsUp! v9 🔧 `5361:0090`
+- Alexander Tulloh Oddball 🔧 `feed:ca49`
+- Alf dc60 🔧 `feed:0000`
 - ALF X1.1 `4146:0001`
+- ALF X2 🔧 `feed:6060`
+- Alice 68 `320f:5055`
+- Alice 98 `36b0:300b`
+- Alice75 `36b0:3016`
 - AliceKK `7ba1:3201`
+- AliceRGB `445a:1016`
+- alin elena 48 🔧 `baba:6261`
+- alin elena m60 🔧 `baba:6161`
+- alin elena m60_split 🔧 `baba:6361`
+- Alin Elena mlego/m65 rev1 🔧 `baba:6061`
+- Alin Elena mlego/m65 rev2 🔧 `baba:6061`
+- Alin Elena mlego/m65 rev3 🔧 `baba:6062`
+- Alin Elena mlego/m65 rev4 🔧 `baba:6062`
 - Alisaie `babe:2012`
+- AlisGraveNil Bookerboard 🔧 `feed:41ce`
+- AlisGraveNil doodle 🔧 `7767:0000`
+- AlisGraveNil FightPad 🔧 `7767:481c`
+- AlisGraveNil GameBuddy1_0 🔧 `feed:17b9`
+- AlisGraveNil GameBuddy1_M 🔧 `7767:0000`
+- AlisGraveNil hatchbackTKL 🔧 `7767:0000`
+- AlisGraveNil Los Numeros 🔧 `7767:0000`
+- AlisGraveNil luggage_rack 🔧 `7767:0000`
+- AlisGraveNil Roadster 🔧 `7767:0000`
+- AlisGraveNil Sidekick 🔧 `feed:db9f`
+- AlisGraveNil suv1.1 🔧 `7767:0000`
+- AlisGraveNil The Coupe 🔧 `7767:7e94`
+- AlisGraveNil The Sedan 🔧 `7767:8c78`
 - Alish40 `722e:0001`
 - alix40 Rev.1 `5143:4134`
 - Allaro `706c:7903`
 - Allison `8968:414d`
 - Allison Numpad `8968:414e`
+- Alltrons IT Knops Mini 🔧 `fefd:9460`
 - Alpaca Keyboards HotDox `414b:0001`
 - Alpaca WFEclipse ✚ `308f:0038`
 - Alpine65 `6680:0065`
+- ALPS Z150 🔧 `feed:0000`
 - Altair `a103:0022`
 - Altair-X `a103:0023`
+- altosys alt34 🔧 `1abc:0001`
 - Alveus `de00:0f70`
+- Amber Wraith 🔧 `feed:0000`
 - Amber80 Solder `5350:a801`
+- AMJ PAD 🔧 `00d8:6060`
+- AMJKeyboard AMJ66 🔧 `00d8:bd66`
 - Amptrics 0422 `616d:01a6`
+- Amund Tenstad tenstad 🔧 `feed:0000`
+- an_achronism tetromino 🔧 `4161:3435`
 - AN-C `ca04:a00c`
+- ANAVI arrows 🔧 `feed:9a25`
+- ANAVI Knob 1 🔧 `feed:9a25`
+- ANAVI Knobs 3 🔧 `feed:9a25`
+- ANAVI Macro Pad 10 🔧 `feed:9a25`
+- ANAVI Macro Pad 12 🔧 `feed:9a25`
+- ANAVI Macro Pad 8 🔧 `ceeb:0001`
+- Andrew Dunai D48 🔧 `feed:6060`
+- Andrian QCK75-XT 🔧 `5047:0001`
 - Andromeda `a103:000a`
 - ANGLE65 `9954:9970`
 - AngleR2 `480e:408f`
 - AnomalyKB A65I `4c47:0004`
-- Anvil Native ✚ `7470:0002`
+- anubhavd7 rad 🔧 `feed:6060`
 - Anvil Native ✚ `7470:0003`
+- Anvil Native ✚ `7470:0002`
 - Aozora `04d8:e86a`
 - Aperture `eb69:6501`
+- Aplyard Aplx2 🔧 `e0e0:0030`
+- Aplyard Aplx6 🔧 `e0e0:0030`
+- APOLLO61 `320f:5055`
+- Apple Inc. Numeric Keypad IIe 🔧 `feed:0000`
+- Apple M0110(A) to USB Keyboard Converter 🔧 `feed:0110`
+- Aquacylinder Emi20 🔧 `feed:6060`
+- arbraini Battleship Gamepad 🔧 `4142:0000`
 - arc60 `8354:8370`
 - arc60h `7374:9770`
+- Ardakilic Aranck 🔧 `feed:0000`
+- Ardakilic Heisenberg 🔧 `feed:0000`
 - Argo Works Ishi 80 Mk0 `4157:4930`
 - Argyle `8968:4152`
 - ARISU `fa7e:0000`
+- Arrow Mechanics WINGS Mark 1 🔧 `a880:3134`
 - Arya `4b43:4152`
+- asdftemp Slash 🔧 `feed:0000`
+- ASH XIIX 🔧 `feed:14bc`
+- ASHIJANKEN Slimorta 🔧 `4153:0001`
+- ashpil IBM Model M 101/102 🔧 `feed:0000`
 - Ashwing66 ✚ `7372:6f64`
+- ASKeyboard Sono1 🔧 `515a:5331`
+- Assem Mohamed handwired/tnx_corne_f401 🔧 `4b42:544e`
 - Aster Ergo `ba00:8701`
+- astro E6 RGB 🔧 `4154:4536`
+- astro SMK60 🔧 `dead:6585`
 - Astro65 `04d8:eaef`
+- AT-AT 660M 🔧 `a22a:6600`
 - Atelier_Haven Haven60 `4446:4660`
 - Atelier_Haven Haven65 `4446:4665`
 - Atelier_Haven Haven80_Hotswap `4446:4680`
 - Atelier_Haven Haven80_Solder `4446:4681`
+- Atlantis AK81_VE 🔧 `416b:0081`
 - Atlantis PS17 `0015:414b`
 - Atlas `ca04:a7a5`
 - atlas_65 `6565:1000`
 - Atreus `1209:a1e5`
 - Atreus62 `5072:6062`
+- Atset AT1 🔧 `feed:6060`
+- Atset AT12 🔧 `feed:6060`
+- Atset AT16 🔧 `feed:6060`
+- Atset AT2 🔧 `4141:6174`
+- Atset AT3 🔧 `feed:6060`
+- Atset AT6 🔧 `feed:6060`
+- Atset AT9 🔧 `feed:6060`
+- Atsushi_Morimoto_74th sparrow62 🔧 `da74:7461`
 - Attack Shark × Ajazz AKS068 `320f:5055`
+- Attack Shark × Ajazz AKS068 `320f:5088`
+- AttackShark M87 `0c45:8006`
 - Atxkb 1894 `5458:0001`
+- auaena Bunnygirl65 🔧 `5350:00a2`
+- AULA F65 `258a:010c`
+- AULA F75 Ultra `fffe:00a9`
 - Aumz Work Hotswap `414c:0771`
 - Aumz Work Soldered `414c:0772`
 - Aurora 65 `8968:4136`
 - AVA `5342:0004`
 - Avalon `7074:0015`
+- AYDENandDAD Youtube QWERTYYdox 🔧 `ceeb:1256`
+- azhizhinov EL-CANTOR-HS 🔧 `415a:0001`
+- azhizhinov PIANTORUV44 🔧 `415a:0004`
+- Azio Cascade Pro 65 `1710:ac03`
+- Azio Cascade Pro 65 `1710:ac04`
+- AZIO_Foqo `1710:af01`
 
-### B (97)
+### B (162)
 
+- b-karl KBIC65 🔧 `424b:d87a`
 - b.face `20a0:4246`
 - Bachoo Crin `6400:cc11`
 - BAGUETTE66_RGB `4b42:0106`
@@ -225,61 +478,103 @@
 - Bakeneko60 ISO HS `ca04:001e`
 - Bakeneko65 ISO HS `ca04:001f`
 - Balance `ca04:ba77`
+- Balloondog TR90 🔧 `4243:0001`
+- Balloondog TR90PM 🔧 `4243:0002`
 - BAMFK-1 `cb10:1211`
 - BAMFK-1 `cb10:1111`
 - Bananasplit `feae:8870`
+- Bantam Keyboards Bantam44 🔧 `feed:6060`
 - Bantam-44 R2 PCB `425f:4c42`
+- BARAM-45K-ESP32 `0483:5300`
+- BARAM-45K-H7S `0483:5301`
+- BARAM-45K-HS `0483:5201`
+- BARAM-53K-U5 `0483:5203`
+- BARAM-68K-HS `0483:5202`
+- BARAM-HOLA-MINI `0483:5230`
 - Barleycorn `8968:4749`
 - Barleycorn SMD `7033:4749`
 - barracuda `6b6e:0001`
+- Basic IO Instruments BIOI G60 BLE 🔧 `6583:6080`
 - Basketweave `6b62:8989`
 - Bastion60 `ca04:0020`
 - Bastion65 `ca04:0021`
 - Bastion75 `ca04:0022`
 - BastionTKL `ca04:0023`
 - bat43 `5946:0002`
+- Bathroom Epiphanies Frosty Flake 🔧 `feed:6060`
+- Bathroom Epiphanies Ghost Squid 🔧 `feed:6050`
+- Bathroom Epiphanies Unloved Bastard 🔧 `feed:1337`
 - Bauer Lite DYNA65 ⚡ `6369:6bfe`
+- bbrfkr molecule 🔧 `feed:0000`
+- bbrfkr scatter42 🔧 `feed:3b47`
 - BDN9 Rev. 1 `cb10:1133`
 - BDN9 Rev. 2 `cb10:2133`
 - BDN9 Rev. 3 `cb10:3133`
 - BDN9 Rev. 4 `cb10:4133`
+- beanaccle KB58 🔧 `feed:0000`
 - Bear 65 Ergo `a13b:000a`
 - Bear65 `45d4:0428`
 - Beatervan `6f6a:6276`
 - Bebol `04d8:eac4`
 - Beegboy `04d8:eac5`
+- beekeeb 3w6hs 🔧 `beeb:0003`
+- beekeeb piantor 🔧 `beeb:0001`
+- beekeeb piantor_pro 🔧 `beeb:0002`
 - Beiwagon `4273:0066`
 - Bella `4b42:0007`
 - BELLA_RGB `4b42:0008`
 - BELLA_RGB_ISO `4b42:0009`
 - Bemeier BMEK `626d:656b`
+- Bennett Balogh teton_78 🔧 `8a5b:3349`
+- Bertrand Le roy DecenTKL 🔧 `feed:0000`
+- Bertrand Le roy DecenTKL NumPad 🔧 `feed:0000`
 - Best `aa05:bb05`
 - bevi `5359:4256`
+- Biacco42 Ergo42 🔧 `bc42:0042`
+- Biacco42 Meishi 🔧 `bc42:0002`
+- BifbofII Ortho Brass 🔧 `feed:6060`
 - BIG DILL EXTENDED - Lefty `6d77:1701`
 - BIG DILL EXTENDED - Rev2 `6d77:170a`
 - BIG DILL EXTENDED - Righty `6d77:1702`
 - Big Smooth Knob `6b70:6273`
 - Big Switch `1209:b195`
 - Big Switch Seat `cb10:1011`
+- Bigtuna.io Miuni32 🔧 `41fa:aaef`
 - Binepad BNK8 ✚ `4249:4e41`
+- Binepad BNR1 🔧 `4249:4231`
+- Binepad KN01 🔧 `4249:4040`
+- Binepad KnobX1 🔧 `5831:4249`
 - Binepad PIXIE `4249:5078`
+- BIOI C11 `8101:4311`
 - BIOI F60 `8101:4660`
 - BIOI G60 `6582:6080`
 - BIOI G60 BLE `8101:6080`
+- BIOI LUNA `8101:4c4e`
 - BIOI MORGAN65 BLE `8101:6581`
 - BIOI S65 `8101:5365`
+- BIOI SAMICE `8101:5349`
+- Bishop Keyboards 9Key 🔧 `feed:0007`
+- Bishop Keyboards The ECO Keyboard 🔧 `1337:6006`
+- Bit Trade One ADKB96 🔧 `00a5:ad96`
 - BKS65 `7074:1001`
 - BKS65 Solder `7074:0099`
 - Blackplum `5058:4250`
+- BLANK.01 🔧 `424c:4b01`
 - BLASTER75 `a122:b075`
+- blindassassin111 AT101 Blackheart 🔧 `feed:6060`
+- blindassassin111 Omnikey Blackheart 🔧 `feed:6060`
+- blindassassin111 Z-150 Blackheart 🔧 `feed:6060`
+- blockboy AC980Mini 🔧 `feed:6060`
 - Blocked65 `5746:0001`
 - Bloop65 `6b77:0001`
+- blu vimclutch 🔧 `feed:6060`
 - blue_team_pad `4648:4254`
 - Blueberry `1067:626c`
 - BM60V2 `4b50:1121`
 - BM60v2_EC `4b50:1124`
 - BM60v2_poker `4b50:1122`
 - BM65HSRGB ISO `4b50:0653`
+- bm65v2 `4b50:1133`
 - BN003 `4249:4287`
 - BN006 `4249:426e`
 - BN009 `4249:4295`
@@ -289,10 +584,15 @@
 - Boardsource 3x4 `4273:0304`
 - Boardsource 4x12 `4273:0412`
 - Boardsource 5x12 `4273:0512`
+- Boardsource Equals 48 🔧 `4273:7688`
+- Boardsource Equals 60 🔧 `4273:7688`
+- Boardsource Equals kit 🔧 `4273:7688`
 - Boardsource Lulu `4273:7685`
+- Boardsource Spooky 🔧 `4273:1031`
 - Boardwalk `cdcd:5337`
 - bobPad `416b:0002`
 - Bolsa65 `7074:0001`
+- BolsaSupply Bolsalice 🔧 `4253:414c`
 - bonce75_hotswap `4b42:7001`
 - bonce75_soldered `4b42:7000`
 - Bootleg Rev A `4444:0004`
@@ -301,32 +601,61 @@
 - BOUNCE PAD `4b42:7002`
 - Bourgeau `7c10:7501`
 - BOX75 `7668:b075`
+- Bpendragon Selene 🔧 `4244:0001`
+- bpiphany HIDLiberation 🔧 `feed:b919`
+- bpiphany Kitten Paw 🔧 `feed:6050`
+- bpiphany Phantom 🔧 `feed:5b50`
+- bpiphany SixShooter 🔧 `feed:6666`
 - bradpad `7474:6270`
+- Breadtamer Nimrod 🔧 `6274:720d`
+- Bred Works Wyvern HS 🔧 `0571:0001`
 - Breeze `616c:0001`
 - Brick65 `5943:0005`
+- BrickBots Labs chocV 🔧 `bbb0:0002`
+- Bridge75 `0c45:fefe`
+- broekema MisteRdeck 🔧 `beef:6969`
+- Broekhuijsen Dichotomy 🔧 `feed:acc7`
+- Broekhuijsen Uno rev1 🔧 `feed:acc8`
+- Broekhuijsen Uno rev2 🔧 `feed:acc8`
 - Brutal v2 1800 `ca04:000d`
 - Brutal v2 60 `ca04:000b`
 - Brutal V2 65 `ca04:0008`
+- bschwind key-ripper 🔧 `b501:0001`
 - bt66tech60 `4254:7070`
+- BTHLabs GeekPad 🔧 `feed:4257`
 - Bubble Studio Bubble75 ✚ `4242:5a4c`
 - BumbleBee `04d8:e881`
+- ButterKeebs PocketPad 🔧 `feed:1475`
+- bwprobably DactylMacropad 🔧 `feed:0000`
 
-### C (126)
+### C (233)
 
+- C65 `320f:5055`
 - CA66 `5457:6060`
 - Caerdroia `ca04:001c`
+- CalciumNitride Arabica3/7 🔧 `feed:3060`
 - Calice `716b:0001`
 - CANARY60RGB V1 `4341:0621`
 - Candybar lefty `544b:0003`
 - Candybar righty `544b:0002`
 - Candybar_Ortho `7070:3215`
+- CandyKeys Candy87 🔧 `434b:0001`
+- CandyKeys CK60i 🔧 `434b:6049`
 - CannonKeys DB60 `ca04:db60`
 - CannonKeys DB60 Hotswap `ca04:db62`
 - CannonKeys DB60v2 `ca04:db61`
+- CannonKeys Link 🔧 `ca04:0038`
+- CannonKeys Minimi40 Ortho 🔧 `ca04:0037`
+- CannonKeys Minimi40 Staggered 🔧 `ca04:0036`
+- CannonKeys Ortho75 🔧 `feed:6464`
+- CannonKeys Practice 65 🔧 `ca04:6565`
 - CANOE `5053:434e`
+- Cans12er 🔧 `feed:6060`
 - Cans12erV2 `4342:abc0`
 - Capsule65 `f21e:6e6e`
 - CapsUnlocked CU65 `4355:0065`
+- CapsUnlocked CU7 🔧 `4355:0007`
+- CapsUnlocked CU80 🔧 `feed:0000`
 - CapsUnlocked CU80 v2 ANSI `4355:0081`
 - CapsUnlocked CU80 v2 ANSI RGB `4355:0082`
 - CapsUnlocked CU80 v2 ISO `4355:0080`
@@ -341,25 +670,35 @@
 - Cepstrum Rev. 1 `cb10:1557`
 - Cerberus `ca04:0031`
 - Cerberus HS `ca04:0034`
+- cest73 TKM 2021 R1.03 🔧 `badd:aa55`
 - Chalice `6a6a:000c`
 - Chaos65 `b23b:1688`
 - Chapter 1 `4d53:0006`
+- Charles Garcia 8-Pack 🔧 `feed:2171`
 - Charon `4344:4348`
 - Charybdis `a8f8:1833`
 - Charybdis Mini `a8f8:1834`
 - Charybdis Nano `a8f8:1832`
+- chent7 Crazy_Keyboard 68 🔧 `feed:13de`
 - Cherish 75 `eb50:eb52`
+- Cherry Protype Display Typewriter 🔧 `046a:b7d7`
 - CherryB Works CB65 `4342:6565`
 - CherryB.Studio CB1800 `4342:1818`
 - CherryB.Studio CB87 `4342:8787`
 - CherryB.Studio CB87RGB `4342:8785`
 - CherryB.Studio CB87v2 `4342:8788`
 - Chevron `b16b:c4ee`
+- Chickenman Kami65 🔧 `c41c:00a1`
 - CHICKPAD ✚ `4552:0015`
 - Chili `5945:0001`
+- Chimera Ergo 🔧 `feed:6060`
+- Chimera Lets Split 🔧 `feed:6060`
+- Chimera Ortho 🔧 `feed:6060`
+- Chimera Ortho Plus 🔧 `feed:de1d`
 - Chimera65 `ca04:c024`
 - Chimera65 HS `ca04:001d`
 - Chiri CE Rev. 1 `cb10:1546`
+- chlx bsmt piche60 🔧 `4358:0611`
 - chlx lfn.merro60 `4358:0604`
 - chlx merro60 `4358:0601`
 - chlx ppr.merro60 `4358:0603`
@@ -370,22 +709,79 @@
 - Chocopad Rev. 1 `cb10:1144`
 - Chocopad Rev. 2 `cb10:2144`
 - CHOSFOX CF81 ✚ `fffe:0012`
+- Chris Hoage spleeb 🔧 `feed:4242`
+- Christian Sandven corgi 🔧 `feed:0000`
+- Christian Sandven rhino 🔧 `feed:0000`
 - Chroma ✚ `6369:6bbf`
+- Cian Johnston oem_ansi_fullsize 🔧 `feed:0000`
+- CIDOO ABM066 `320f:5055`
+- CIDOO ABM066 `320f:5088`
+- CIDOO ABM081 Stellar `320f:5055`
+- CIDOO ABM098 `320f:5055`
+- CIDOO ABM098 `320f:5088`
+- CIDOO Nebula `320f:5055`
+- CIDOO Nebula `320f:5088`
+- CIDOO QK100 `36b0:3123`
+- CIDOO QK104 Pro `36b0:3122`
+- CIDOO QK21 `36b0:3146`
+- CIDOO QK61 `36b0:3035`
+- CIDOO QK61 `28e9:3008`
 - CIDOO QK75 `36b0:30cc`
+- CIDOO QK87 `36b0:3121`
+- CIDOO QK98 `36b0:3148`
+- CIDOO V21 `320f:5055`
+- CIDOO V21 `320f:5088`
+- CIDOO V33 `28e9:3007`
+- CIDOO V65 `1ea7:7777`
+- CIDOO V65 `320f:5055`
+- CIDOO V65 PRO `320f:5055`
+- CIDOO V65 V2 `320f:5055`
+- CIDOO V65 V3 `320f:5055`
+- CIDOO V65 V3 `320f:5088`
+- CIDOO V68 `320f:5088`
+- CIDOO V68 `320f:5055`
+- CIDOO V75 `320f:5055`
+- CIDOO V75 `320f:5088`
+- CIDOO V75 Plus `320f:5055`
+- CIDOO V75 Plus `320f:5088`
+- CIDOO V75 Pro `320f:5055`
+- CIDOO V75 Pro `320f:5088`
+- CIDOO V87 `320f:5055`
+- CIDOO V87 `320f:5088`
+- CIDOO V98 `28e9:3004`
 - Ciel `c41c:0001`
 - Ciel65 `c41c:0002`
 - Cipulot 60XT ✚ `6369:6bc2`
+- CJ Pais Footy 🔧 `636a:0001`
 - CK Meetup Pad 2023 `ca04:2023`
+- CK4x4 🔧 `feed:6464`
 - CK60 `4849:0601`
 - CK65 `4849:0651`
+- Ckat k8split 🔧 `c81d:c868`
+- cKeys Handwire 101 🔧 `feed:6060`
+- cKeys naKey 🔧 `feed:6060`
+- cKeys Obelus 🔧 `feed:6060`
+- ckeys thedora 🔧 `feed:6060`
 - Claw44 `5946:0001`
+- Clickety Split Ltd Leeloo v1 🔧 `4013:2022`
+- Clickety Split Ltd Leeloo v2 🔧 `4013:2022`
+- Clickety Split Ltd Leeloo v2.1 🔧 `4013:2022`
 - Cloudline `ca04:000a`
 - CLOUDNINE EC ⚡ `6369:6bf5`
+- Clueboard 17% (Cluepad) 🔧 `c1ed:2312`
+- Clueboard 2x1800 2018 🔧 `c1ed:23a0`
+- Clueboard 2x1800 2019 🔧 `c1ed:23a0`
+- Clueboard 2x1800 2021 🔧 `c1ed:23a0`
+- Clueboard 60% 🔧 `c1ed:2350`
+- Clueboard 66% HotSwap Gen1 🔧 `c1ed:2391`
 - Clueboard 66% rev1 `c1ed:2301`
 - Clueboard 66% rev2 `c1ed:2320`
 - Clueboard 66% rev3 `c1ed:2370`
 - Clueboard 66% rev4 `c1ed:2390`
+- Clueboard California 🔧 `c1ed:23b0`
+- Clueboard Cluecard 🔧 `c1ed:2330`
 - Clunker `6d77:1711`
+- CMD60 🔧 `feed:6060`
 - CMM.Studio_Fuji65 `434d:364d`
 - CMM.Studio_Saka68 `434d:534b`
 - CMM.Studio_Saka68 `434d:5348`
@@ -393,6 +789,8 @@
 - Coban Pad 12A `cb3a:c12a`
 - Coban Pad 3A `cb3a:cc3a`
 - Coban Pad 9A ✚ `cb3a:cc9a`
+- CoffeeBreakKeyboards Acai 🔧 `4342:1075`
+- CoffeeBreakKeyboards Coffeevan 🔧 `4342:4356`
 - Compensator `564b:0001`
 - Compound `420a:b0ba`
 - Conde60 `d812:0015`
@@ -402,30 +800,52 @@
 - Controller Works city42 `4357:0005`
 - Controller Works mini36 `4357:0004`
 - Controller Works mini42 `4357:0003`
+- CONVEX `0483:5211`
 - Convolution Rev. 1 `cb10:145f`
+- coolsa Split-Cloud 🔧 `cc43:0001`
+- Copenhagen Click Click Pad V1 🔧 `feed:27db`
 - cor `5001:0002`
 - Cor TKL `5001:0003`
 - Cordillera `434b:1401`
+- CORE2 `320f:5055`
 - Cornelius `3265:0005`
+- coseyfannitutti mullet 🔧 `feed:6969`
+- coseyfannitutti mulletpad 🔧 `feed:6666`
 - Cosmo65 `7071:6331`
 - Cospad `4b5c:b1e5`
 - CowFish `04d8:eb53`
+- CozyKeys Bloomer 🔧 `feed:1191`
+- CozyKeys Speedo 🔧 `feed:1192`
+- crackmonkey osborne1 🔧 `800c:239a`
 - craftwalk `7364:2e8f`
+- creatkeebs thera 🔧 `0410:6061`
 - Creator Micro `574c:e6e3`
 - Creek 70 `916d:0001`
+- crehmann Buzzard 🔧 `feed:b077`
+- CrimsonKeyboards Resume1800 🔧 `feed:c18b`
 - Crin `ca04:0012`
 - Crkbd `4653:0001`
 - CRKBD Pro ✚ `7171:0003`
 - croxsplit44 `b62c:6146`
 - Crypt Macro `8968:434d`
+- csandven bison 🔧 `feed:0000`
 - CSTC40 `586a:0040`
 - CT87 `8968:4354`
 - ctrl-M `1d50:6180`
+- ctrlshiftba Ogre Ergo Single 🔧 `feed:0000`
+- ctrlshiftba Ogre Ergo Split 🔧 `feed:0000`
+- Cuddly Keyboards Ltd. Ferris 0.2 🔧 `c2ab:0001`
+- Cuddly Keyboards Ltd. Ferris 0.2 - Bling 🔧 `c2ab:0002`
+- Cuddly Keyboards Ltd. Ferris 0.2 - Compact 🔧 `c2ab:0003`
+- Cuddly Keyboards Ltd. Ferris 0.2 - High 🔧 `c2ab:0005`
+- Cuddly Keyboards Ltd. Ferris 0.2 - Mini 🔧 `c2ab:0004`
 - Cupar19 Giant Macro Pad `fb9c:74b6`
 - Curiosity Cheshire `cafe:0fad`
 - Curve0 75% ANSI `cbd0:c001`
 - Curve0 ANSI `cbd0:c000`
+- Customacros Macroflow Original 🔧 `504d:0002`
 - customMK cmk11 `f35b:faba`
+- customMK Elysian 🔧 `f35b:fabb`
 - customMK ErgoStrafer `f35b:fab8`
 - customMK ErgoStrafer RGB `f35b:fab9`
 - customMK EVO70 `f35b:fab5`
@@ -433,14 +853,18 @@
 - customMK Genesis `f35b:fab0`
 - customMK Genesis Rev2 `f35b:fab1`
 - CX60 `4358:3630`
+- cxt_studio 12E3 🔧 `0215:12e3`
+- cxt_studio 12E4 🔧 `5754:c401`
+- CyanDuck Waterfowl 🔧 `feed:9ce3`
 - CyberGear Macro25 `1209:69a1`
 - Cyberstar `8968:432a`
 - Cycle 7 `9a94:9f70`
 - cycle8 `8a94:8f70`
 - Cypher `41ff:aa99`
 - Cypher `21ff:aa98`
+- cyril279 rev41lp 🔧 `fa9d:5f10`
 
-### D (105)
+### D (197)
 
 - D45V2 `4b42:0006`
 - Dactyl Lightcycle `444c:a460`
@@ -449,44 +873,98 @@
 - Dactyl Manuform (5x6-5) `444d:3536`
 - Dactyl Manuform (5x7) `444d:3537`
 - Dactyl Maximus `444c:a57b`
+- DAG3 MySKeeb 🔧 `feed:6060`
 - Daily60 `d812:0024`
 - Daisy 40 `4b50:d7dc`
 - Daji Seis Cinco `bf00:bf22`
 - Damapad `6d64:6470`
+- Dane Lipscombe haritev2 🔧 `444c:4832`
+- Dangerous Parts Kona Classic 🔧 `feed:6060`
 - Dango40 `04d8:e9b9`
+- Daniel Cormier DC MC 001 🔧 `4443:4d43`
+- DanNixon Aya 🔧 `1209:2925`
+- dari-studios lemonpad 🔧 `6473:4c50`
+- DARKOU DK60 🔧 `feed:56c2`
+- DataHand 🔧 `13ba:0017`
 - DAWN60 `5845:0060`
 - De60fs `de17:60f0`
 - DE80 `de17:80f1`
 - decadepad `5253:4450`
 - Deck-8 `cbbc:c100`
 - Deck-8 RGB `cbbc:c101`
+- deductivemonkee Monkeebs Orthodox Rev.1 🔧 `feed:3060`
+- deductivemonkee Monkeebs Orthodox Rev.3 🔧 `feed:3060`
+- deductivemonkee Monkeebs Orthodox Rev.3 (Teensy) 🔧 `feed:3060`
+- DeeLonG Smart 68 🔧 `444c:6868`
 - Degenpad `4a44:4447`
+- delikeeb Flatbread60 🔧 `9906:0000`
+- dELIKEEb Vaguette Lite 🔧 `9906:0011`
+- dELIKEEb Vanana rev1 🔧 `9906:0013`
+- dELIKEEb Vanana rev2 🔧 `9906:0013`
+- delikeeb VaneelaEx 🔧 `9906:0002`
+- dELIKEEb Waaffle rev3 🔧 `9906:0012`
 - Delilah `726b:645c`
 - Delphine rev.1 `4d4c:def1`
 - Delphine RGB rev.1 `4d4c:def2`
+- Delta Designs roses lite 🔧 `de17:0000`
 - Demiurge `6f6a:6475`
 - Demod LM Rev. 1 `cb10:1654`
+- Dennis Kruyt phantagom/baragon 🔧 `f8e8:0004`
+- Dennis Kruyt phantagom/varan 🔧 `f8e8:0002`
+- DesignedbyGG Berserker `320f:5042`
+- DesignedbyGG DarkMage `320f:5116`
+- DesignedbyGG Ironclad `320f:5041`
+- DesignedbyGG Ironclad v3 `320f:511e`
+- DesignedbyGG RedBlade `320f:5136`
 - desire65 ✚ `0361:0002`
 - DeskDaily Alter `d812:0013`
+- DeskDaily Jisoo 🔧 `d812:0025`
 - DevastatingTKL `ca04:de57`
 - Devil68 Pro `7516:7001`
 - Dharma `5845:daaa`
+- di0ib half_n_half 🔧 `4025:4a1f`
+- di0ib i75 🔧 `4025:0a0c`
+- di0ib Luddite 🔧 `4025:4c55`
+- di0ib Nano 🔧 `4025:0007`
+- di0ib Polypad 🔧 `4025:6060`
+- di0ib The 4x4 Keyboard 🔧 `4025:0a0c`
+- di0ib The 5x5 Keyboard 🔧 `4025:05b5`
+- di0ib The 6lit Macropad 🔧 `4025:0f61`
+- di0ib The foobar Keyboard 🔧 `4025:0f00`
+- di0ib The nori Keyboard 🔧 `4025:0a0c`
 - Diablo `eb69:6003`
+- Diego Andres Rabaioli sdrakb00 🔧 `7331:4200`
+- Diego Palacios cantor 🔧 `feed:0000`
 - DigiCarp65 `04d8:e7f1`
 - DigiCarpice `04d8:e79a`
+- Dilemma `a8f8:1835`
 - Dilemma Max `a8f8:1837`
 - Dilemma v2 `a8f8:1836`
+- Dilly `cb10:113a`
+- Dimitris Papavasiliou Lagrange 🔧 `feed:2718`
+- Dimitrix LLC mini-mighty-kbd 🔧 `04d8:e4dd`
 - DimplePlus `4c44:0061`
+- DirectPins Teensy 3.2 🔧 `feed:2324`
 - Disarray Ortholinear `5342:0003`
 - Disarray Staggered `5342:0002`
 - Discipad `6b62:1769`
 - Discipline `6b62:6869`
 - DIVINE `4552:0002`
+- DIY (open source) Large Lad 🔧 `feed:0000`
+- dj505 PicoFX 🔧 `feed:4658`
+- dj505 PicoLX 🔧 `feed:4c58`
 - Djinn `1209:4919`
+- djreisch LumPy27 🔧 `feed:2326`
 - DK Saver Redux `444e:0002`
+- DK60 `36b0:309c`
+- dlgoodr 3dfoxc 🔧 `feed:0000`
+- dlip chouchou 🔧 `fabe:0117`
+- Dm9Records Ergoinu 🔧 `04d8:ee60`
 - Dm9Records Tartan `16c0:27db`
+- dmik Dactyl Kinesis 🔧 `444d:3636`
 - DN Sixty `4c23:2934`
 - DN TKL87 `4c23:2936`
+- dnlnm Cloak 🔧 `7e7e:fcd4`
 - dnworks FRLTKL `4c23:2935`
 - dnworks Numpad rev1 `4c23:2937`
 - DOIO ✚ `d010:3001`
@@ -498,25 +976,57 @@
 - DOIO KB3x `d010:3f01`
 - doksin `bdd1:1919`
 - Dolice EC ⚡ `6369:6bb9`
+- DonutCables Budget96 🔧 `4443:b960`
 - DonutCables ScrabblePad `4443:21d7`
+- doodboard duckboard 🔧 `4442:ff44`
 - Doro67 Multi `4250:4d4c`
 - Doro67 Regular `4250:5245`
 - Doro67 RGB `4250:5247`
+- DotLen Queue.Len() 🔧 `face:000a`
+- dou JC65 🔧 `feed:6060`
+- Doyu Studio Do60 🔧 `4453:6060`
 - Dozen0 `04d8:ea4f`
 - dp3000 ✚ `4450:6470`
 - dp3000 rev2 `4450:3132`
 - DP60 `60be:00be`
+- DPB Cradio 🔧 `c88b:3988`
+- DPB Macro3 🔧 `c88b:3388`
+- DQz11N1G 🔧 `feed:4451`
+- Draytronics DAISY 🔧 `4454:4441`
+- Draytronics ELISE 🔧 `4454:454c`
+- Draytronics SCARLET 🔧 `4454:5343`
+- Drclick XW60 🔧 `feed:6060`
+- DrHigsby BKF - Base Kit Forty 🔧 `0007:0003`
+- DrHigsby Dubba175 🔧 `0420:0420`
+- DrHigsby ogurec 🔧 `0007:0002`
+- DrHigsby packrat 🔧 `0007:0004`
 - Drink Me `5961:1470`
+- drmmr q4z 🔧 `0001:0001`
+- drmmr synapse 🔧 `7170:5359`
 - Drop ALT `04d8:eed3`
 - Drop ALT V2 `359b:0006`
 - Drop CSTM65 `359b:0010`
 - Drop CSTM80 `359b:0004`
 - Drop CTRL `04d8:eed2`
 - Drop CTRL V2 `359b:0009`
+- Drop Inc. The Key 🔧 `359b:0002`
+- Drop Inc. The Key V2 🔧 `359b:000e`
 - Drop SHIFT V2 `359b:000c`
+- Drop ZJ68 🔧 `feed:6060`
 - DSP40 Rev. 1 `cb10:144c`
+- DTIsaac >_Dosa40 🔧 `4454:4973`
+- DTIsaac CG108 🔧 `4454:4973`
+- dtisaac01 🔧 `4454:4973`
 - Duck Eagle Viper V2 `444b:4556`
+- Duck Jetfire 🔧 `444b:4a46`
+- Duck Lightsaver V3 🔧 `444b:4c53`
+- Duck Octagon V1 🔧 `444b:4f31`
+- Duck Orion V3 🔧 `444b:4f52`
 - duckboard R2 `4442:6462`
+- Duckle29 Lets Split Sockets 🔧 `feed:0bee`
+- Ducky One 2 Mini 🔧 `0416:0123`
+- Ducky One 2 SF ANSI 🔧 `445b:07af`
+- Ducky One 2 SF ISO 🔧 `445b:07ae`
 - duckyPad `444e:4450`
 - Dude09 `534b:0002`
 - dumbpad `deaf:0913`
@@ -527,6 +1037,8 @@
 - DURGOD Taurus K310 `d60d:3100`
 - DURGOD Taurus K320 `d60d:3200`
 - DURGOD Venus `d60d:7ec5`
+- Dwctor kaly/kaly42 🔧 `feed:0000`
+- Dygma Raise 🔧 `1209:2201`
 - DYMIUM65 ✚ `5678:5058`
 - DynaCap DYNA65 ⚡ `6369:6bfd`
 - dynamis `6262:0001`
@@ -547,8 +1059,12 @@
 - DZ65RGB V2 `445a:1421`
 - DZ65RGB V3 `445a:1424`
 - DZ96 `445a:db96`
+- DZTECH BOCC 🔧 `445a:1010`
+- DZTECH KBDMINI 🔧 `feed:2001`
+- dztech mellow 🔧 `445a:0007`
+- DZTECH TOFU_JR 🔧 `445a:1425`
 
-### E (96)
+### E (207)
 
 - E6-V2 LE BMC rev 2.32 `4558:e62d`
 - E6-V2 OE BMC rev 2.31 `4558:e62b`
@@ -558,10 +1074,13 @@
 - E8.5 Soldered `4558:e852`
 - E8ghty `5453:3830`
 - E8ghtyNeo `5453:3845`
+- Eagle II 🔧 `feed:9789`
 - Eagle Viper Rep, Rev A `4444:0007`
 - Eagle Viper Rep, Rev B `4444:0010`
+- Ealdin Quadrant E-C 🔧 `0192:5154`
 - eau75_Y&R `aa96:aacd`
 - ebastler E80-1800 `6562:1338`
+- ebastler isometria 75 🔧 `6562:1337`
 - EC 23U ⚡ `6369:6b95`
 - EC 60 ⚡ `6369:6b84`
 - EC 60X JOKER ⚡ `6369:6bf6`
@@ -596,36 +1115,128 @@
 - EE-AT `8968:5755`
 - Efreet `534f:0001`
 - egg58 `4557:3665`
+- ELau NumDiscipline 🔧 `454c:0001`
 - Element G67 Hotswap `4e4b:5049`
+- Elias Sjögreen 4by3 🔧 `eeee:2019`
+- Elliot Powell eb46 🔧 `4646:feed`
+- Elliot Powell ep40 🔧 `feed:4040`
+- Elliot Powell ep96 🔧 `feed:9696`
+- Elliot Powell EPHS68 🔧 `feed:6868`
+- Elliot Powell mollydooker 🔧 `feed:9696`
+- Elliot Powell TF Longeboye 🔧 `feed:9696`
 - Ellipse `ca04:0015`
 - Ellipse HS `ca04:0016`
 - Ellora65 `04d8:e88f`
+- Eloren Elrgo S 🔧 `454c:3436`
+- EMajesty eiri 🔧 `feed:9372`
+- emdarcher Navi10 🔧 `feed:0000`
 - Emery65 `8968:4536`
+- emptystring NQG 🔧 `0076:0037`
 - Emu `e015:c386`
 - Emu Hotswap `e015:c387`
 - Enclave-1 `1117:0e0e`
 - endless80 `445a:1015`
+- ENDO Katsuhiro MiniAxe 🔧 `feed:3939`
 - Eniigma Keyboards ek60 `454b:0003`
 - Eniigma Keyboards ek65 `454b:0002`
 - Eniigma Keyboards ek87 `454b:0001`
+- ENMESEOZ ENMEPAD 🔧 `feed:0000`
+- enochchau dropout 🔧 `9650:2800`
 - enter67 `4040:aa66`
 - ENTER80 `ad80:ff65`
+- Envious.Design Delirium 🔧 `e739:a500`
+- Envious.Design Delirium Prototype 🔧 `e739:a100`
+- Envious.Design Delirium RGB 🔧 `e739:a400`
+- Envious.Design EnvKB 60F V1 🔧 `e739:a400`
+- Envious.Design EnvKB 65M 🔧 `e739:a279`
+- Envious.Design MCRO 🔧 `e739:a300`
+- Envious.Design Mini1800 🔧 `e739:c001`
 - Epoch 80 `6463:0000`
+- Epomaker Alice (набор DIY) `0086:0508`
+- Epomaker Alice40 `36b0:3128`
+- Epomaker Alice66 `36b0:300a`
+- Epomaker bamboo75 `36b0:313d`
+- Epomaker Carbon60 `342d:e4d1`
+- Epomaker CYPHER 21 `342d:e505`
+- Epomaker EK21 `36b0:3066`
+- Epomaker EK21 `320f:5055`
+- Epomaker EK21 `320f:5088`
+- Epomaker G84 `36b0:3075`
+- Epomaker Galaxy100 `36b0:30d4`
+- Epomaker Galaxy100 (до октября 2025) `342d:e489`
+- Epomaker Galaxy100 KR `36b0:30c6`
+- Epomaker Galaxy100 Lite `36b0:3055`
+- Epomaker Galaxy100 Lite KR `36b0:30df`
+- Epomaker Galaxy100 Lite RU `36b0:30e3`
+- Epomaker Galaxy65 `28e9:3165`
+- Epomaker Galaxy68 `36b0:306a`
+- Epomaker Galaxy75 `36b0:3120`
+- Epomaker Hack59 `36b0:301e`
+- Epomaker Hack70 `36b0:3081`
+- Epomaker Luma100 `342d:e506`
+- Epomaker Luma40 `36b0:30c4`
+- Epomaker Luma84 `342d:e4d2`
+- Epomaker Mini Cat 69 `aa96:aa80`
+- Epomaker P65 `36b0:3043`
+- Epomaker P87 `36b0:3026`
+- Epomaker QK108 `36b0:30af`
+- Epomaker QK81 `36b0:304a`
+- Epomaker RT82 `36b0:30a3`
+- Epomaker RT98 `36b0:30b9`
+- Epomaker Split65 `342d:e4c6`
+- Epomaker Split70 `342d:e491`
+- Epomaker TH26 `36b0:31ac`
+- Epomaker TH33 `36b0:30aa`
+- Epomaker TH40 `36b0:304e`
+- Epomaker TH40 `320f:5055`
+- Epomaker TH40 `320f:5088`
+- Epomaker TH80 Pro V2 `320f:5055`
+- Epomaker TH85 `36b0:305b`
+- Epomaker Tide 49 `342d:e47a`
+- Epomaker TIDE 65 `342d:e463`
+- Epomaker TIDE 75 `342d:e471`
+- Epomaker Tide Alice `342d:e48a`
 - EQUATOR `b16b:e0a1`
 - Equator `04d8:e984`
 - Equinox `a103:0004`
 - Equinox XL `a103:0020`
 - ERA65 `4552:0001`
+- Era75 `fffe:0057`
 - Erdnuss 65 `636c:6374`
 - ErgoArrows `04d8:ea54`
 - ErgoDone `1209:2328`
 - ErgoDox EZ `3297:4974`
+- ErgoDox STM32 🔧 `feed:1308`
+- ErgoKB Phoenix 🔧 `456b:0001`
+- Ergorius & Tooni Skyy PRKL30 🔧 `e0e0:0030`
 - ErgoTravel `4a50:4554`
+- Eric Wood frankie_macropad 🔧 `f00d:0000`
+- Erik Peyronson erkbd 🔧 `feed:1234`
 - Eros `5042:4552`
+- esca GetawayVan 🔧 `e5ca:0401`
 - Eternal Keypad `1209:db00`
+- Ethan alcor_dactyl 🔧 `feed:0000`
+- Ethan Perry rp2040dactyl 🔧 `feed:0000`
+- Etienne Collin Wave 🔧 `6967:0000`
+- Eucalyn BlocKey 🔧 `feed:0000`
+- Eucalyn Mint60 🔧 `feed:0000`
+- evancook.audio sleepingdinosaur 🔧 `636f:0002`
+- evancook.audio tenpad 🔧 `636f:0001`
 - EVE Meteor `4556:4d54`
+- EVE Moon 🔧 `feed:fcb8`
+- Evelien Dekkers Fin Pad 🔧 `4705:a6e2`
+- Evelien Dekkers nt210 🔧 `cc3f:4705`
 - Event Horizon `8968:4648`
+- Everywhere Defense Industries Hard Light 🔧 `f7e0:2401`
+- Everywhere Defense Industries Hard Light Mk 2 🔧 `f7e0:2408`
+- Evil80 🔧 `feed:6060`
+- EVO75 `36b0:30a9`
+- EVO80 `36b0:300e`
 - Evolv75 CE `7865:0e75`
+- Evyd13 Atom47 rev2 🔧 `4705:8e66`
+- Evyd13 Atom47 rev3 🔧 `4705:0e6d`
+- Evyd13 Atom47 rev4 🔧 `4705:8446`
+- Evyd13 Atom47 rev5 🔧 `4705:92ea`
 - Evyd13 Eon40 `4705:0140`
 - Evyd13 Eon65 `4705:aeb4`
 - Evyd13 Eon75 `4705:5c62`
@@ -634,36 +1245,74 @@
 - Evyd13 GH80-1800 `4705:8b23`
 - Evyd13 GH80-3700 `4705:633a`
 - Evyd13 Gud70 `4705:198b`
+- Evyd13 J-01 🔧 `4705:0143`
+- Evyd13 Lex60 🔧 `7353:0160`
+- Evyd13 Minitomic 🔧 `4705:0145`
+- Evyd13 MX-5160 🔧 `4705:5160`
 - Evyd13 nt210 `4705:cc3f`
 - Evyd13 nt650 `4705:d5df`
 - Evyd13 nt660 `4705:1f02`
 - Evyd13 nt750 `4705:3320`
 - Evyd13 nt980 `4705:aaf8`
+- Evyd13 OmronTKL 🔧 `4705:ea78`
 - Evyd13 Plain60 `4705:0160`
+- Evyd13 PocketType 🔧 `4705:fa7d`
 - Evyd13 Quackfire `4705:87c9`
+- Evyd13 Solheim68 🔧 `4705:7bff`
 - Evyd13 ta-65 `4705:7465`
 - Evyd13 Wasdat `4705:c474`
 - Evyd13 Wasdat Code `4705:b00e`
 - Evyd13 Wonderland `4705:a71c`
+- Exclusive / E-Team E6-V2 LE 🔧 `feed:6060`
+- Exclusive / E-Team E6-V2 OE 🔧 `feed:6060`
+- Exclusive / E-Team E7-V1 SE 🔧 `feed:7051`
+- Exclusive / E-Team E7V2 🔧 `4558:e702`
 - Exent 65% `5143:4558`
+- Explore `342d:e3a0`
+- Eye Oh Designs babyv 🔧 `feed:0000`
+- Eye Oh Designs humble40 🔧 `feed:6834`
+- Eye Oh Designs sprh 🔧 `feed:0000`
+- eye oh designs the boulevard 🔧 `feed:0000`
 
-### F (36)
+### F (84)
 
 - F.Me Macropad `4b5a:8008`
+- falsonix/fx19 🔧 `4658:0000`
 - FancyAlice66 `eced:3663`
+- farfalleflickan nack 🔧 `da12:6060`
+- farmakon GH80-3000 🔧 `feed:3000`
+- farmakon Toad 🔧 `feed:6776`
+- farmakon XMMX 🔧 `feed:6776`
+- fatotesa 🔧 `5347:0000`
 - FAve 65H `4c58:0007`
 - FAve 84H `4c58:0004`
 - FAve 87H `4c58:0003`
 - FAve65S ✚ `4552:0011`
 - FC660C `4853:660c`
 - FC980C `4853:980c`
+- FedorSosnin SiCK-PAD 🔧 `feed:da20`
 - Feels65 `04d8:e965`
+- Feker 61 `320f:fa12`
+- Feker Alice 80 `320f:5055`
+- Feker IK65 `320f:5055`
+- Fengz Tetris 🔧 `feed:6060`
+- Fernando "ManoShu" Rodrigues BareDev (rev1) 🔧 `1209:4126`
 - Ferris Sweep `c2ab:3939`
 - fine!40 `a059:4564`
 - FJLabs TF60 ANSI `7074:1004`
 - FJLabs TF60 RGB V2 `7074:1005`
 - FJLabs TF65 RGB V2 `7074:1007`
+- FL980 `0c45:5004`
 - Flame 60 `434c:464c`
+- FLASHQUARK Horizon_Z 🔧 `4b42:0223`
+- Flehrad downbubble 🔧 `feed:0000`
+- Flehrad Numbrero 🔧 `feed:6060`
+- Flehrad Trade Station 🔧 `feed:6060`
+- Fleuron v1 🔧 `feed:6060`
+- floookay pluckey 🔧 `f100:91ce`
+- floookay zwerg 🔧 `f100:7eee`
+- florent@linguenheld.fr chew/mono 🔧 `feed:0000`
+- florent@linguenheld.fr chew/split 🔧 `feed:0000`
 - Flowerpad `4d61:466c`
 - FLX Virgo `4658:5647`
 - FLXLB Zplit `7076:0001`
@@ -672,74 +1321,139 @@
 - FoldKB Rev. 1 `cb10:1258`
 - FoldKB Rev. 1a `cb10:1358`
 - FoldKB Rev. 2 `cb10:2358`
+- foostan Corne v4 🔧 `4653:0004`
+- foostan Corne v4 mini 🔧 `4653:0104`
+- FootFingers Puca 🔧 `4646:0002`
 - Forever65 `4e53:0f65`
+- Forward Slash FS streampad 🔧 `5363:3333`
 - Foundation `4d4c:0180`
 - Foundation Gamma `525c:e3eb`
+- Fox Lab Time 80 Reforged 🔧 `464c:0006`
+- Fox Lab Time80 🔧 `464c:0005`
+- Fox-Lab Orange75 🔧 `feeb:6060`
+- FR4Boards unix60 🔧 `4652:5558`
+- Frank Adams converter/thinkpad_t6x/pico_t61 🔧 `feed:baca`
 - franky36 `1209:3336`
+- Fredrik A. Kristiansen iso85k 🔧 `d666:cafe`
+- FREE WING bstk100 🔧 `feed:b100`
 - FreebirdTKL `75fa:0088`
+- Freya splaytoraid 🔧 `2004:cb00`
+- Freya wireless `1ea7:d084`
 - Friedrich `6481:b4a2`
 - FRL84 `7c10:0f84`
+- frobiac blackbowl 🔧 `6033:1d50`
+- frobiac blackflat 🔧 `6033:1d50`
+- frobiac hypernano 🔧 `6033:1d50`
+- frobiac redtilt 🔧 `6033:1d50`
 - Frog Pad `5453:0004`
 - Frooastboard Nano `4642:6f21`
 - Frooastboard Walnut `4642:776e`
+- Fruitykeeb Fruitbar 🔧 `666b:6661`
+- Fruitykeeb Fruitbar r2 🔧 `666b:6662`
+- fruitykeeb ristretto 🔧 `666b:7273`
 - Frusta Fundamental `614d:0001`
+- FT Mars 6.5 🔧 `20a0:422f`
+- fudanchii kbod 🔧 `feed:6060`
+- FUJITSU T111 🔧 `feed:6faa`
+- FungoSplit 🔧 `5892:1233`
+- Fusion `320f:5055`
+- Fusion `320f:5088`
 - Fuyu `7a79:0087`
 - Fuyu Hotswap `7a79:4648`
 
-### G (62)
+### G (115)
 
+- g Heavy Industries Butter Stick 🔧 `feed:1337`
+- g Heavy Industries ErgoTaco 🔧 `feed:1337`
+- g Heavy Industries Georgi 🔧 `feed:1337`
+- g Heavy Industries Gergo 🔧 `feed:1307`
+- g Heavy Industries GergoPlex 🔧 `6b0a:0002`
 - G_IDB60 `7070:3508`
 - G-Boy `4b65:6762`
 - G60R-H `4257:4753`
 - G60R-S `4257:4752`
 - GA15.0 `6776:6135`
-- Galatea `7c10:8801`
+- gabrielkim13 Meck TKL 🔧 `474b:0001`
 - Galatea `7c10:8802`
+- Galatea `7c10:8801`
 - Galatea Rev3 `7c10:8803`
+- Galaxy100 `36b0:30c7`
+- galile0 glyphkbd_v2 🔧 `4744:0001`
+- GamaKay TK75 HE V2 VIA (Option B) `3151:502b`
 - Gamdias Hermes 7 Colors `9856:7070`
+- garykong BAJJAK 🔧 `1209:0002`
 - Gas75 `c0b0:6060`
+- GDEK `91de:0001`
 - Geekboards Macropad v2 `0483:a372`
+- Geekboards Tester 🔧 `feed:1319`
+- geekhack jd40 🔧 `feed:6060`
+- geekhack JD45 🔧 `feed:6060`
+- Geigeigeist Klor 🔧 `3a3c:0001`
 - Geistmaschine Geist `676d:0001`
 - Geistmaschine Macropod `676d:0004`
 - Geminate60 `7764:676d`
 - Gen One G1_65 `e720:0001`
+- GEN ONE LLC Eclipse65 🔧 `feed:2222`
 - Gentleman 65 `00fa:2020`
 - Gentoo `ca04:000f`
 - Gentoo HS `ca04:0010`
+- Geonix rev.2 `36b0:3062`
+- GEONIX REV.2.5 `36b0:313b`
+- GEONIX REV.2.5 1U `36b0:313f`
 - GeonWorks Frog Mini FM-H `6777:2d28`
 - GeonWorks Frog Mini FM-S `6777:2d33`
+- GG Keyboards Genesis Hotswap 🔧 `bb00:d4d3`
+- GG Keyboards Genesis Solder 🔧 `bb00:d4d2`
 - gg86 `0007:0007`
 - GH60 Rev C `4335:0001`
 - GH60 Satan `4335:0002`
+- GH60 v1.3 🔧 `feed:0000`
+- GhostSeven Bento Macropad Rev. 1 🔧 `feed:dad3`
 - Ghoul `c01d:fc87`
-- GHS.JEM `0645:1003`
 - GHS.JEM `0645:2003`
+- GHS.JEM `0645:1003`
 - GHS.RAR `0645:0001`
 - GHS.XLS `0645:0002`
 - Gin V2 `9624:0005`
 - Gingham `8968:4748`
 - ginkgo65 `6653:3365`
 - ginkgo65hot `6653:3366`
+- github.com/sowbug Theone 🔧 `49f5:3249`
 - Gizmo Engineering GK6 `6532:0001`
 - GKB-M16 `474b:4201`
 - Glacier `04d8:e890`
 - glacier80 `0410:6060`
+- Glare 60 HS MX WK ✚ `6369:6c06`
 - Glare 60 MX HHKB ✚ `6369:6be4`
 - Glare 60 MX WK ✚ `6369:6be2`
 - Glare 60 MX WKL ✚ `6369:6be3`
 - Glitch `7033:3568`
+- GMMK FULL ANSI `0c45:652f`
+- GMMK FULL ISO `0c45:652f`
 - GMMK Numpad `320f:5088`
 - GMMK Pro `320f:5044`
+- GMMK TKL ANSI `0c45:652f`
+- GMMK TKL ISO `0c45:652f`
 - GMMK V2 65 ANSI `320f:5045`
 - GMMK V2 65 ISO `320f:504a`
 - GMMK V2 96 ANSI `320f:504b`
 - GMMK V2 96 ISO `320f:505a`
+- GMMK3 100% ANSI `504b:320f`
+- GMMK3 100% ISO `504b:320f`
+- GMMK3 65% ANSI `504b:320f`
+- GMMK3 65% ISO `504b:320f`
+- GMMK3 75% ANSI `504b:320f`
+- GMMK3 75% ISO `504b:320f`
 - GodSpeed75 `544b:0006`
 - gok TypeK ✚ `7179:8475`
 - GoN NERD TKL `4e45:5244`
 - GoN NerD60 `4e45:3630`
+- Gondolindrim X Dark Magnum Ergo 1 🔧 `4744:4d45`
+- GoTakigawa NEWGAME40 🔧 `feed:0000`
+- Gowla Macro Board 🔧 `feed:e9b6`
 - GPAD8-2R `474b:4202`
 - GrayStudio Aero75 Hotswap `4753:3075`
+- GrayStudio BD60 🔧 `4753:4060`
 - Graystudio COD67 `4753:1000`
 - Graystudio HB85 `4753:2000`
 - Graystudio Space65 `4753:3000`
@@ -749,9 +1463,23 @@
 - Graystudio Think6.5 V3 `4753:4003`
 - GreatPad `474b:4203`
 - GREATSWORD80 `980e:998f`
+- GreenJack zErgo 🔧 `feed:b92b`
+- GreenKeys Gravity-45 🔧 `1209:9121`
+- Grid PRESS 🔧 `feed:7539`
 - GSKT-00 `4b43:6061`
+- gtips reviung33 🔧 `feed:516d`
+- gtips reviung39 🔧 `feed:5f10`
+- gtips reviung46 🔧 `4e95:4e19`
+- gtips reviung5 🔧 `5c06:4f0d`
+- gtips reviung53 🔧 `4e94:4e09`
+- gtips reviung61 🔧 `feed:7c1a`
+- Guido Bartolucci andean_condor 🔧 `feed:0000`
+- Gumorr GummyKey 🔧 `aa12:0001`
+- GustawXYZ dactyl_manuform_pi_pico 🔧 `feed:0000`
+- GUTS WECAT4 `342d:e47e`
+- gzowski Somei70 🔧 `73ca:6f64`
 
-### H (60)
+### H (121)
 
 - h08 `04d8:e8e9`
 - h10 `04d8:ebd8`
@@ -762,16 +1490,26 @@
 - h65_hotswap `04d8:e8b7`
 - h660s `04d8:eb1b`
 - h75 - Singa V3 `04d8:ec9a`
+- H7S-60MX-6.25U `0483:5302`
 - h87_g2 `4069:0001`
 - h87a `04d8:ece9`
 - h88 `04d8:eca2`
 - had60 `4849:060f`
+- haesbaert amigopunk 🔧 `feed:1805`
 - Halfkey `5a57:0001`
+- Halokeys Elemental75 🔧 `ea0b:ea75`
+- Han Chen AMJ40 🔧 `00d8:6072`
+- Han Chen AMJ60 🔧 `00d8:6066`
+- Han Chen AMJ84 🔧 `00d8:6068`
+- Han Chen AMJ96 🔧 `00d8:6074`
 - han60 `4842:fb60`
 - Hand 88 `8968:3838`
 - HAND Engineering Fidelity `fb9c:4d1b`
 - handwire `af01:0001`
+- Handwired K-Numpad17 🔧 `feed:6060`
 - Handwired K552 Kumara `7516:5104`
+- Handwired Tritium Numpad 🔧 `feed:6060`
+- handwired/fabiclawz/alpha_fs 🔧 `4643:0001`
 - Hannah60 RGB `4d4c:6001`
 - Hannah60 RGB V2 `4d4c:6002`
 - Hannah65 `4d4c:6500`
@@ -779,42 +1517,93 @@
 - Hannah910 Rev.1 `4d4c:9101`
 - Hannah910 Rev.2 `4d4c:9102`
 - Hannah910 Rev.3 `4d4c:9103`
+- Hardlineworks OTD-PLUS 🔧 `484c:0087`
+- Harry Cutts TwentyPad 🔧 `feed:209d`
 - Hasu Alps64 `6873:6464`
+- Hasyim Ashari ASH-1800 🔧 `feed:1800`
+- Hawtkeys shorty 🔧 `5453:5400`
+- Hazel Bad Wings 🔧 `4a48:4257`
+- Hazel Bad Wings v2 🔧 `4a48:4258`
 - hbcp `04d8:ece8`
+- Heer Works HEER S1 🔧 `4857:5331`
+- Heliar wm1 hotswap 🔧 `feed:d070`
 - Helios `5757:0001`
 - heliotrope `3141:4466`
 - Helix rev3 4rows `3265:0004`
 - Helix rev3 5rows `3265:0003`
+- HellSingCoder Lime 🔧 `0666:2784`
 - Helpo `525c:c89f`
+- Henning Cordes epssp75 🔧 `6863:0075`
+- Henrik O. Sørensen AT101ish 🔧 `feed:0101`
+- Henrik O. Sørensen Omnikey-(ish) 🔧 `feed:0666`
 - Hercules80_Y&R `aa96:aaeb`
+- HereVoLand Buff75 🔧 `b727:b727`
+- herpiko UNK 🔧 `feed:3060`
 - Herringbone `b16b:04e5`
 - Herringbone Pro `b16b:440b`
 - Hex ARC `5050:65ac`
 - Hex.4B `4d4c:0675`
 - Hex.6C `4d4c:6c01`
+- Hexwire Atreus50 🔧 `bb80:040d`
+- Hexwire Magicforce 61 🔧 `feed:6060`
+- Hexwire Magicforce 68 🔧 `feed:6060`
+- Hexwire Numpad 20 🔧 `bb80:0504`
+- Hexwire Ortho 5x13 🔧 `bb80:050d`
+- Heyzeus Atreyu 🔧 `feed:0001`
+- hfd ac001 🔧 `fffe:0001`
+- HFD K61 `0c45:8006`
 - HHKB `4848:0001`
 - HHKB JP `4848:0002`
 - HHKB Lite 2 `88b2:88b2`
+- Hi-Tek AIM-65 🔧 `feed:0f34`
+- HID Technologies Bastyl 🔧 `a8f7:1827`
+- Hiexa 65 `342d:e46c`
+- Hiexa 75 `342d:e46d`
+- Hiexa 80 `342d:e46e`
+- Hiexa Pad `342d:e46f`
+- hineybush hineyG80 🔧 `feed:6060`
+- HK6812W `342d:e40b`
+- HnahKB Freyr 🔧 `feed:1895`
+- HnahKB Hnah108 🔧 `feed:0000`
+- HnahKB Hnah40 🔧 `feed:0000`
+- HnahKB Hnah40V2 🔧 `feed:0000`
+- HnahKB Stella 🔧 `feed:0ab7`
+- HnahKB VN66 🔧 `feed:ca2c`
+- HNB DB63v1 Hotswap 🔧 `faad:422d`
+- hnkbd hnk100 🔧 `484e:0002`
+- hnkbd hnk65 🔧 `484e:0001`
+- Hoksi Technology DURGOD Venus (QMK) 🔧 `d60d:7ec6`
 - Hoodrow-G `ca04:0006`
+- HorrorTroll Black E6.5 🔧 `7516:7000`
+- HorrorTroll Lemon40 🔧 `7516:2434`
+- HorrorTroll Nyx 🔧 `7516:5005`
 - hotdox76-v2 `aa96:aaa9`
 - hotDuck `4d53:6844`
+- HP 46010A to USB Keyboard Converter 🔧 `feed:6060`
 - hp69 `416b:0001`
 - HS60 ANSI `8968:4854`
 - HS60 HHKB `8968:4855`
 - HS60 ISO `8968:4853`
+- https://github.com/stapelberg kinT (kint32) 🔧 `1209:345c`
+- https://github.com/stapelberg kinT (kint36) 🔧 `1209:345c`
+- https://github.com/stapelberg kinT (kint41) 🔧 `1209:345c`
+- https://github.com/stapelberg kinT (kintlc) 🔧 `1209:345c`
 - Hub16 `6a6a:4810`
 - Hub20 `6a6a:4414`
 - hubble `4680:1357`
+- hulahermit pteropus 🔧 `feed:0000`
 - Hybrid Blue Ridge ⚡ `6369:6bd0`
+- Hybrid Enso-E ⚡ `6369:6be8`
 - Hybrid Enso-E ⚡ `6369:6bf4`
 - Hybrid Enso-E ⚡ `6369:6bfb`
-- Hybrid Enso-E ⚡ `6369:6be8`
 - Hybrid is0GR ⚡ `6369:6bda`
 - Hybrid Kenban de GO! ⚡ `6369:6bec`
+- Hybrid KVT 🔧 `6565:6520`
 - Hybrid Little Man 40 ⚡ `6369:6bea`
+- Hydrogen Deskpad 🔧 `4d53:4450`
 - Hyper7 v4 `8968:6837`
 
-### I (62)
+### I (94)
 
 - I/O Keyboards Aves 60 `9991:d408`
 - I/O Keyboards Aves65 `9991:9038`
@@ -823,12 +1612,23 @@
 - ibis `04d8:eaa9`
 - IBIS 80 `6653:3380`
 - IBM 122M `8767:5f89`
+- IBM Model M (Yacobo) 🔧 `feed:b155`
+- IBM Model M 122 key 🔧 `feed:0000`
+- IBM Model M PC/3270 122 key 🔧 `1209:3270`
+- IBM PC XT Keyboard Converter 🔧 `feed:6512`
+- IBM Terminal to USB Keyboard Converter 🔧 `feed:6535`
+- Ibnu D. Aji Alicia Cook 🔧 `feed:6955`
+- Ibnu D. Aji Gurindam 🔧 `1209:6974`
+- ibnuda squiggle 🔧 `1209:6969`
+- iceage fraserqaz 🔧 `feed:6060`
 - idb 60 `494b:0001`
+- Idle Builds dinkey32_30 🔧 `feed:3230`
+- Idle Builds dinkey34 🔧 `feed:3400`
 - IDOBAO ID42 `6964:0042`
 - IDOBAO ID61 `6964:0061`
 - IDOBAO ID63 `6964:0063`
-- IDOBAO ID67 `6964:0067`
 - IDOBAO ID67 `6964:0267`
+- IDOBAO ID67 `6964:0067`
 - IDOBAO ID75 `6964:0075`
 - IDOBAO ID80 `6964:0080`
 - IDOBAO ID80 ISO `6964:0081`
@@ -842,18 +1642,32 @@
 - Idobao x YMDK ID75 `594d:0075`
 - IF875 `4d4c:0875`
 - Igloo `bead:0001`
+- ihotsuno fluorite 🔧 `feed:0000`
 - IK75 `f2e7:1226`
 - ikki68 `696b:0003`
 - ikki68 AURORA `706b:0011`
+- IktaS Pill60 🔧 `4454:5444`
+- illness072 elephant42 🔧 `4649:0721`
+- ilovbee B87 `342d:e469`
 - imi60 `eb69:6005`
 - imi60-HS `eb69:6009`
+- iNETT Studio SQUARE 80 % Hotswap Layout I 🔧 `694e:6060`
 - Infinity 87 `4d4c:8701`
 - Infinity 87 `4d4c:8710`
 - Infinity 87 Rev.2 `4d4c:8702`
 - Infinity 88 `4d4c:8802`
 - Infinity CE `4d4c:8801`
+- Inland V83P 🔧 `fffe:001b`
+- Input:Club Infinity 60% (QMK) 🔧 `1c11:b04d`
+- Input:Club Infinity Ergodox (QMK) 🔧 `1c11:b04d`
+- Input:Club K-Type (QMK) 🔧 `1c11:b04d`
+- Input:Club Whitefox (QMK) 🔧 `1c11:b04d`
 - Instant60 `ca04:1600`
 - Instant65 `ca04:1565`
+- IO Custom 68 Black `342d:e40b`
+- IO Custom 68 White `342d:e40b`
+- IQUNIX FOX99 `320f:5055`
+- IQUNIX MQ80 `320f:5055`
 - Irene `1434:3000`
 - Iris CE Rev. 1 `cb10:1556`
 - Iris LM-G Rev. 1 `cb10:1656`
@@ -874,59 +1688,154 @@
 - Iron165 `5a12:5165`
 - is0 `a103:0012`
 - is0GR `0028:ca04`
+- Isaac Rex Nifty Numpad 🔧 `4e4e:0000`
+- ishtob Boston Meetup Board 🔧 `fb30:26be`
+- ishtob Hadron 🔧 `fb30:5f37`
 - Iskar `de43:1284`
 - ISO Macro `4d65:1200`
 - itstleo40 `4954:0003`
 - itstleo9 `4954:0001`
+- ivndbt LATE-9 🔧 `6961:3032`
+- ivndbt neopad 🔧 `6961:3031`
+- ivndbt OWS 🔧 `6961:3033`
+- iw0rm3r IBM Model M 101/102 🔧 `feed:0000`
 
-### J (27)
+### J (83)
 
+- J2L Designs NCC-1701-KB 🔧 `feed:1701`
 - Jabberwocky `4e50:4a57`
 - Jabberwocky v2 `4e50:4a58`
+- Jacky S7 Elephant Rev1 🔧 `a13b:0007`
+- jacky_studio/piggy60/rev2 🔧 `a13b:1002`
+- JacoBurge TouchPad 🔧 `16d0:0db8`
+- JadooKB JKB2 🔧 `4a4b:3225`
+- jagdpietr drakon 🔧 `feed:7776`
+- James Morgan Terminus Mini 🔧 `feed:6060`
+- James Taylor Space Oddity 🔧 `feed:6060`
+- James Wilson voidhhkb_hotswap 🔧 `4a57:0002`
+- JamesDonkey J2 `362d:1509`
+- jankycaps Janky No.9 🔧 `4e4b:0001`
+- JannikB5825 Shoc 🔧 `feed:6060`
 - Jay60 Rev.1 `4d4c:0600`
+- JBarberU's SNES Macropad 🔧 `feed:0000`
 - JD45 `6582:0004`
+- Jean Bernard ms_sculpt 🔧 `feed:0000`
 - Jelly Epoch `4f53:4a53`
 - Jelly Epoch Hotswap `4f53:4a4c`
 - Jelly Evolv Hotswap_6.25U `4f53:3655`
 - Jelly Evolv Hotswap_7U `4f53:3755`
 - Jelly Evolv solder `4f53:4a56`
+- Jels Boaty 🔧 `6a6b:000b`
 - Jels60 `006a:0060`
 - Jels88 `006a:0088`
+- jeremyscook jcpm2 🔧 `feed:0000`
 - JetVan `feae:8858`
 - Ji-Eun `706c:7904`
 - Jian rev2 `c0de:1337`
 - Jiran `1209:3735`
+- Jirou millipad 🔧 `feed:1a1b`
 - jisplit89 `04d8:eb4f`
+- JJ48_24 & Omar Afzal Gentleman 65 🔧 `00fa:2322`
 - JK01 `4141:0002`
 - JK60 `414c:7760`
 - JK60 RGB `414c:7762`
 - JK65 `414c:7765`
 - JKB65 RGB `4a4b:ef6a`
+- JKDLAB. Binary_Monkey 🔧 `4934:0101`
+- JLC Nearfield 🔧 `0004:0002`
+- jlw Bruce the Keyboard 🔧 `1209:a459`
+- jlw vault 35 WKL universal 🔧 `1209:a457`
+- jmnw Swoop 🔧 `1804:3046`
+- JMWS JM60 🔧 `feed:6464`
 - JNAO `1337:6017`
+- joaofbmaia 6macro 🔧 `feed:0037`
+- Joe Fass tkk 🔧 `feed:0000`
+- joelproko jopr-106-Nl2SR-Cl2nL 🔧 `4dae:1000`
+- John M Daly CO60 rev 1 🔧 `feed:0000`
+- John M Daly CO60 rev 6 🔧 `feed:0000`
+- John M Daly CO60 rev 7 🔧 `feed:0000`
+- John M Daly SteamVan rev1 🔧 `feed:0000`
 - Joker `414c:0795`
+- Jonathan Cameron 2x5keypad 🔧 `feed:2020`
 - Jorne `4753:0001`
+- Jose I. Martinez novem 🔧 `feed:0000`
+- JoshwJB MutePad 🔧 `feed:0000`
+- Jotix Jot50 🔧 `feed:6060`
+- Jotix Jotanck 🔧 `4a4f:5458`
+- Jotix jotlily60 🔧 `4a4f:2332`
+- Jotix JotPad16 🔧 `feed:6060`
+- Joy Art68 `3528:5566`
+- JoyLabs Makey Makey Classic 🔧 `e230:2b74`
 - Joypad `04d8:ea68`
+- jp_smasher k34 🔧 `feed:0000`
 - JP60 `a103:0024`
+- jpe230 big_knob 🔧 `e230:1337`
+- jpsecher Acacia 🔧 `6a70:0001`
+- jpskenn Jones 🔧 `b9dd:175a`
+- jpskenn Unison 🔧 `b9dd:176a`
+- jpuerto96 io_mini1800 🔧 `feed:0000`
+- jrfhoutx Golden Delicious - M0116B 🔧 `feed:0000`
+- JSA Angel 🔧 `feed:0805`
+- Jsck Tennie 🔧 `1eee:1313`
+- jsor-hpoli denial75 🔧 `4a48:0001`
+- JT68 `3555:3666`
+- jtallbean split_65 🔧 `feed:0000`
+- JTM function96v1 🔧 `feed:672a`
+- JTMDesign function96v2 🔧 `2a34:672b`
 - Junco `4413:4a13`
+- jurassic73 split89 🔧 `feed:0000`
+- jyap808 Pando58 🔧 `4a59:3538`
 
-### K (247)
+### K (693)
 
+- k.bigwheel earth_rover 🔧 `feed:ee11`
 - K3 QMK `c001:3667`
+- K3 QMK `3555:3667`
+- K630RGB `b62c:6148`
+- K667-QMK `3555:2238`
+- k717 `342d:e470`
+- k717-ANSI `342d:e50a`
+- K739 `342d:e4b6`
+- K742 `342d:e4bc`
+- K754 `342d:e542`
 - Kabe Don 78S `4b44:3738`
 - Kabe Don 980 `4b44:3938`
 - KabeDon 98e `4b44:3935`
 - kafkaSplit `afc2:bfc2`
+- Kagizaraya Chidori 🔧 `feed:3942`
+- Kagizaraya Halberd 🔧 `feed:0000`
+- Kagizaraya Scythe 🔧 `feed:3941`
+- Kai Eckert Rabbit68 🔧 `feed:68f1`
+- kakunpc angel17 🔧 `feed:0000`
+- kakunpc angel64 alpha 🔧 `feed:0a64`
+- kakunpc angel64 rev1 🔧 `feed:0a64`
+- kakunpc business_card alpha 🔧 `feed:0000`
+- kakunpc business_card beta 🔧 `feed:0000`
+- kakunpc Suihankey 🔧 `feed:0000`
+- kakunpc TheDogKeyboard 🔧 `feed:0000`
 - Kalice `aa04:bb04`
 - Kallos `6369:6b7a`
 - Kamigakushi `414c:0765`
+- kamonanban manta60 🔧 `feed:991d`
 - Kangaroo Rev1 `5845:524f`
+- Kano K1 61Key `342d:e3a1`
 - Kanu Mechlovin `4d4c:4b4e`
 - Kapl `4c41:0001`
 - Katana60 v2 `7272:f03b`
 - Kawayo `6369:6b7f`
 - Kay60 Rev.1 `4d4c:0601`
 - Kay65 `4d4c:6502`
+- kaylynb MechLlama G35 🔧 `ceeb:0035`
 - KB Paradise v60 Type R `7432:0658`
+- kb_elmo BM42 🔧 `a68c:dc9b`
+- kb_elmo Dizzy40 🔧 `a68c:7bb2`
+- kb_elmo Eliza 🔧 `a68c:c762`
+- kb_elmo QEZ 🔧 `a68c:675f`
+- kb-elmo ElmoPad 🔧 `a68c:8b35`
+- kb-elmo GameHand 🔧 `a68c:4d90`
+- kb-elmo ISOlation 🔧 `a68c:4ee6`
+- kb-elmo M0110A USB 🔧 `a68c:db4b`
+- kb-elmo M0116 USB 🔧 `a68c:8f7e`
 - KB03-01 ✚ `d010:0301`
 - KB16-01 `d010:1601`
 - KB83 ✚ `fffe:0007`
@@ -946,74 +1855,347 @@
 - KBD75RGB `4b42:6063`
 - KBD8X HS `7667:0003`
 - KBD8X-MKII `a103:0005`
+- KBDClack kaishi65 🔧 `feed:1a81`
+- KBDFans Agar Mini `9d5b:2507`
+- KBDFans Agar Mini EC `9d5b:2509`
+- KBDfans Boop65 RGB 🔧 `4b42:1000`
+- KBDfans KBD4x 🔧 `feed:0000`
+- KBDfans KBD66 🔧 `feed:bd66`
+- KBDfans kbd67mkiirgb v4 🔧 `4b42:1227`
+- KBDfans KBD8X 🔧 `feed:0000`
 - KBDPad MK3 `4b42:0012`
 - KBDPad MKII `a103:0006`
 - KBO-5000 Rev. 1 `cb10:126a`
 - KBO-5000 Rev. 1a `cb10:136a`
 - KC60 `530a:6ffc`
+- kc60se 🔧 `feed:0000`
+- KD-MM2 hwpm87 🔧 `feed:0001`
 - kd83a_bfg_edition `342d:e392`
 - kd87a_bfg_edition `342d:e393`
+- keawade keaboard 🔧 `feed:9090`
 - Keeb.io BFO-9000 `cb10:1169`
+- Keebart sofle_choc_pro 🔧 `feed:0000`
 - Keebcats Denis `fb9c:b260`
 - Keebcats Dougal `fb9c:b265`
+- Keebfront Vanguard65 🔧 `7074:1823`
+- Keebio BAMFK-4 🔧 `cb10:1114`
+- Keebio Ergodicity 🔧 `cb10:125f`
+- Keebio Fourier 🔧 `cb10:1247`
+- Keebio Laplace 🔧 `cb10:1147`
+- Keebio Levinson 🔧 `cb10:1146`
+- Keebio Nyquist Rev. 1 🔧 `cb10:1156`
+- Keebio Rorschach Rev. 1 🔧 `cb10:1246`
+- Keebio Tragicforce 68 🔧 `cb10:0510`
+- Keebio Tukey 🔧 `cb10:1112`
+- Keebio Viterbi Rev. 1 🔧 `cb10:1157`
 - Keebio Viterbi Rev2 `cb10:2157`
+- Keebio Wavelet 🔧 `cb10:1046`
+- KeebMonkey kbmg68 🔧 `feed:0000`
 - KeebsForAll Freebird60 `adad:fb60`
 - KeebsForAll Freebird75 `6b66:7575`
 - KeebsForAll FreebirdNP Lite `6b66:1013`
 - KeebsForAll FreebirdNP Pro `6b66:1014`
 - Keebwerk MEGA ANSI `8968:4b41`
+- keebwerk. nano. slider 🔧 `03a8:0000`
 - kelowna RGB64 `7764:4c64`
+- kelvinhall05 Southpaw75 🔧 `feed:350c`
+- KEMOVE K94 `36b0:314b`
+- Kenneth Fossen Bouvet Macropad v1 🔧 `feed:0000`
+- keotl 11squares 🔧 `feed:0000`
 - Kepler `5757:0002`
+- Kevin Lockwood Floorboard 🔧 `feed:0000`
+- Kevin M. Ludmila Macropad 🔧 `69cc:6bf6`
 - Key 65 Hotswap `464c:0003`
 - Key 65 Universal `464c:0004`
+- Keybage RadPad 🔧 `4253:5250`
 - KeyBee65 `6265:0001`
 - Keyboard 81 Pro/Q1 Pro ANSI RGB Knob `3434:0610`
+- KeyboardDweebs budgy 🔧 `fabe:0117`
+- KeyboardDweebs crowboard 🔧 `feed:0000`
 - Keyboardio Atreus `1209:2303`
+- Keyboardio Model 01 🔧 `1209:2301`
+- Keycapsss 3w6_2040 🔧 `7983:3357`
+- Keycapsss Kimiko 🔧 `7983:4b69`
+- Keycapsss Kimiko Rev2 🔧 `7983:4b69`
+- Keycapsss Lily58L 🔧 `7983:4c4c`
+- Keycapsss O4L:5x12 🔧 `7983:0512`
+- Keychron C1 `3434:fe20`
+- Keychron C1 Pro 8K ANSI RGB `3434:0521`
+- Keychron C1 Pro 8K ISO RGB `3434:051d`
+- Keychron C1 Pro 8K JIS RGB `3434:051e`
 - Keychron C1 Pro ANSI RGB ✚ `3434:0510`
 - Keychron C1 Pro ANSI White `3434:0513`
 - Keychron C1 Pro V2 ANSI Non-Light `3434:051c`
 - Keychron C1 Pro V2 ANSI RGB ✚ `3434:0516`
 - Keychron C1 Pro V2 ANSI White `3434:0519`
+- Keychron C1 White `05ac:024f`
+- Keychron C100 8K `3434:042c`
+- Keychron C2 Pro 8K ANSI RGB `3434:0522`
+- Keychron C2 Pro 8K ISO RGB `3434:052d`
 - Keychron C2 Pro ANSI RGB ✚ `3434:0520`
 - Keychron C2 Pro ANSI White `3434:0523`
 - Keychron C2 Pro V2 ANSI RGB ✚ `3434:0526`
 - Keychron C2 Pro V2 ANSI White `3434:0529`
+- Keychron C2 RGB `05ac:024f`
+- Keychron C2 White `3434:fe22`
+- Keychron C3 Pro ANSI `3434:0530`
 - Keychron C3 Pro ANSI Red `3434:0430`
 - Keychron C3 Pro ANSI RGB ✚ `3434:0433`
+- Keychron C3 Pro ISO `3434:0531`
+- Keychron C3 Pro ISO Red `3434:0431`
+- Keychron C3 Pro ISO Red `3434:0534`
+- Keychron C3 Pro ISO RGB `3434:0434`
+- Keychron C3 Pro ISO RGB `3434:0535`
+- Keychron C3 Pro JIS `3434:0532`
+- Keychron C3 Pro JIS Red `3434:0432`
+- Keychron C3 Pro JIS RGB `3434:0436`
+- Keychron J5 ANSI Knob `3434:0453`
+- Keychron J5 ANSI RGB `3434:0409`
+- Keychron K0 Max Knob `3434:0a06`
+- Keychron K1 Max ANSI RGB `3434:0a10`
+- Keychron K1 Max ANSI White `3434:0a13`
+- Keychron K1 Max ISO RGB `3434:0a11`
+- Keychron K1 Max ISO White `3434:0a14`
+- Keychron K1 Max JIS RGB `3434:0a12`
+- Keychron K1 Max JIS White `3434:0a15`
+- Keychron K1 Pro ANSI RGB `3434:0210`
+- Keychron K1 Pro ANSI White `3434:0213`
+- Keychron K1 Pro ISO RGB `3434:0211`
+- Keychron K1 Pro ISO White `3434:0214`
+- Keychron K1 Version 6 ANSI RGB `3434:0d10`
+- Keychron K1 Version 6 ANSI WHITE `3434:0d13`
+- Keychron K1 Version 6 ISO RGB `3434:0d11`
+- Keychron K1 Version 6 ISO WHITE `3434:0d14`
+- Keychron K1 Version 6 JIS RGB `3434:0d12`
+- Keychron K1 Version 6 JIS WHITE `3434:0d15`
+- Keychron K10 HE ANSI `3434:0ea0`
+- Keychron K10 HE ISO `3434:0ea1`
+- Keychron K10 Max ANSI RGB `3434:0aa0`
+- Keychron K10 Max ANSI RGB `3434:0aac`
+- Keychron K10 Max ANSI White `3434:0aa3`
+- Keychron K10 Max ISO RGB `3434:0aa1`
+- Keychron K10 Max ISO White `3434:0aa4`
+- Keychron K10 Max JIS RGB `3434:0aa2`
+- Keychron K10 Max JIS White `3434:0aa5`
 - Keychron K10 Pro ANSI RGB `3434:02a0`
 - Keychron K10 Pro ANSI White `3434:02a3`
+- Keychron K10 Pro ISO RGB `3434:02a1`
+- Keychron K10 Pro ISO White `3434:02a4`
+- Keychron K10 Pro JIS RGB `3434:02a2`
+- Keychron K10 Pro JIS White `3434:02a5`
+- Keychron K10 Pro SE2 `3434:0aaa`
+- Keychron K10 Version 2 ANSI `3434:0da3`
+- Keychron K10 Version 2 ANSI RGB `3434:0da0`
+- Keychron K10 Version 2 ISO RGB `3434:0da1`
+- Keychron K10 Version 2 ISO White `3434:0da4`
+- Keychron K10 Version 2 JIS RGB `3434:0da2`
+- Keychron K10 Version 2 JIS White `3434:0da5`
+- Keychron K11 Max ANSI RGB Knob `3434:0ab3`
+- Keychron K11 Max ANSI White Knob `3434:0ab9`
+- Keychron K11 Max ISO RGB Knob `3434:0ab4`
+- Keychron K11 Max ISO White Knob `3434:0aba`
+- Keychron K11 Max JIS RGB Knob `3434:0ab5`
+- Keychron K11 Max JIS White Knob `3434:0abb`
+- Keychron K11 Pro ANSI RGB `3434:02b0`
+- Keychron K11 Pro ANSI RGB Knob `3434:02b6`
+- Keychron K11 Pro ANSI White `3434:02b3`
+- Keychron K11 Pro ANSI White Knob `3434:02b9`
+- Keychron K12 ANSI `3434:fe16`
+- Keychron K12 Pro ANSI RGB `3434:02c0`
+- Keychron K12 Pro ANSI White `3434:02c3`
+- Keychron K13 Max ANSI RGB `3434:0ad0`
+- Keychron K13 Max ANSI White `3434:0ad3`
+- Keychron K13 Max ISO RGB `3434:0ad1`
+- Keychron K13 Max ISO White `3434:0ad4`
+- Keychron K13 Max JIS RGB `3434:0ad2`
+- Keychron K13 Max JIS White `3434:0ad5`
+- Keychron K13 Pro ANSI White `3434:02d3`
+- Keychron K13 Pro ISO RGB `3434:02d1`
+- Keychron K13 Pro ISO White `3434:02d4`
+- Keychron K14 ANSI `3434:fe1a`
+- Keychron K14 Pro ANSI RGB `3434:02e0`
+- Keychron K14 Pro ANSI White `3434:02e3`
+- Keychron K15 Max ANSI Knob `3434:0af3`
+- Keychron K15 Max ANSI Knob RGB `3434:0af0`
+- Keychron K15 Max ISO Knob RGB `3434:0af1`
+- Keychron K15 Max ISO White Knob `3434:0af4`
+- Keychron K15 Max JIS Knob RGB `3434:0af2`
+- Keychron K15 Max JIS White Knob `3434:0af5`
+- Keychron K15 Pro ANSI knob RGB `3434:02f6`
+- Keychron K15 Pro ANSI knob White `3434:02f9`
+- Keychron K17 Max ANSI Knob RGB `3434:0a00`
+- Keychron K17 Max ANSI Knob White `3434:0a03`
+- Keychron K17 Max ISO Knob RGB `3434:0a01`
+- Keychron K17 Max ISO Knob White `3434:0a04`
+- Keychron K17 Max JIS Knob RGB `3434:0a02`
+- Keychron K17 Max JIS Knob White `3434:0a05`
+- Keychron K17 Pro ANSI Knob RGB `3434:0206`
+- Keychron K17 Pro ANSI Knob White `3434:0209`
+- Keychron K17 Pro ISO Knob RGB `3434:0207`
+- Keychron K17 Pro ISO Knob White `3434:020a`
+- Keychron K2 ANSI `3434:fe02`
+- Keychron K2 HE ANSI RGB `3434:0e20`
+- Keychron K2 HE ISO RGB `3434:0e21`
+- Keychron K2 HE JIS RGB `3434:0e22`
+- Keychron K2 ISO `3434:fe03`
+- Keychron K2 Max ANSI RGB `3434:0a20`
+- Keychron K2 Max ANSI White `3434:0a23`
+- Keychron K2 Max ISO RGB `3434:0a21`
+- Keychron K2 Max ISO White `3434:0a24`
+- Keychron K2 Max JIS RGB `3434:0a22`
+- Keychron K2 Max JIS White `3434:0a25`
 - Keychron K2 Pro ANSI RGB `3434:0220`
 - Keychron K2 Pro ANSI White `3434:0223`
 - Keychron K2 Pro ISO RGB `3434:0221`
 - Keychron K2 Pro ISO White `3434:0224`
+- Keychron K2 Version 3 ANSI RGB `3434:0d20`
+- Keychron K2 Version 3 ANSI WHITE `3434:0d23`
+- Keychron K2 Version 3 ISO RGB `3434:0d21`
+- Keychron K2 Version 3 ISO WHITE `3434:0d24`
+- Keychron K2 Version 3 JIS RGB `3434:0d22`
+- Keychron K2 Version 3 JIS WHITE `3434:0d25`
+- Keychron K3 ANSI `3434:fe04`
+- Keychron K3 ISO `3434:fe05`
+- Keychron K3 Max ANSI RGB `3434:0a30`
+- Keychron K3 Max ANSI White `3434:0a33`
+- Keychron K3 Max ANSI White `3434:0a38`
+- Keychron K3 Max ISO RGB `3434:0a31`
+- Keychron K3 Max ISO White `3434:0a34`
+- Keychron K3 Max JIS RGB `3434:0a32`
+- Keychron K3 Max JIS White `3434:0a35`
+- Keychron K3 Pro `3434:0232`
+- Keychron K3 Pro `3434:0235`
 - Keychron K3 Pro ANSI RGB `3434:0230`
 - Keychron K3 Pro ANSI White `3434:0233`
 - Keychron K3 Pro ISO RGB `3434:0231`
 - Keychron K3 Pro ISO White `3434:0234`
+- Keychron K3 Version 3 ANSI RGB `3434:0d30`
+- Keychron K3 Version 3 ANSI WHITE `3434:0d33`
+- Keychron K3 Version 3 ISO RGB `3434:0d31`
+- Keychron K3 Version 3 ISO WHITE `3434:0d34`
+- Keychron K3 Version 3 JIS RGB `3434:0d32`
+- Keychron K3 Version 3 JIS WHITE `3434:0d35`
+- Keychron K4 ANSI `3434:fe06`
+- Keychron K4 HE ANSI `3434:0e40`
+- Keychron K4 HE ISO `3434:0e41`
+- Keychron K4 HE JIS `3434:0e42`
+- Keychron K4 ISO `3434:fe07`
+- Keychron K4 MAX ANSI RGB `3434:0a40`
+- Keychron K4 MAX ANSI White `3434:0a43`
+- Keychron K4 MAX ISO RGB `3434:0a41`
+- Keychron K4 MAX ISO White `3434:0a44`
+- Keychron K4 MAX JIS RGB `3434:0a42`
+- Keychron K4 MAX JIS White `3434:0a45`
+- Keychron K4 Pro `3434:0241`
+- Keychron K4 Pro `3434:0244`
 - Keychron K4 Pro ANSI RGB `3434:0240`
 - Keychron K4 Pro ANSI White `3434:0243`
+- Keychron K4 Version 3 ANSI RGB `3434:0d40`
+- Keychron K4 Version 3 ANSI WHITE `3434:0d43`
+- Keychron K4 Version 3 ISO RGB `3434:0d41`
+- Keychron K4 Version 3 ISO WHITE `3434:0d44`
+- Keychron K4 Version 3 JIS RGB `3434:0d42`
+- Keychron K4 Version 3 JIS WHITE `3434:0d45`
+- Keychron K5 Max ANSI RGB `3434:0a50`
+- Keychron K5 Max ANSI White `3434:0a53`
+- Keychron K5 Max ISO RGB `3434:0a51`
+- Keychron K5 Max ISO White `3434:0a54`
+- Keychron K5 Max JIS RGB `3434:0a52`
+- Keychron K5 Max JIS White `3434:0a55`
+- Keychron K5 Max JIS2 RGB `3434:0a58`
+- Keychron K5 Max JIS2 White `3434:0a57`
+- Keychron K5 Pro ANSI RGB `3434:0250`
+- Keychron K5 Pro ANSI White `3434:0253`
+- Keychron K5 Pro ISO RGB `3434:0251`
+- Keychron K5 Pro ISO White `3434:0254`
+- Keychron K5 Pro JIS RGB `3434:0252`
+- Keychron K5 Pro JIS White `3434:0255`
+- Keychron K5 Version 2 ANSI RGB `3434:0d50`
+- Keychron K5 Version 2 ANSI White `3434:0d53`
+- Keychron K5 Version 2 ISO RGB `3434:0d51`
+- Keychron K5 Version 2 ISO WHITE `3434:0d54`
+- Keychron K5 Version 2 JIS RGB `3434:0d52`
+- Keychron K5 Version 2 JIS WHITE `3434:0d55`
+- Keychron K6 ANSI `3434:fe0a`
+- Keychron K6 HE ANSI `3434:0e60`
+- Keychron K6 ISO `3434:fe0b`
 - Keychron K6 Pro ANSI RGB `3434:0260`
 - Keychron K6 Pro ANSI White `3434:0263`
 - Keychron K6 Pro ISO RGB `3434:0261`
 - Keychron K6 Pro ISO White `3434:0264`
 - Keychron K6 Pro JIS RGB `3434:0262`
+- Keychron K7 ANSI `3434:fe0c`
+- Keychron K7 ISO `3434:fe0d`
+- Keychron K7 Max ANSI RGB `3434:0a70`
+- Keychron K7 Max ISO RGB `3434:0a71`
+- Keychron K7 Max ISO White `3434:0a74`
+- Keychron K7 Max JIS RGB `3434:0a72`
+- Keychron K7 Max JIS V2 RGB `3434:0a76`
+- Keychron K7 Max JIS V2 White `3434:0a77`
+- Keychron K7 Max JIS White `3434:0a75`
+- Keychron K7 Max White ANSI `3434:0a73`
 - Keychron K7 Pro ANSI RGB `3434:0270`
 - Keychron K7 Pro ANSI White `3434:0273`
+- Keychron K7 Pro ISO RGB `3434:0271`
+- Keychron K7 Pro ISO White `3434:0274`
+- Keychron K8 ANSI `3434:fe0e`
+- Keychron K8 HE ANSI `3434:0e80`
+- Keychron K8 HE ISO `3434:0e81`
+- Keychron K8 HE JIS `3434:0e82`
+- Keychron K8 ISO `3434:fe0f`
+- Keychron K8 Max ANSI RGB `3434:0a80`
+- Keychron K8 Max ANSI White `3434:0a83`
+- Keychron K8 Max ISO RGB `3434:0a81`
+- Keychron K8 Max ISO White `3434:0a84`
+- Keychron K8 Max JIS RGB `3434:0a82`
+- Keychron K8 Max JIS White `3434:0a85`
 - Keychron K8 Pro ANSI RGB `3434:0280`
 - Keychron K8 Pro ANSI White `3434:0283`
 - Keychron K8 Pro ISO RGB `3434:0281`
 - Keychron K8 Pro ISO White `3434:0284`
 - Keychron K8 Pro JIS RGB `3434:0282`
 - Keychron K8 Pro JIS White `3434:0285`
+- Keychron K8 Version 2 ANSI RGB `3434:0d80`
+- Keychron K8 Version 2 ANSI WHITE `3434:0d83`
+- Keychron K8 Version 2 ISO RGB `3434:0d81`
+- Keychron K8 Version 2 ISO White `3434:0d84`
+- Keychron K8 Version 2 JIS RGB `3434:0d82`
+- Keychron K8 Version 2 JIS White `3434:0d85`
+- Keychron K9 Max ANSI RGB `3434:0a90`
+- Keychron K9 Max ANSI White `3434:0a93`
+- Keychron Lemokey X0 🔧 `362d:0200`
 - Keychron Q0 `3434:0130`
+- Keychron Q0 HE Knob `3434:0b00`
+- Keychron Q0 Max Knob `3434:0800`
 - Keychron Q0 Plus `3434:0131`
+- Keychron Q1 HE ANSI Knob `3434:0b10`
+- Keychron Q1 HE ISO Knob `3434:0b11`
+- Keychron Q1 HE ISO Knob `3434:0b12`
+- Keychron Q1 Max ANSI Knob `3434:0810`
+- Keychron Q1 Max ISO Knob `3434:0811`
+- Keychron Q1 Max JIS Knob `3434:0812`
 - Keychron Q1 Pro ISO RGB Knob `3434:0611`
 - Keychron Q10 ANSI Knob `3434:01a1`
 - Keychron Q10 ISO Knob `3434:01a3`
+- Keychron Q10 Max ANSI Knob `3434:08a0`
+- Keychron Q10 Max ISO knob `3434:08a1`
+- Keychron Q10 Pro ANSI knob `3434:06a0`
+- Keychron Q10 Pro ISO knob `3434:06a1`
 - Keychron Q11 ANSI Knob ✚ `3434:01e0`
 - Keychron Q11 ISO Knob ✚ `3434:01e1`
 - Keychron Q12 ANSI Knob `3434:01d1`
+- Keychron Q12 HE ANSI Knob `3434:0bc0`
+- Keychron Q12 HE ISO Knob `3434:0bc1`
 - Keychron Q12 ISO Knob `3434:01d3`
+- Keychron Q12 MAX ANSI Knob `3434:08c3`
+- Keychron Q13 Max ANSI Knob `3434:08d0`
+- Keychron Q13 Max JIS Knob `3434:08d2`
+- Keychron Q13 Pro ANSI knob `3434:06d0`
+- Keychron Q13 Pro ISO knob `3434:06d1`
+- Keychron Q14 Max ANSI Knob `3434:08e0`
+- Keychron Q14 Pro ANIS Knob `3434:06e0`
+- Keychron Q14 Pro ISO Knob `3434:06e1`
+- Keychron Q15 Max ANSI Knob `3434:08f0`
 - Keychron Q1V1 ANSI `3434:0100`
 - Keychron Q1V1 ANSI Knob `3434:0101`
 - Keychron Q1V1 ISO `3434:0102`
@@ -1026,77 +2208,151 @@
 - Keychron Q1V2 JIS Knob `3434:010b`
 - Keychron Q2 ANSI `3434:0110`
 - Keychron Q2 ANSI Knob `3434:0111`
+- Keychron Q2 HE ANSI Knob `3434:0b20`
 - Keychron Q2 ISO `3434:0112`
 - Keychron Q2 ISO Knob `3434:0113`
 - Keychron Q2 JIS `3434:0114`
 - Keychron Q2 JIS Knob `3434:0115`
+- Keychron Q2 Max ANSI Knob `3434:0820`
+- Keychron Q2 Max ISO Knob `3434:0821`
+- Keychron Q2 Pro ANSI Knob `3434:0620`
+- Keychron Q2 Pro ISO Knob `3434:0621`
 - Keychron Q3 ANSI `3434:0120`
 - Keychron Q3 ANSI Knob `3434:0121`
+- Keychron Q3 HE ANSI Knob `3434:0b30`
+- Keychron Q3 HE ISO Knob `3434:0b31`
+- Keychron Q3 HE JIS Knob `3434:0b32`
 - Keychron Q3 ISO `3434:0122`
 - Keychron Q3 ISO Knob `3434:0123`
 - Keychron Q3 JIS `3434:0124`
 - Keychron Q3 JIS Knob `3434:0125`
+- Keychron Q3 Max ANSI Knob `3434:0830`
+- Keychron Q3 Max ISO Knob `3434:0831`
+- Keychron Q3 Pro `3434:0630`
+- Keychron Q3 Pro ANSI Knob `3434:0633`
+- Keychron Q3 Pro ISO Knob `3434:0631`
 - Keychron Q4 ANSI `3434:0140`
+- Keychron Q4 HE ANSI `3434:0b40`
 - Keychron Q4 ISO `3434:0142`
+- Keychron Q4 Pro ANSI `3434:0640`
+- Keychron Q4 Pro ISO `3434:0641`
 - Keychron Q5 ANSI `3434:0150`
 - Keychron Q5 ANSI Knob `3434:0151`
+- Keychron Q5 HE ANSI Knob `3434:0b50`
+- Keychron Q5 HE ISO Knob `3434:0b51`
+- Keychron Q5 HE JIS Knob `3434:0b52`
 - Keychron Q5 ISO `3434:0152`
 - Keychron Q5 ISO Knob `3434:0153`
+- Keychron Q5 Max ANSI Knob `3434:0850`
+- Keychron Q5 Max ISO Knob `3434:0851`
+- Keychron Q5 Max JIS Knob `3434:0852`
+- Keychron Q5 Pro ANSI Knob `3434:0650`
+- Keychron Q5 Pro ISO Knob `3434:0651`
 - Keychron Q6 ANSI `3434:0160`
 - Keychron Q6 ANSI Knob `3434:0161`
+- Keychron Q6 HE ANSI Knob `3434:0b60`
+- Keychron Q6 HE ISO Knob `3434:0b61`
+- Keychron Q6 HE JIS Knob `3434:0b62`
 - Keychron Q6 ISO `3434:0162`
 - Keychron Q6 ISO Knob `3434:0163`
+- Keychron Q6 Max ANSI Knob `3434:0860`
+- Keychron Q6 Max ISO Knob `3434:0861`
+- Keychron Q6 Pro ANSI Knob `3434:0660`
+- Keychron Q6 Pro ISO Knob `3434:0661`
 - Keychron Q60 `3434:01c0`
+- Keychron Q60 Max `3434:08c0`
 - Keychron Q65 `3434:01b1`
+- Keychron Q65 Max ANSI Knob `3434:08b0`
+- Keychron Q7 `3434:0171`
 - Keychron Q7 ANSI `3434:0170`
 - Keychron Q7 ISO `3434:0172`
 - Keychron Q8 ANSI `3434:0180`
 - Keychron Q8 ANSI Knob `3434:0181`
 - Keychron Q8 ISO `3434:0182`
 - Keychron Q8 ISO Knob `3434:0183`
+- Keychron Q8 Max ANSI Knob `3434:0880`
+- Keychron Q8 Pro ANSI Knob `3434:0680`
+- Keychron Q8 Pro ISO Knob `3434:0681`
 - Keychron Q9 ANSI `3434:0190`
 - Keychron Q9 ANSI Knob `3434:0191`
 - Keychron Q9 ISO `3434:0192`
 - Keychron Q9 ISO Knob `3434:0193`
 - Keychron Q9 Plus ANSI Knob ✚ `3434:0194`
+- Keychron R3 ANSI RGB `3434:1430`
+- Keychron R3 ANSI RGB `3434:1433`
+- Keychron R3 JIS RGB `3434:1432`
+- Keychron R5 ANSI RGB `3434:1450`
+- Keychron R6 ANSI RGB `3434:1460`
+- Keychron R6 ANSI RGB `3434:1463`
 - Keychron S1 ANSI RGB `3434:0410`
 - Keychron S1 ANSI White `3434:0411`
+- Keychron V1 8K ANSI Knob `3434:0f10`
 - Keychron V1 ANSI `3434:0310`
 - Keychron V1 ANSI Knob `3434:0311`
+- Keychron V1 BR Knob `3434:0317`
 - Keychron V1 ISO `3434:0312`
 - Keychron V1 ISO Knob `3434:0313`
 - Keychron V1 JIS `3434:0314`
 - Keychron V1 JIS Knob `3434:0315`
+- Keychron V1 Max ANSI Knob `3434:0913`
+- Keychron V1 Max ISO Knob `3434:0914`
+- Keychron V1 Max JIS Knob `3434:0915`
 - Keychron V10 ANSI Knob `3434:03a1`
 - Keychron V10 ISO Knob `3434:03a3`
+- Keychron V10 Max ANSI Knob `3434:09a0`
+- Keychron V10 Max ISO Knob `3434:09a1`
 - Keychron V2 `3434:0320`
 - Keychron V2 ANSI Knob `3434:0321`
+- Keychron V2 BR Knob `3434:0327`
 - Keychron V2 ISO `3434:0322`
 - Keychron V2 ISO Knob `3434:0323`
 - Keychron V2 JIS `3434:0324`
 - Keychron V2 JIS Knob `3434:0325`
+- Keychron V2 Max ANSI Knob `3434:0920`
+- Keychron V2 Max ISO Knob `3434:0921`
+- Keychron V2 Max JIS Knob `3434:0922`
+- Keychron V3 8K ANSI Knob `3434:0f30`
+- Keychron V3 8K ISO Knob `3434:0f31`
 - Keychron V3 ANSI `3434:0330`
 - Keychron V3 ANSI Knob `3434:0331`
+- Keychron V3 BR Knob `3434:0337`
 - Keychron V3 ISO `3434:0332`
 - Keychron V3 ISO Knob `3434:0333`
 - Keychron V3 JIS `3434:0334`
 - Keychron V3 JIS Knob `3434:0335`
+- Keychron V3 Max ANSI Knob `3434:0933`
+- Keychron V3 Max ISO Knob `3434:0934`
+- Keychron V3 Max JIS Knob `3434:0935`
 - Keychron V4 ANSI `3434:0340`
 - Keychron V4 ISO `3434:0342`
+- Keychron V4 Max ANSI `3434:0940`
+- Keychron V4 MAX ISO `3434:0941`
 - Keychron V5 ANSI `3434:0350`
 - Keychron V5 ANSI Knob `3434:0351`
 - Keychron V5 ISO `3434:0352`
 - Keychron V5 ISO Knob `3434:0353`
+- Keychron V5 Max ANSI Knob `3434:0950`
+- Keychron V5 Max ISO Knob `3434:0951`
+- Keychron V5 Max JIS Knob `3434:0952`
+- Keychron V6 8K ANSI Knob `3434:0f60`
+- Keychron V6 8K ISO Knob `3434:0f61`
 - Keychron V6 ANSI `3434:0360`
 - Keychron V6 ANSI Knob `3434:0361`
+- Keychron V6 BR Knob `3434:0367`
 - Keychron V6 ISO `3434:0362`
 - Keychron V6 ISO Knob `3434:0363`
+- Keychron V6 Max ANSI Knob `3434:0960`
+- Keychron V6 Max ISO Knob `3434:0961`
+- Keychron V6 Max JIS Knob `3434:0962`
+- Keychron V6 Version 2 `3434:0368`
 - Keychron V7 ANSI `3434:0370`
 - Keychron V7 ISO `3434:0372`
 - Keychron V8 ANSI `3434:0380`
 - Keychron V8 ANSI Knob `3434:0381`
 - Keychron V8 ISO `3434:0382`
 - Keychron V8 ISO Knob `3434:0383`
+- Keychron V8 Max ANSI Knob `3434:0980`
+- Keychron V8 Max ISO Knob `3434:0981`
 - Keycult 1800 `8968:6338`
 - Keycult 60 `8968:6339`
 - Keycult 65 `8968:6335`
@@ -1105,49 +2361,103 @@
 - KeyDeck8 `4d76:3031`
 - Keygem KG60 ANSI `4b47:0001`
 - Keygem KG65 RGB V2 `4b47:0002`
+- Keyhive Honeycomb 🔧 `feed:acc8`
+- KeyPCB Fractal 🔧 `feed:6060`
+- KeyPCB/Keebio BDN9-BLE 🔧 `cb10:1134`
+- Keyprez Unicorn 🔧 `6b7a:7563`
+- Keys of Kings Twokey 🔧 `feed:ae12`
 - Keyspensory KP60 `4b50:0060`
+- Keystone Caps Game Roy ADVANCE 🔧 `feed:6060`
 - KF87 `7074:0006`
+- Kibou Fukuro 🔧 `586a:0003`
+- kibou harbour 🔧 `586a:a002`
+- kibou suisei 🔧 `586a:0065`
+- kibou winter 🔧 `586a:a003`
+- KiiBOOM Jade75 `342d:e4fe`
+- KiiBOOM LOOP 65 `342d:e473`
+- KiiBOOM LOOP 75 `342d:e472`
 - Kikkou `6d65:6060`
+- Kinesis Classic/Advantage/Contoured 🔧 `feed:6060`
+- Kingly-Keys SMD-2% Milk 🔧 `feed:b195`
+- Kingly-Keys SOAP 🔧 `feed:0003`
+- Kingly-Keys The Ave. Ortholinear 🔧 `4b4b:1225`
+- Kingly-Keys The Ave. Staggered 🔧 `4b4b:1225`
+- Kingly-Keys The Little Foot 🔧 `feed:6060`
+- Kingly-Keys The_RoPro 🔧 `feed:0002`
 - Kintsugi `4450:0001`
 - Kira80 `6986:c583`
+- KiwiKeebs MacroBoard v.1.0 🔧 `4b51:4712`
+- KiwiKeebs MacroBoard v.2.0 🔧 `4b51:4712`
 - KiwiKey Borderland `4b57:424c`
 - KiwiKey Kawii9 `4b57:0303`
 - KiwiKey Wanderland `4b57:574c`
+- KJ-Modify RS40 🔧 `4b4a:5253`
+- kjeller Orbiter 🔧 `feed:baba`
 - KK65 `6b6b:0001`
 - kk980 `404a:0002`
+- KKC Keyote Wily-H625 🔧 `5750:5053`
+- KKC Keyote Wily-H700 🔧 `5750:5052`
+- KKC Keyote Wily-S 🔧 `5750:5051`
 - KL-90 `04d8:ea53`
+- Klackygears Brain 🔧 `4a53:0001`
+- klackygears eek! 🔧 `4a53:0002`
+- klackygears Ein_60 🔧 `4a53:0003`
 - KLC Dolice `4c58:0005`
 - Klein_HS `4552:0004`
 - Klein_SD `4552:0005`
+- kleshwong ks63 🔧 `feed:3061`
 - KM113 ✚ `3555:3671`
+- KM16pro `28e9:3145`
+- KM40 `28e9:3199`
 - KMAC `4b4d:4143`
 - Knight `5842:4b6e`
 - Knight-Plus `5842:4b50`
 - Knob Goblin `4b47:0000`
 - Koalafications `04d8:ea44`
 - Kohaku Hotswap `5453:0300`
+- Kohaku Hotswap RGB `5453:0302`
 - Kohaku Solder `5453:0301`
 - Kohaku Solder RGB `5453:0303`
+- Koichi Katano Bakeneko 80 🔧 `feed:8def`
+- Koichi Katano Wallaby 🔧 `feed:5967`
+- Koichi Katano Yurei 🔧 `feed:5d5e`
+- Koobaczech Atlas 🔧 `6963:6964`
+- Koobaczech Zeus 🔧 `6963:6966`
+- Koobaczech Zeuspad 🔧 `6963:6967`
 - Koolertron AMAG23 `4b54:2323`
+- kopibeng MNK60 🔧 `4b50:0602`
+- koshinoya Rect44 🔧 `feed:4dd7`
 - Kousa-TKL `4b72:4b4f`
 - KP Republic BM60 Poker `4b50:ef8d`
 - KP Republic BM60 RGB `4b50:ef8c`
+- KP Republic BM60HSRGB_EC Rev1 🔧 `4b50:ef9c`
+- kpagratis Dactyl-Manuform (5x6) 68 Keys 🔧 `feed:0016`
 - KPRepublic bm16-a `4b50:016a`
 - KPrepublic bm16-s `4b50:016b`
+- kprepublic BM16v2 🔧 `4b50:016c`
 - KPRepublic BM40 RGB `4b50:3430`
+- KPRepublic BM43 Hotswap RGB 🔧 `4b50:6061`
+- KPRepublic BM43A 🔧 `feed:0000`
+- KPRepublic BM60HSRGB_ISO Rev2 🔧 `4b50:1123`
+- KPrepublic BM65HSRGB 🔧 `4b50:ef6e`
 - KPrepublic BM68 RGB `4b50:ef6f`
 - KPrepublic BM68 RGB Rev2 `4b50:1131`
 - KPrepublic BM80 `4b50:ef83`
 - KPrepublic BM80v2 `4b50:1141`
+- KPrepublic BM80v2 ISO 🔧 `4b50:1142`
 - KPrepublic BM980 `4b50:ef61`
 - KPrepublic JJ40 `4b50:0040`
 - KPrepublic JJ4x4 `4b50:0044`
 - KPrepublic JJ50 `4b50:0050`
 - KPrepublic XD75 `7844:7575`
+- KPrepublic XD84 🔧 `7844:8484`
+- Krado Industries Promenade RP24HS 🔧 `4b72:4853`
 - Krado66 `4b72:6664`
+- Kraken-jokes pteron56 🔧 `6d4b:7056`
 - Krush60 Solder `5350:6b32`
 - Krush65 Hotswap `5350:5b31`
 - Krush65 Solder `5350:6b31`
+- KT15 `fffe:0006`
 - kt356 Mini `eb69:6008`
 - kt3700 `eb69:3700`
 - kt60-M `eb69:6001`
@@ -1156,25 +2466,46 @@
 - kt60HS-T v2 `eb69:6007`
 - kt60HS-T v3 `eb69:6010`
 - kuku65 `5453:0052`
+- kulmajaba Ergo33 🔧 `feed:a0a1`
+- Kumao Kobo Pico Keyboard 🔧 `feed:9692`
+- Kumao Kobo The Kudox Full Keyboard Rev1 🔧 `abba:9693`
+- Kumao Kobo The Kudox Game Keyboard 🔧 `abba:9696`
+- Kumao Kobo The Kudox Keyboard Columner 🔧 `abba:9691`
+- Kumao Kobo The Kudox Keyboard Rev1 🔧 `abba:9690`
+- Kumao Kobo The Kudox Keyboard Rev2 🔧 `abba:9690`
+- Kumao Kobo The Kudox Keyboard Rev3 🔧 `abba:9690`
+- kuriatsu tsubasa 🔧 `feed:0000`
+- Kuro65 🔧 `544d:c000`
+- KV1-65% `36b0:3022`
+- kwstudio Scorpio Rev2 🔧 `4b53:0003`
 - KY-01 `4b4f:4b59`
+- Kyle Terry spacetime 🔧 `feed:0a0c`
 - Kyuu Hotswap `7074:1012`
 
-### L (63)
+### L (129)
 
+- L. Mistry edinburgh41 🔧 `feed:0000`
 - L+M 60N `4c4d:4b01`
+- Labbe Mini V1 🔧 `abbe:4c4d`
 - labyrinth75 `4f53:464b`
 - LagomStudio Plane60 `7764:4c53`
 - Lain `04d8:e8f4`
+- Laneware Peripherals L-PAD 🔧 `4c50:2222`
+- Laneware Peripherals LW-75 🔧 `4c50:1111`
+- Laneware Peripherals Raindrop 🔧 `4c50:3333`
 - latin17rgb `7c88:7c97`
 - latin47ble `6c63:6c72`
 - latin60RGB `6c63:6c69`
 - latin64ble `6c63:6c71`
+- latincompass Latin47BLE 🔧 `6c63:6c62`
 - latinpad `6c63:6c70`
 - latinpadble `7c88:7c98`
 - Launch Pad `1337:6007`
 - LAZYDESIGERS Bolt `4c44:0041`
 - LAZYDESIGERS Dimple `4c44:0040`
 - LAZYDESIGERS THE40 `4c44:0042`
+- LazyDesigners THE50 🔧 `4c44:0050`
+- LazyDesigners THE60 rev1 🔧 `4c44:0060`
 - LAZYDESIGNERS THE60Rev2 `4c44:0062`
 - LB75 `a103:0007`
 - LCK75 `7856:6163`
@@ -1182,16 +2513,45 @@
 - Le Chiffre `7431:d645`
 - Leaf 60 Hotswap `464c:0001`
 - Leaf 60 Universal `464c:0002`
+- leafcutterlabs bigKNOB 🔧 `ceeb:0007`
+- leafcutterlabs miniMACRO5 🔧 `ceeb:0007`
+- LeeKu Finger65 🔧 `feed:6050`
+- Legonut Project Zen 🔧 `feed:3060`
+- Lemokey L1 ANSI `362d:0110`
+- Lemokey L1 HE ANSI `362d:0510`
+- Lemokey L1 ISO `362d:0111`
+- Lemokey L3 `362d:0130`
+- Lemokey L3 `362d:0131`
+- Lemokey P1 ANSI Knob `362d:0310`
+- Lemokey P1 HE `362d:0611`
+- Lemokey P1 HE `362d:0612`
+- Lemokey P1 HE ANSI `362d:0610`
+- Lemokey P1 Pro ANSI Knob `362d:0303`
+- Lemokey P1 Pro ISO Knob `362d:0304`
+- Lemokey P2 HE ANSI `362d:0620`
+- Lemokey P3 HE ANSI `362d:0630`
+- Lemokey X3 ANSI RGB `362d:0233`
+- lendunistus RPNeko65 🔧 `6c75:0001`
+- Leon Omelan Nozbe Reunion Pad 🔧 `feed:6060`
+- Leon Sieber ZeroPad 🔧 `5a50:0000`
 - let's split `6f77:0002`
 - Let's Split v3 `6f75:6900`
 - Leviatan `ca04:0024`
 - Levinson Rev. 2 `cb10:2146`
 - Levinson Rev. 3 `cb10:3146`
 - LFK78 `4c46:3738`
+- LFKeyboards LFK65-HS 🔧 `feed:6064`
+- LFKeyboards LFK87 🔧 `feed:6060`
+- LFKeyboards Mini1800 🔧 `feed:6060`
+- LFKeyboards SMK65v2 🔧 `4c46:565b`
+- LFKeyboards/CapsUnlocked CU75 🔧 `feed:6062`
 - LFKPad `4c46:3231`
 - LGBTKL `6f6a:4c54`
+- Libra Mini rev. 2 `4c4d:4c23`
+- LifeIsOnTheWire Postage Board 🔧 `feed:b07d`
 - LightWeight65 `484f:0651`
 - Lil BAE `5342:0012`
+- Liliums Lily58 Lite Rev3 🔧 `1209:5801`
 - Lily ✚ `6369:0026`
 - Lily ✚ `a103:0026`
 - Lily58 `04d8:eb2d`
@@ -1199,6 +2559,7 @@
 - Lily58 R2G `04d8:eb2e`
 - Liminal `4b4b:0003`
 - LINE FRIENDS TKL `7c10:8704`
+- Linky87 `36b0:3005`
 - Linworks EM.8 `4c58:0006`
 - Linworks Fave 104 `4c58:000a`
 - Linworks Fave 60 ✚ `4c58:000d`
@@ -1207,12 +2568,37 @@
 - Linworks Fave PadA ✚ `4c58:000b`
 - Linworks Whale 75 `4c58:0001`
 - Lisa `eb69:4001`
+- Little Alby Mute 🔧 `4142:4d55`
+- Lizard Trick Electronics Tenkey++ 🔧 `feed:0000`
+- LK_Nova `36b0:30f5`
+- LK65 `320f:5055`
+- LK65 `320f:5088`
+- lk87 `fffe:0017`
+- LK87 `05ac:024f`
+- Ll3ma BongoPad 🔧 `3728:2949`
+- LLLKST PetruziaMini 🔧 `feed:0000`
 - Lodestone `4658:4c53`
+- Lofree Flow 2 `388d:0001`
+- Lofree Flow 2 `388d:0003`
+- Lofree Flow 2 `388d:0028`
 - Logos MK.1 WRK EC ⚡ `6369:6bd2`
 - Logos MK.1 WRK MX ✚ `6369:6bd3`
 - Loki65 `8968:4c36`
-- Loop Pad `574c:1df8`
+- Longnald Corin 🔧 `5633:1024`
 - Loop Pad `574c:1df9`
+- Loop Pad `574c:1df8`
+- Lorenzo Leonini ADM42 🔧 `04d8:e873`
+- Lostdotfish rp2040_orbweaver 🔧 `feed:0000`
+- Louis Dalibard ai 🔧 `feed:0000`
+- Lucas Mateijsen LuMaWing 🔧 `bb80:050d`
+- Luciano M Meson 🔧 `feed:0000`
+- Lucky Cat 70 🔧 `6653:0070`
+- lucky_studio kafka60 🔧 `aa06:bf06`
+- lucky_studio kafka68 🔧 `bb07:aa07`
+- Lucky65 V3 `342d:e538`
+- LUCKY65-8K `0483:5210`
+- Lucky65V2 `342d:e407`
+- Lukas nicekey 🔧 `feed:6464`
 - Lumberjack `706a:0002`
 - Lunakey Mini `5954:0001`
 - Lunar `a103:0001`
@@ -1220,15 +2606,27 @@
 - Lune `706c:7901`
 - LvL Type-01/80 `8968:4c56`
 - LW67 `4c50:9998`
+- LX-60 `342d:e4b3`
+- Lx3 Fave10xS 🔧 `4c58:0100`
 - LXXT `5003:0001`
 - Lyra `4443:4c43`
+- Lyso1 Le_Fishe 🔧 `7856:6169`
 - LZ Physix `04d8:ec81`
 - LZ-Erghost `6c7a:0002`
 
-### M (137)
+### M (290)
 
+- M0110-625 `342d:e39e`
+- M0110-625 `342d:e3a3`
+- M0110-700 `342d:e3a4`
+- M0110-700 `342d:e3a5`
+- M0110A `342d:e39c`
+- M0110A `342d:e39d`
+- M0110A_1800 `342d:e3af`
+- M0110A_1800 `342d:e3b0`
 - M0lly `544b:0004`
 - m3n3van `6d64:2323`
+- m40 5x5_macropad 🔧 `feed:0000`
 - M60H `00de:0062`
 - M60H `00de:0061`
 - M60S `00de:0060`
@@ -1238,40 +2636,108 @@
 - M80V2 S `00de:0082`
 - Mach 3 `4d41:4d33`
 - MACRO1 `4c50:9999`
+- Macroboard 🔧 `feed:2137`
 - MacroCat Keyboard `2022:8086`
 - MacroPad12 `1209:7337`
 - Macropad5x4 `6178:0001`
 - Macrowo Pad `04d8:e936`
+- madjax_macropad 🔧 `feed:0000`
+- Maelkk Potato 65 🔧 `4a56:0001`
+- Maelkworks mw60 🔧 `4a56:0004`
+- Magnavox Videowriter 🔧 `515a:5657`
 - MAJA `4b42:6068`
 - MAJA_SOLDERED `4b42:6069`
 - Majestouch Redux `444e:0003`
+- makenova omega4 🔧 `feed:0000`
+- makkomise slothie60 🔧 `7362:0002`
+- MakotoKurauchi 1K 🔧 `0009:0001`
 - Malicious Ergo `ca04:0009`
 - mammoth20x `b06b:0005`
 - mammoth75x `a06b:0004`
+- MangoIV DracuLad 🔧 `feed:1b1e`
+- mangooo MK-65 🔧 `5004:0001`
 - Manibus `424d:4d4e`
+- Manna Harbour xmk 🔧 `feed:d465`
 - Manta 65H `6566:6554`
 - Manta 65S `6566:6553`
+- Manyboard MB_Macro 🔧 `4d42:0015`
+- mao_gamer_v3 `1a2c:50ef`
+- Maple Computing C39 🔧 `ca17:ca39`
+- Maple Computing Christmas Tree 🔧 `feed:3070`
+- Maple Computing Ivy 🔧 `1337:6012`
+- Marek128b ergosplit44 🔧 `4d41:0001`
+- marhalloweenvt ColorLice 🔧 `feed:0302`
+- Marhalloweenvt handwired/symmetry60 🔧 `feed:0000`
+- marhalloweenvt p65rgb 🔧 `feed:75b4`
+- Maria MariOrion v2.5 🔧 `6108:0001`
+- marksard Leftover30 🔧 `feed:dfa8`
+- marksard Rhymestone 🔧 `feed:dfa1`
+- marksard treadstone32 🔧 `feed:dfa5`
+- marksard treadstone32 lite 🔧 `feed:dfa5`
+- marksard Treadstone48 🔧 `feed:dfa3`
+- Masayuki Takagi plum47 🔧 `feed:5e14`
 - Masonry `dc9e:177a`
 - Masterworks Classy TKL `4d57:0001`
+- MatchstickWorks SouthPad 🔧 `feed:6060`
 - Matrix 1.2og `4d58:8712`
+- Matrix 8XV2.0 Additional 🔧 `4d58:20ad`
+- Matrix ABELX 🔧 `4d58:ab87`
+- Matrix Cain 🔧 `4d58:0106`
 - Matrix Falcon `4d58:474e`
+- Matrix Lab Matrix ME 🔧 `4d58:454d`
+- Matrix m12og_v1 🔧 `4d58:0369`
+- Matrix NOAH 🔧 `4d58:0065`
+- Matthew Cordier Zlant 🔧 `feed:6060`
+- Matthew Dias minim 🔧 `feed:aaaa`
+- Matthijs Muller ROSE75 🔧 `5363:7503`
+- mawaeg Sharkropad 🔧 `6d73:affe`
+- MAX102 `342d:e537`
+- Maxfit6 `36b0:3047`
+- Maxr1998 Phoebe 🔧 `feed:6060`
+- Maxr1998 Pulse 4k 🔧 `feed:6060`
 - Maypad `4b48:4d50`
+- Maze Studio Jocker 1800 🔧 `70f5:4a01`
 - MC-76K `8968:4d43`
 - MCHOSE GX87 `fffe:006f`
+- MCKeebs PKB65 🔧 `4d43:6060`
 - Mech Studio Dawn `4d53:0004`
+- Mech Studio UD_40 Ortholinear 🔧 `4d53:0002`
+- Mechanical Keyboards Point 65 Hotswap 🔧 `4242:c0f5`
+- Mechanical Keyboards Point 65 Hotswap RGB 🔧 `4242:c0f6`
 - Mechanical Keyboards, LLC MK61-RGB-ANSI `7074:1011`
+- Mechboards DC01 Arrow 🔧 `8968:1012`
+- Mechboards DC01 Left 🔧 `8968:1010`
+- Mechboards DC01 Numpad 🔧 `8968:1013`
+- Mechboards DC01 Right 🔧 `8968:1011`
 - Mechbrewery MB-65H `4252:0002`
 - Mechbrewery MB-65S `4252:3635`
+- MechKeys ACR60 🔧 `feed:ca60`
+- MechKeys ALU84 🔧 `feed:ca75`
+- MechKeys Espectro 🔧 `feed:ca96`
+- MechKeys MechMini 🔧 `feed:ca40`
+- MechKeys MK60 🔧 `feed:0000`
+- Mechlovin Studio ZED1800-Oreum 🔧 `4d4c:1802`
+- Mechlovin Studio ZED1800-Saber1800 🔧 `4d4c:1803`
+- Mechlovin Studio ZED1800-Zepsody 🔧 `4d4c:1801`
+- Mechlovin.Studio Olly JF Rev2 🔧 `4d4c:d182`
+- Mechlovin' Studio Infinity 87.5 Rev 2 🔧 `4d4c:1875`
 - Mechmini V2 `af99:ca40`
+- MechWild BB Steno 🔧 `6d77:170e`
+- MechWild BB40 🔧 `6d77:1714`
 - MechWild BB65 `6d77:1712`
+- MechWild BBPad 🔧 `6d77:1713`
 - MechWild Mercutio `6d77:1703`
 - MechWild Mokulua `6d77:170b`
 - MechWild Mokulua `6d77:170c`
 - MechWild MurphPad `6d77:1705`
 - MechWild OBE `6d77:1707`
+- MechWild PuckBuddy 🔧 `6d77:170f`
 - MechWild Waka60 `6d77:1709`
+- Mecx Labs mp1 🔧 `c6c6:6c6c`
+- MEIRL KiPad v2 `4248:4b50`
 - meishi2 `bc42:0003`
 - Mekanisk Edda `4d45:4544`
+- meletrix zoom98 🔧 `36b5:27d6`
 - MelGeek Mach80 rev1 `eded:0080`
 - MelGeek MJ61 REV1 `eded:ed61`
 - MelGeek MJ63 REV1 `eded:6063`
@@ -1281,33 +2747,72 @@
 - MelGeek MOJO75 REV1 `eded:7075`
 - MelGeek tegic rev1 `eded:0081`
 - MelGeek Z70 Ultra Rev1 `eded:6570`
+- melonbred MB-44 🔧 `6d62:6d62`
+- melonbred Pegasus 🔧 `feed:0000`
+- melonbred Program Yoink! Ortho 🔧 `7079:f10c`
 - meow65 `68f4:70a0`
 - Meow65 `6e64:4d36`
+- MeowyPad `5347:3301`
 - Mercury `5757:0003`
 - Meridian `5052:004d`
 - Meridian RGB `5052:0042`
+- merlin04 Washington Macropad 🔧 `feed:002a`
 - Mesa TKL `4e5a:8001`
+- Metadot daskeyboard4 🔧 `feed:0140`
+- MetaMechs Daishi 🔧 `6d6d:0001`
 - MF17 `3a54:4f5d`
 - MF34 `1a53:4f51`
 - MF68 `4025:4d68`
+- MF68 `3430:4d68`
+- MG65 `320f:5055`
 - Microdox `f7e0:0412`
+- Microsoftplus sculpt mobile astar 🔧 `feed:6060`
+- Microsoftplus sculpt mobile teensypp 🔧 `feed:6060`
 - Midway60 `7074:1002`
+- MIIIW BlackIO 83 🔧 `3044:83a1`
+- Mike Hix Chiron 🔧 `feed:0000`
+- Mike Tihonovich aftermarket_keycult_tkl 🔧 `4a4b:0008`
+- Mike Tihonovich percent_studio_aftermarket 🔧 `4a4b:0004`
 - Mikeneko 65 `7934:6d54`
+- Mikeneko 65 V3 `7934:6d53`
+- miker NEK Type A 🔧 `feed:0000`
+- mikiya418 5keys 🔧 `4d4b:0001`
+- Mikołaj Biel bolek 🔧 `feed:3708`
+- MILKO-K 80 `36b0:30de`
+- MILLER GM862 🔧 `4b42:0223`
 - Mine `4450:0006`
 - Minerva LX `5453:0100`
 - Mini Ashen 40 `4d4b:6d6e`
 - Mini Winni `574b:7770`
+- minibois mini_elixivy 🔧 `feed:0000`
+- minibois mini_ten_key_plus 🔧 `feed:0000`
+- Minimon Bartlesplit 🔧 `4b49:1306`
+- Minimon Index Tab 🔧 `4b49:1306`
 - Minivan `feae:8844`
 - Minne ✚ `5644:4d49`
 - Minne - Topre `5644:4d54`
 - Mino (Hotswap) `7877:0002`
 - Mino Plus `7877:0003`
 - Minshara Marauder `4d52:0001`
+- MisonoWorks Karina 🔧 `feed:c456`
+- MisterKnife Knife66 🔧 `ac11:4172`
+- MisterKnife Knife66 ISO 🔧 `ac11:4173`
+- Mitosis 🔧 `feed:6060`
 - Mixi `4752:4d49`
 - MJ6XY `eded:6060`
+- mjohns Dactyl CC 🔧 `444e:1407`
+- mjohns Dactyl Tracer 🔧 `444e:1307`
 - MK47 ✚ `fffe:0002`
+- mkh studio bully 🔧 `0777:0001`
+- MKS3 9-Key Numpad `4d47:4d33`
+- mmccoyd Hillside 46 🔧 `4d4d:4846`
+- mmccoyd Hillside 52 🔧 `4d4d:4852`
+- mmccoyd Hillside48 🔧 `feed:67c0`
+- MMD KM21 PRO `4b99:4b99`
 - MMK_3 `7ba1:3001`
+- MMkeyboard Class60 🔧 `4f66:3876`
 - MMKZOO65 `7ba1:6505`
+- MMO_Corp Hacked Motospeed 🔧 `feed:0690`
 - MNK 60 EC ⚡ `6369:6bb6`
 - MNK 65 EC ⚡ `6369:6bb5`
 - MNK1800s `8968:3138`
@@ -1316,6 +2821,8 @@
 - MNK65 `4b50:0651`
 - MNK65_STM32 `4b50:0652`
 - MNK88 `4b50:8800`
+- MNT Research GmbH MNT Reform Keyboard 3.0 🔧 `feed:1302`
+- MNT Research GmbH MNT Reform USB Keyboard (Standalone) 🔧 `feed:1302`
 - Mode Eighty M80H `00de:0081`
 - Mode Eighty M80S `00de:0080`
 - Mode M256W-H Alpha ✚ `00de:5754`
@@ -1329,53 +2836,98 @@
 - Mode SixtyFive M65S `00de:6583`
 - model-v `6d64:6d76`
 - modelh `bde0:b155`
+- Mokey XOX 70 Hotswap 🔧 `6653:3371`
+- Mokey12x2 🔧 `6653:012a`
 - mokey63 `6653:063a`
 - mokey64 `6653:001a`
+- moky67 🔧 `bb4f:0002`
+- moky88 🔧 `bb4f:0001`
 - Moment `ca04:0014`
 - Moment HS `ca04:0013`
 - Momoka Ergo `4f4d:0001`
 - Momokai Aurora `69f9:0009`
 - Momokai Tap Duo ✚ `69f9:0005`
 - Momokai Tap Trio `69f9:0006`
+- Mona `b16b:4032`
 - Mona `b16b:404a`
 - Mona `b16b:404b`
-- Mona `b16b:4032`
 - Monarch `4011:43c1`
+- monksoffunk cassette42 🔧 `feed:ca42`
 - Monoflex 60 `deb4:60eb`
 - MonsGeek M1 ✚ `fffe:0005`
+- MonsGeek M1 V5 `342d:e4c5`
+- MonsGeek M1 V5 (ISO) `342d:e4c2`
+- MonsGeek M1W `3555:3670`
+- MonsGeek M2 `fffe:0008`
+- MonsGeek M2 V5 `342d:e4d3`
+- MonsGeek M3 `fffe:0009`
 - MonsGeek M5 ✚ `fffe:000a`
 - MonsGeek M6 ✚ `fffe:0011`
+- MonsGeek M7 `fffe:0021`
 - Monstargear XO87 `4d47:584f`
 - Monstargear XO87 Soldered `4d47:5344`
+- Montsinger Palmetto 🔧 `524d:0006`
+- Montsinger Wabi 🔧 `feed:b07d`
+- montsinger/rebound/rev1 🔧 `feed:552f`
+- montsinger/rebound/rev2 🔧 `feed:552f`
+- montsinger/rebound/rev3 🔧 `feed:552f`
+- montsinger/rewind 🔧 `feed:552f`
 - Moondrop Dash75 `6dd4:7501`
 - Moonlander Mark I (Unsupported by ZSA) `3297:1969`
+- Moonshadow V2 `28e9:3021`
 - MOTHWING `4d77:0001`
 - Mountainblocks MB17 `4d42:0017`
+- Mozaic® System_65 `4d5a:5365`
+- MPInc Ortho5 x14 🔧 `bb80:050d`
+- mschwingen atmega32U4 board for IBM Model M 🔧 `feed:558e`
+- MsMustard Terrazzo 🔧 `4d4d:545a`
+- MT64RGB 🔧 `4d54:0001`
+- MT84 🔧 `4d54:0002`
+- MTBKeys MTB60 Hotswap 🔧 `feed:0001`
+- MTBKeys MTB60 Solder 🔧 `feed:0000`
+- mtdjr Not So MiniDox 🔧 `feed:3060`
+- mtei Symmetric70 prototype promicro 🔧 `feed:2be5`
+- mtei Symmetric70 prototype proton-c 🔧 `feed:2be5`
+- MULTIX `342d:e394`
+- MULTIX `342d:e395`
 - murcielago `6166:0001`
-- MW65 `7ba1:6502`
 - MW65 `7ba1:6500`
+- MW65 `7ba1:6502`
 - MW660 `7ba1:6601`
-- MW75 `7ba1:7501`
 - MW75 `7ba1:7502`
+- MW75 `7ba1:7501`
 - MW80 `7ba1:8001`
 - MX Je-BAE-Ted ✚ `6369:6bbb`
 - MX Leila ⚡ `6369:6bf7`
 - MX65X Hotswap ✚ `6369:6bd8`
 - MX65X Solder ✚ `6369:6bd7`
+- MxBlue JN68M 🔧 `c714:1010`
 - MxSS `4d78:5353`
+- myoung34 Pterodactyl 🔧 `feed:1308`
 - Mysterium `6b62:8769`
+- mzmkb slimdash rev1.0 🔧 `4d5a:7344`
 
-### N (87)
+### N (167)
 
+- n2 halfcliff 🔧 `0335:0021`
 - N6 `4e65:4e36`
 - N86 `4552:0008`
 - N87 `4552:0009`
 - N8X ✚ `4552:0007`
+- NA Alatus 🔧 `feed:0000`
+- Nabos 10k 🔧 `6869:0001`
+- NaCly fc200rt_qmk 🔧 `beef:ffff`
+- nacly sodium42 🔧 `beef:fed0`
+- nacly sodium50 🔧 `beef:fed0`
+- NaCly Splitreus62 🔧 `beef:fed0`
+- NaCly UA62 🔧 `beef:ffff`
 - naked48 `04d8:e8ba`
 - naked60 `04d8:eb5c`
-- Nano Pad `574c:e6ef`
 - Nano Pad `574c:e6f0`
+- Nano Pad `574c:e6ef`
+- narinari Xenon 🔧 `feed:3404`
 - Nascent `7c10:0165`
+- Nasp Axon40 🔧 `7070:1119`
 - Nasu `8968:4e53`
 - Nature `5842:4e61`
 - Navi60 `5001:0001`
@@ -1386,15 +2938,44 @@
 - NEBULA12B `8968:5332`
 - NEBULA68 `8968:5336`
 - NEBULA68B `8968:5338`
+- Neely65 🔧 `5453:0071`
+- Neil Brian Ramirez Alter 🔧 `0717:0002`
 - nein `4025:9999`
+- nein `3430:9999`
 - Nemui `6400:2371`
 - nemui65 `807c:0005`
+- nendezkombet/sandipratama Keeb For Mom 🔧 `458f:14e2`
+- Neo 65Cu `36b0:3060`
+- Neo Code 75 `36b0:3114`
+- NEO ERGO WIRED `4e45:4552`
+- Neo60 `36b0:305c`
+- NEO65 `fffe:0015`
+- NEO65 ANSI `4e45:3635`
+- Neo65 Core Plus Wired `4e45:4355`
+- Neo65 Cu `e560:e065`
+- Neo65 Hall `e560:ea65`
+- Neo65 Hall `e560:eb65`
+- Neo65 Hall `e560:ee65`
+- NEO65 Solder `4e45:3653`
+- NEO65CU+CORE `cd08:fe16`
+- NEO70 Wired PCB `4e45:3730`
+- NEO75 `36b0:3021`
+- NEO75 Wired PCB `4e45:3735`
+- Neo80 Cu `36b0:30c2`
+- Neo80 Cu `36b0:30d8`
+- NEO80 Wired PCB `4e45:3830`
 - Neson Design 810E `4e65:810e`
 - Neson Design Nico `4e65:6e65`
 - Neuron `5742:6e75`
 - NEVEREST 60 ⚡ `6369:6bb7`
+- nglgzz 42 🔧 `feed:0000`
 - NIBBLE `6e61:6060`
 - nibell/micropad4x4 `4c4e:feed`
+- nickolaij Abacus 🔧 `feed:0000`
+- Nico Stuhlmueller hackpad 🔧 `feed:0000`
+- Nicolas Poirey Frenchdev V1 🔧 `feed:1307`
+- Nicolas Schodet Splitty 🔧 `1d50:6052`
+- Nightingale Studios Hailey 🔧 `feed:4879`
 - Nightly Boards [n]2 `0717:0003`
 - Nightly Boards [n]40-o `d812:0009`
 - Nightly Boards [n]60-S `d812:0007`
@@ -1403,8 +2984,15 @@
 - Nightly Boards Octopad `d812:0004`
 - nightmare `434b:4e49`
 - nightstar75_Y&R `aa96:aa87`
+- Nikolai Grigoriev Dactyl Manuform 5x7 2-key last row 6-key thumb cluster 🔧 `feed:0000`
+- niltea Palette1202 🔧 `feed:1202`
+- Ning TB16 RGB 🔧 `feed:0000`
 - Ninjin `5845:4e4a`
 - niu_mini `6e6d:0001`
+- Nix Studio lilith 🔧 `6e78:4c49`
+- Nix Studio N60A 🔧 `6e78:3630`
+- NixKeyboards DayOff 🔧 `6e6b:444f`
+- NIZ N87 `0481:0002`
 - NK_ Classic TKL `8968:4e54`
 - NK_ Classic TKL ISO `8968:4e55`
 - NK+ `8968:4e51`
@@ -1414,23 +3002,39 @@
 - NK65 `8968:4e4b`
 - NK65 Gen2 `8968:4e56`
 - NK65B `8968:4e4f`
+- NK68 CNC Wireless Black `342d:e40b`
+- NK68 CNC Wireless White `342d:e40b`
 - NK87 `8968:4e4c`
 - NK87B `8968:4e50`
+- NKey `5262:4e45`
 - NKNL7EN `04d8:ea56`
 - NKNL7JP `04d8:ea55`
 - Noah `a68c:1db0`
+- Nobody GoldPad 🔧 `feed:4096`
+- Nobody retro_refit 🔧 `feed:6060`
+- noclew Vaneela 🔧 `9906:0001`
 - Nodu `04d8:ea6e`
+- none pytest 🔧 `feed:6465`
+- NoodlePad Micro `6a6c:0004`
+- NoodlePad v1 `6a6c:0001`
+- NoodlePad v2 `6a6c:0002`
 - Noon `0927:0002`
 - NOP60 `7070:1416`
+- NoPunIn10Did Kastenwagen 1840 🔧 `4e50:4b57`
+- NoPunIn10Did Kastenwagen 48 🔧 `4e50:4b30`
+- NoPunIn10Did Styrka Atmel 🔧 `4e50:5341`
+- NoPunIn10Did The Railroad 🔧 `4e50:9111`
 - Nordic60 Rev A `4445:0001`
 - Nordic65 Rev A `4445:0002`
 - NormiePad `4d57:0003`
+- NortonTechPad 🔧 `9879:0001`
+- NovelKeys.xyz NovelPad 🔧 `feed:6070`
 - Novus `fb9c:3f42`
 - Noxary 220 `4e58:0899`
 - Noxary 260 `4e58:0a29`
 - Noxary 268 `4e58:0a79`
-- Noxary 268.2 `4e58:0044`
 - Noxary 268.2 `4e58:0a7a`
+- Noxary 268.2 `4e58:0044`
 - Noxary 268.2 RGB `4e58:0a7c`
 - Noxary 280 `4e58:0af1`
 - Noxary 378 `4e58:017a`
@@ -1439,12 +3043,30 @@
 - NP-hhkb `7764:7068`
 - NP-minila `7764:706d`
 - np12 `a4a4:4401`
+- NTK studio revolt/rev2 🔧 `1987:0002`
 - Nue `7c10:0701`
 - null65ansi `6e6c:0001`
 - null65iso `6e6c:0010`
 - nullpad `6e6c:0011`
+- numazu Keyboards lovelive9 🔧 `feed:0007`
 - Numpad ✚ `574c:99eb`
 - Numpad `5842:4e75`
+- NuPhy Air60 V2 `19f5:3255`
+- NuPhy Air60 V2 `19f5:3254`
+- NuPhy Air75 V2 `19f5:3246`
+- NuPhy Air75 V2 `19f5:3245`
+- NuPhy Air96 V2 `19f5:3266`
+- NuPhy Air96 V2 `19f5:3265`
+- NuPhy Gem80 `19f5:3275`
+- NuPhy Halo65 V2 `19f5:3315`
+- NuPhy Halo75 V2 `19f5:32f5`
+- NuPhy Halo96 V2 `19f5:3302`
+- NuPhy Kick75 `19f5:32d5`
+- NuPhy Nos75 `19f5:3235`
+- NUT108 `342d:e554`
+- NUT65 CU `342d:e545`
+- NV-70 `36b0:30c5`
+- NV-70 `36b0:310d`
 - Nyhxis NFR-70 `abcd:0001`
 - Nyquist LM Rev. 1 `cb10:1856`
 - Nyquist Rev. 2 `cb10:2156`
@@ -1455,10 +3077,15 @@
 - NZ64_Y&R `aa96:aaaf`
 - NZ67V2_Y&R `aa96:aa83`
 
-### O (49)
+### O (116)
 
 - Obi `4450:0002`
+- Obins Anne Pro 2 C15 (QMK) 🔧 `ac20:8008`
+- Obins Anne Pro 2 C18 (QMK) 🔧 `ac20:8009`
 - Obliterated75 `ca04:0b75`
+- obosob Arch-36 🔧 `feed:9ce3`
+- Obosob Steal This Keyboard! 🔧 `c2ab:50ad`
+- obuwunkunubi spaget 🔧 `1337:6969`
 - Oceanographer `4a46:0002`
 - OctagonV2 `444b:4f32`
 - Octopad+ `d812:0014`
@@ -1476,21 +3103,76 @@
 - OGR FRL EC ⚡ `6369:6bdd`
 - OGR FRL TKL `ca04:002e`
 - OGR FRL TKL HS `ca04:002f`
+- Ohashi cool836A 🔧 `feed:0000`
+- OJ beatervan 🔧 `6f7a:6276`
+- OJ edc40 🔧 `4f4a:0002`
 - ok60 `4b36:6060`
 - Okayu `5350:00a1`
+- OkKeebs LLC Puck 🔧 `feed:6060`
+- OLKB Atomic 🔧 `feed:6060`
+- OLKB Planck 🔧 `feed:0053`
+- OLKB Planck Light 🔧 `03a8:bea2`
 - OLKB Planck rev4 `03a8:ae01`
 - OLKB PLANCK REV6.1 `03a8:a4f9`
+- OLKB Planck THK 🔧 `03a8:25a7`
 - OLKB Preonic Rev3 `03a8:a649`
+- OLKB Subatomic 🔧 `feed:6063`
 - olli.works Neito `b9f7:b44c`
 - Olly BB `4d4c:d181`
 - Olly JF `4d4c:d180`
 - Olly Octagon `4d4c:d750`
 - Olly Orion ✚ `4d4c:d870`
 - OM60 `6a6e:0001`
+- Omkbd ErgoDash Mini 🔧 `feed:6060`
+- Omkbd ErgoDash rev1.2 🔧 `feed:6060`
+- Omkbd runner3680 3x6 🔧 `feed:0000`
+- Omkbd runner3680 3x7 🔧 `feed:0000`
+- Omkbd runner3680 3x8 🔧 `feed:0000`
+- Omkbd runner3680 4x6 🔧 `feed:0000`
+- Omkbd runner3680 4x7 🔧 `feed:0000`
+- Omkbd runner3680 4x8 🔧 `feed:0000`
+- Omkbd runner3680 5x6 🔧 `feed:0000`
+- Omkbd runner3680 5x6+5x8 🔧 `3680:5658`
+- Omkbd runner3680 5x7 🔧 `feed:0000`
+- Omkbd runner3680 5x8 🔧 `feed:0000`
+- Onekey Adafruit Feather STM32F405 🔧 `feed:6465`
+- Onekey AT-START-F415 🔧 `feed:6465`
+- Onekey Blackpill STM32F401 🔧 `feed:6465`
+- Onekey Blackpill STM32F401 TinyUF2 🔧 `feed:6465`
+- Onekey Blackpill STM32F411 🔧 `feed:6465`
+- Onekey Blackpill STM32F411 TinyUF2 🔧 `feed:6465`
+- Onekey Bluepill STM32F103 🔧 `feed:6465`
+- Onekey Bluepill STM32F103 uf2boot 🔧 `feed:6465`
+- Onekey Bluepill STM32F103C6 🔧 `feed:6465`
+- Onekey Elite-C 🔧 `feed:6465`
+- Onekey KB2040 🔧 `feed:6465`
+- Onekey Nucleo F446RE 🔧 `feed:6465`
+- Onekey Nucleo G431RB 🔧 `feed:6465`
+- Onekey Nucleo G474RE 🔧 `feed:6465`
+- Onekey Nucleo H723ZG 🔧 `feed:6465`
+- Onekey Nucleo L432KC 🔧 `feed:6465`
+- Onekey Pro Micro 🔧 `feed:6465`
+- Onekey Proton-C 🔧 `feed:6465`
+- Onekey RP2040 🔧 `feed:6465`
+- Onekey Sipeed Longan Nano 🔧 `feed:6465`
+- Onekey STM32F072 Discovery 🔧 `feed:6465`
+- Onekey STM32F3 Discovery 🔧 `feed:6465`
+- Onekey Teensy 2.0 🔧 `feed:6465`
+- Onekey Teensy 2.0++ 🔧 `feed:6465`
+- Onekey Teensy 3.2 🔧 `feed:6465`
+- Onekey Teensy 3.5 🔧 `feed:6465`
+- Onekey Teensy LC 🔧 `feed:6465`
+- Onekey WB32F3G71 Eval 🔧 `feed:6465`
+- Onekey WB32FQ95 Eval 🔧 `feed:6465`
+- Onekey WeAct G0B1CB 🔧 `feed:6465`
+- Oni HHKB `45d4:0021`
+- onnenon Hotdog Pad 🔧 `4f4e:0001`
 - Onyx `ca04:0003`
+- OpenDeck32 🔧 `4345:2ec0`
 - OR87 `722d:0001`
 - ORBA `414c:0769`
 - Orbit-X `a103:0014`
+- oRE-o purin 🔧 `6f52:0000`
 - original konbini ok-1 `6369:6bca`
 - Ortho Slayer `eb69:9001`
 - Ortho48 `ca04:4f48`
@@ -1498,51 +3180,92 @@
 - Ortho60 `ca04:4f60`
 - Ortho60v2 `ca04:0019`
 - orthocode `3415:0001`
+- ORVISEVANS+ Lily58GlowEnc 🔧 `fc51:0059`
 - OSA `5343:0001`
 - OSA V2 `544b:0005`
 - OSAv2 ✚ `5644:5632`
 - OSAv2 - Topre `5644:446f`
 - OSAv2 Numpad ✚ `5644:4f4e`
 - OSAv2 Numpad - Topre `5644:4e54`
+- OsciX Shambles TKL 🔧 `feed:0f42`
+- OWL DB174 `3528:2333`
+- OWL WY01 `3528:5544`
 - owl8 `5946:0008`
+- Owlab LINK Hotswap 🔧 `4f53:4c49`
+- OWLT87 `3528:2332`
 - OXALYS80 `6e78:3830`
+- oxnh Koca58 🔧 `4c17:5106`
 
-### P (117)
+### P (184)
 
 - P.01 `8968:5031`
 - p01 ultra `03a7:0004`
+- Pabile P18 Macro Pad 🔧 `6666:6668`
+- Pabile P20 ver1 🔧 `6666:6667`
+- Pabile P20 ver2 🔧 `6666:6667`
+- Pabile P40 🔧 `6666:6666`
+- Pabile P40 Ortho 🔧 `6666:6669`
+- Pabile P42 🔧 `6666:6670`
+- Pablo Jiménez Mateo classic48 🔧 `feed:0000`
 - Pachi `5845:5041`
 - Pachi RGB Rev1 `5845:5052`
 - Pachi RGB Rev2 `5845:5053`
+- pad9 `504b:5009`
 - Paladin64 `4b43:5036`
 - PaladinPad `4b43:5050`
 - Palette G67 Hotswap `4e4b:5048`
 - Palette G67 Soldered `4e4b:5053`
+- Panc Interactive Panc40 🔧 `feed:6060`
+- panc.co Minorca 🔧 `feed:6660`
+- Pancake_v2 `5342:5032`
 - Pandamic `04d8:eb0e`
 - Pandora - By Koobaczech `6963:6963`
+- PaperCraneKeyboards gerald65 🔧 `5012:1501`
 - Paragon `8c27:3449`
 - Parallel 65% Hotswap PCB `504c:5069`
 - Parallel 65% PCB `504c:5068`
 - Paraluman `d812:0012`
 - Part.1-75-HS `28e9:3006`
+- Part.1-75S `28e9:3003`
+- ParyzFilip Freoduo 🔧 `b141:0602`
+- PatrickFan ic45_v2 🔧 `feed:0000`
+- pauperboards Brick 🔧 `fefe:0001`
 - Paws 60 `7516:6060`
+- pdl handwired/reclined 🔧 `feed:0000`
 - PDXKBC Macropad `5044:0001`
 - Peac Design - PLX `04d8:e972`
 - Peaker `7074:0020`
 - Pearl 40% - By Koobaczech `6963:6965`
+- Pearl Boards Pearl 🔧 `feed:0348`
+- Peej For Science 🔧 `feed:f22c`
+- Peej Rosaline Ortho 🔧 `706a:0003`
+- Peej Rosaline Staggered 🔧 `706a:0003`
+- Peej Tripel 🔧 `706a:0001`
+- PeiorisBoards Ixora Rev1 🔧 `feed:0c61`
+- PeiorisBoards QC60 🔧 `feed:0c60`
+- PeiorisBoards Vinta R1 🔧 `feed:0c61`
+- Pekaso Fortitude60 🔧 `cb10:1156`
+- pelegrini.ca MarcoPad 🔧 `feed:0000`
+- pepaslabs hexon38 🔧 `feed:6060`
+- PeranekoFactory tone 🔧 `feed:0000`
 - Percent Canoe Gen2 `9c12:89f0`
 - Percent Skog Lite `5053:422d`
+- Percent Studio Booster 🔧 `5053:4253`
+- percyjw split65 🔧 `4a57:0000`
 - Perk60 ISO Rev A `4444:0009`
 - Petrichor `ca04:0029`
 - PH Arisu `6172:6060`
 - PH60/Multi `5048:0002`
 - phac `5048:0001`
+- Phage Studio Pila87 / XM87 Pro 🔧 `5048:5887`
 - Phantom `7667:0001`
 - Phantom `7667:0002`
 - PhaseOne `4b42:0103`
+- PheonixStarr Retro75 🔧 `feed:5275`
 - Phoenix `8968:5048`
 - Phoenix Project No 1 `21c0:9901`
 - Phoenix45_Ortho `7070:1849`
+- PhrygianDesign ph100 🔧 `feed:0c61`
 - pi40 ✚ `6f75:5606`
 - pi40 `6f75:5600`
 - pi60 ✚ `6f75:5604`
@@ -1551,7 +3274,13 @@
 - pianoforte `6168:7066`
 - pianoforte hotswap `6168:7068`
 - Pierce `6431:6060`
+- Pierre Ferris the keeb 🔧 `c2ab:0000`
 - Piggy60 `a13b:1001`
+- pilcrow 🔧 `feed:6060`
+- Pimentoso Paddino02 rev1 🔧 `d00d:0020`
+- Pimentoso Paddino02 rev2 (left) 🔧 `d00d:0021`
+- Pimentoso Paddino02 rev2 (right) 🔧 `d00d:0022`
+- Pimentoso TouhouPad rev2 🔧 `d00d:0031`
 - Pimoroni Keybow 2040 `5069:4784`
 - Pink Labs - Bliss `4705:0187`
 - Pinky3 `544e:7033`
@@ -1561,11 +3290,15 @@
 - pisces `6b6e:0000`
 - pistachio `5255:d0c2`
 - Pix `5359:4e34`
+- PixelSpace Capsule65i 🔧 `e061:e66e`
 - Pizza Keyboards Pizza65 `504b:707a`
 - PizzaPad `7a79:5050`
 - Plaid `0d39:0001`
 - Plaid-Pad `7983:5050`
 - PLAQUE80 `5350:0801`
+- Play Keyboard Helen 80 🔧 `706b:4845`
+- Play Keyboard pk60 🔧 `feed:6060`
+- Play Keyboard PK64RGB 🔧 `706b:3634`
 - Plexus75 `7070:5338`
 - Plexus75_HE `7070:5339`
 - Ploopy Adept Trackball (Madromys) `5043:5c47`
@@ -1573,11 +3306,15 @@
 - PloopyCo Mouse `5043:4d6f`
 - PloopyCo Trackball `5043:5442`
 - PloopyCo Trackball Mini `5043:1eab`
+- PloopyCo Trackball Nano 🔧 `5043:54a3`
 - PloopyCo Trackball Thumb `5043:5c46`
 - Plume65 `5d66:22cf`
+- plut0nium 0x3E 🔧 `feed:3e01`
 - PLUTO `445a:0006`
 - ply8x `706c:7915`
 - ply8x `706c:7905`
+- Pohjola Works Louhi 🔧 `5057:0001`
+- Pok3r `342d:e3a6`
 - POKER-87C `6d66:087c`
 - POKER-87D `6d66:087d`
 - Polaris `a103:0002`
@@ -1586,6 +3323,8 @@
 - Polarity Works CRBN `726f:0002`
 - polilla `6166:0010`
 - POLLY 40 `6532:0069`
+- polycarbdiet S20 revA 🔧 `5040:7320`
+- POM_keyboard tnln95 🔧 `544e:3931`
 - Portal 66 `504c:5066`
 - Portal 66 Hotswap `504c:5067`
 - Portico `544b:0008`
@@ -1593,6 +3332,7 @@
 - Portico75 `544b:0011`
 - posey_split_v4 ✚ `4a4f:0003`
 - posey_split_v5 ✚ `4a4f:0005`
+- Posey's Mechanical Keyboards recorev3 🔧 `4a4f:0001`
 - Potato65 Hotswap `4a56:0002`
 - Potato65 Solderable `4a56:0003`
 - Practice60 `ca04:6060`
@@ -1604,9 +3344,17 @@
 - Prime_L `5052:504c`
 - Prime_L V2 `5052:5042`
 - Prime_M `5052:504d`
+- PrimeKB Prime_O 🔧 `feed:4024`
+- PrimeKB Prime_R 🔧 `feed:6060`
 - primus75 `445a:1014`
 - printedpad `5064:0001`
+- Printronics Mectechpad 🔧 `3c4d:1a2b`
+- Priyadi Promethium 🔧 `17ef:6048`
 - Program Yoink! `7079:f10b`
+- Project Keyboard Signature65 🔧 `0159:0165`
+- projectcain Relic 🔧 `feed:6060`
+- projectcain Vault35 🔧 `feed:6060`
+- projectcain Vault45 🔧 `feed:6060`
 - ProjectD 65% ANSI `3233:5319`
 - ProjectD 75% ANSI `3233:000f`
 - ProjectD 75% ISO ✚ `3233:0011`
@@ -1614,49 +3362,72 @@
 - ProjectKB Signature87 `0159:0187`
 - Promenade `4b72:706d`
 - Promenade RP24S `4b72:4b6d`
-- Promise 87 `906d:0005`
 - Promise 87 `906d:0006`
+- Promise 87 `906d:0005`
 - Prophet `ff21:aa03`
 - Proteus67 `7072:6f64`
 - Proto[Typist] PT-60 `4a46:0001`
 - Proto[Typist] PT-80 `4a46:0000`
 - Prototypist J-01 `5450:6a31`
+- protozoa.studio foundation 🔧 `03a7:0003`
+- psuieee pluto12 🔧 `4747:7012`
+- PT75 `8101:2402`
+- Pteron 🔧 `feed:6060`
 - Pteron36 `4847:5054`
+- Pteron38 🔧 `feed:6060`
+- Pteron44 🔧 `feed:542c`
 - Pumpkinpad `6c6e:7070`
 - punk75 `deed:0001`
 - Pursuit40 `7070:1620`
 - PW88 `5363:8888`
+- Pylon Boston 🔧 `ac12:4176`
+- PyroL Alpha 🔧 `feed:6060`
 
-### Q (23)
+### Q (29)
 
 - QAZ `7431:0001`
 - qk100 ansi ✚ `4f53:3030`
 - qk100 Solder ✚ `4f53:3053`
 - QK65 Hotswap `4f53:514b`
 - QK65 Solder `4f53:5153`
+- qpockets eggman 🔧 `7170:656d`
+- qpockets space_space 🔧 `7170:7373`
+- qpockets wanten 🔧 `7170:7774`
 - QuadrumLabs Delta `4c47:0002`
 - Quantrik Kyuu `5154:0009`
 - Quark `7070:5340`
 - Quark_LP `7070:5354`
 - Quark_Plus `7070:5344`
 - Quark² `7070:5342`
+- Quartz64 Kin80 🔧 `feed:4b4e`
+- Quefrency LM Rev. 1 `cb10:1657`
 - Quefrency Rev. 1 `cb10:1257`
 - Quefrency Rev. 2 `cb10:2257`
 - Quefrency Rev. 3 `cb10:3257`
 - Quefrency Rev. 3 `cb10:3357`
-- Quefrency Rev. 4 `cb10:4357`
 - Quefrency Rev. 4 `cb10:4257`
-- Quefrency Rev. 5 `cb10:5357`
+- Quefrency Rev. 4 `cb10:4357`
 - Quefrency Rev. 5 `cb10:5257`
+- Quefrency Rev. 5 `cb10:5357`
 - Quefrency Rev. 6 `cb10:6357`
 - Quick7 `3265:0002`
 - QVEX Lynepad ✚ `04d8:e678`
+- QwertyKey75 `320f:5055`
 - Qwertyqop 60% Hotswap `4c27:2900`
 
-### R (80)
+### R (165)
 
+- R65 `342d:e47f`
+- R65 `342d:e507`
+- R75 `342d:e487`
+- R87Pro `342d:e48e`
+- rabijl rotary_numpad 🔧 `feed:0000`
 - rainkeeb `726b:726b`
+- rainkeebs trailmix 🔧 `726b:7363`
 - Raita EC ⚡ `6369:6b83`
+- ralphie02 Dactyl RAH 🔧 `feed:3060`
+- RAMA JC65 BMC 🔧 `1234:5679`
+- Rama M6-C 🔧 `5453:0060`
 - RAMA WORKS KARA `5241:4b52`
 - RAMA WORKS KOYU `5241:4b59`
 - RAMA WORKS M10-A `5241:00aa`
@@ -1668,11 +3439,13 @@
 - RAMA WORKS M6-A `5241:006a`
 - RAMA WORKS M6-B `5241:006b`
 - RAMA WORKS M60-A `5241:060a`
+- Rama Works M60-B 🔧 `5453:0059`
 - RAMA WORKS M65-B `5241:065b`
 - RAMA WORKS M65-BX `5241:165b`
 - RAMA WORKS U80-A `5241:080a`
 - Ranger `5842:5261`
 - Rapid Capture Plan `04d8:eb59`
+- RarePotato8DE 3x3macropad 🔧 `5353:0001`
 - RART45 `414c:0045`
 - RART4X4 `414c:0004`
 - RART60 `414c:0060`
@@ -1687,19 +3460,44 @@
 - RARTLICE `414c:0065`
 - RARTLITE `414c:4040`
 - RARTPAD `414c:0050`
+- Raspberry Pi DirectPins Pico Pad 21 keys RP2040 🔧 `2326:feed`
+- Raspberry Pi DirectPins RP2040 🔧 `feed:2326`
+- Raspberry Pi KBP 8-Key Macro Pad 🔧 `1209:2044`
+- Rastersoft MiniTKL 🔧 `feed:68f1`
+- rate pistachio_mp 🔧 `5255:e212`
+- rate PistachioPro 🔧 `5255:f40c`
 - Rati(o)60 Hotswap Rev A `4446:0003`
 - Ratio65 Rev A `4446:0002`
 - Ratio65 Rev A HS `4446:0001`
+- Raven50V2 `28e9:cb43`
+- RD 75 `36b0:3003`
+- rdg fivethirteen 🔧 `feed:6060`
+- RE:AL HX `320f:5055`
+- RE:AL HX `320f:5088`
 - RE65 `534c:0c65`
 - Ready100 `7074:1003`
 - Rebound Rev. 4 `524d:0001`
 - recompile keys Choco60 `524b:4362`
+- recompile keys Cocoa40 🔧 `c0c0:4000`
 - recompile keys MIO `524b:4d41`
 - recompile keys Nomu30 `524b:4e31`
 - Red Herring `dc9e:12ed`
+- Red Scarf I 🔧 `feed:5959`
+- RedForty dactyl_left 🔧 `feed:0000`
 - Redox `4d44:5244`
 - Redox-W `4d44:5257`
+- Redragon K530 `0c45:5004`
+- Redragon K552 ISO `0c45:50f4`
+- Redragon K556 ANSI `0c45:5004`
+- Redragon K580 VATA `0c45:5004`
+- Redragon K582 Surara `0c45:5004`
+- Redragon K630 `0c45:5004`
 - Redragon K667 ✚ `369b:0021`
+- RedScarfII+ Ver.B (RS78) 🔧 `feed:0000`
+- RedScarfII+ Ver.C (RS68) 🔧 `feed:0000`
+- RedScarfII+ Ver.D 🔧 `feed:7778`
+- reggalicious Ergosaurus 🔧 `434b:e590`
+- Reid Schneyer Splitish 🔧 `feed:6464`
 - Rekt1800 `ca04:2377`
 - Rena `ba60:ab06`
 - Retro66 `4d4c:6601`
@@ -1709,108 +3507,252 @@
 - Reverie HS `ca04:0033`
 - reviung34 `6774:4e03`
 - Reviung41 `7807:dccb`
+- Revo Happy `1ea7:7777`
+- Revo KMAC Mini 🔧 `feed:6050`
 - REVPAD `de29:7325`
 - RF R1 8-9Xu ⚡ `6369:6b8b`
+- RGBKB Mün 🔧 `3535:3505`
+- RGBKB Pan 🔧 `5247:8c9c`
+- RGBKB Sol 🔧 `feed:3060`
+- RGBKB Sol 3 🔧 `3535:3510`
+- RGBKB Zygomorph 🔧 `feed:3060`
+- Riblee Handwired F401 🔧 `feed:002a`
+- Riblee Handwired F411 🔧 `feed:002b`
+- Riblee Split 🔧 `feed:2b2b`
+- Richard Snijder deltapad 🔧 `feed:0123`
+- Richard Sutherland ABall 🔧 `feed:c2f0`
+- riconken hifumi 🔧 `feed:3060`
 - Riotpad `7877:1000`
 - Ripple `ca04:0025`
 - Ripple HS `ca04:0026`
+- RK-R65 `342d:e481`
+- RK-R65 `342d:e453`
+- RK61 `1480:6461`
+- RK71 RGB (QMK) `0c45:8071`
+- RMKeebs rm_numpad 🔧 `feed:524e`
+- Robert Mills karn 🔧 `feed:0000`
+- RobinL Axon 🔧 `feed:6060`
 - Rocketboard 16 `b034:ff16`
+- RocketKeyboards mercury65 🔧 `de43:1034`
+- rockydbull Catch22 Hotswap Macropad 🔧 `feed:ca22`
 - Rogue87 `4d4c:8704`
 - RoMac `4b4b:0001`
 - RoMac+ `4b4b:0002`
 - Romeo `6b62:4069`
+- RominRonin CandyKeys Katana60 rev1 🔧 `7272:0c2c`
 - Rooboard65 `36b6:0002`
 - RooPad `36b6:0001`
 - Rosa `694b:6952`
+- rot13labs H4CKB0ARD 🔧 `beef:babe`
+- rot13labs HACKBOARD 🔧 `beef:cafe`
+- rot13labs rotc0n badge 🔧 `feed:beef`
+- rot13labs Veilid SAO 🔧 `beef:beef`
 - Rotor `04d8:e8be`
+- ROTR 🔧 `726f:0001`
 - Rouge87 `4d4c:8703`
+- Royal Kludge R65 `342d:e508`
+- Royal Kludge R65 `342d:e453`
+- Royal Kludge R65 ISO `342d:e480`
+- Royal Kludge R65 ISO `342d:e453`
+- Royal Kludge R75 `342d:e484`
+- Royal Kludge R75 `342d:e485`
+- Royal Kludge R75 ISO `342d:e483`
+- Royal Kludge RK61 RGB `0c45:6465`
+- Royal Kludge RK61 RGB `0c45:8016`
+- Royal Kludge RK68 RGB `0c45:8008`
+- Royal Kludge rkg68 🔧 `0049:0049`
+- rpiguy9907 fistbnmp 🔧 `feed:0000`
 - RPK-001 `ac12:2236`
+- RPK-001 `3555:2236`
 - RS60 `5845:5253`
+- rtwayland Opus 🔧 `434b:4f50`
 - Rubi `4752:5242`
 - Rubrehaku `4c27:8889`
+- rubybuilds Madeline 🔧 `5242:6d64`
+- RuckerMachine rm_fullsize 🔧 `feed:0000`
 - Runes Skjoldr `726e:736b`
 - Runes Vaengr `726e:7661`
+- Ryan Chomistek leftpaw 🔧 `feed:0000`
+- ryanbaekr rb1 🔧 `7262:0001`
 - ryanbaekr rb18 `7262:0018`
 - ryanbaekr rb69 `7262:0069`
 - ryanbaekr rb86 `7262:0086`
 - ryanbaekr rb87 `7262:0087`
+- ryanskidmore rsKeys100 🔧 `7273:0064`
+- Ryloo studio M0110 🔧 `614d:1000`
+- Ryota Goto Quasar 🔧 `a103:0010`
 - Ryujin `5453:0200`
 
-### S (179)
+### S (347)
 
+- s-ol 0xC.pad 🔧 `732d:0c70`
+- S'mores The Clog 🔧 `beef:5051`
+- S100 H `28e9:3143`
+- S100 S `28e9:30b8`
+- S21 `342d:e543`
 - S6xty `5453:5336`
 - S6xty Tsangan `5453:3666`
 - S6xty5Neo Rev.2 `5453:4e45`
 - S7 Elephant Rev2 `a13b:0008`
+- s8erdude gorthage_truck 🔧 `b33f:58e4`
+- s8erdude ingrained 🔧 `b33f:58e4`
+- s8erdude v4n4g0rth0n 🔧 `b33f:58e4`
 - Sabre `5453:0055`
 - Sagittarius `ca04:0001`
+- sakuranbo0046 yosino58 🔧 `0f6a:01b8`
 - SakuraWorkshop Fuji75 Hotswap `5357:4638`
 - SakuraWorkshop Fuji75 Solder `5357:4637`
+- Salane NCR80 ALPS SKFL 🔧 `534c:087a`
+- Salicylic_Acid a52gl 🔧 `04d8:e8d1`
+- Salicylic_Acid ajisai74 🔧 `04d8:eb54`
+- Salicylic_Acid getta25 🔧 `feed:3060`
+- Salicylic_Acid j73gl 🔧 `04d8:e8d0`
+- Salicylic_Acid n51gl 🔧 `04d8:e8cf`
+- Salicylic_Acid nafuda 🔧 `feed:3060`
+- Salicylic_Acid naked64 🔧 `feed:3060`
+- Salicylic_Acid setta21 🔧 `feed:3060`
+- Salicylic-acid3 guide68 🔧 `04d8:e6dd`
+- Sam SG81M 🔧 `534d:3831`
 - Sam_S80 `534d:3830`
+- Sanctified.Works Dystopia 🔧 `5357:0001`
 - sandbox `5946:0009`
 - sandbox rev2 `5946:0011`
+- sandwich Keeb68 (Patron Saint Edition) 🔧 `feed:0000`
+- sanfeps mithril 🔧 `8371:4d52`
 - Satellite Rev1 `4145:6553`
 - Satisfaction75 `ca04:57f5`
 - Satisfaction75 HS ✚ `ca04:0011`
 - Satisfaction75 Rev 2 ✚ `ca04:001a`
+- SatT Comet46 🔧 `feed:6060`
 - Satxri6key `5350:0727`
 - Sauce - Mild `8367:7783`
 - Savage65 `ca04:5a65`
 - Scarlet `7667:0004`
 - Scorpio `4b53:0002`
+- ScottoKeebs Scotto108 🔧 `534b:1022`
+- ScottoKeebs Scotto34 🔧 `feed:0013`
+- ScottoKeebs Scotto34 (PCB Edition) 🔧 `534b:1019`
+- ScottoKeebs Scotto37 🔧 `534b:0027`
+- ScottoKeebs Scotto40 🔧 `534b:0001`
+- ScottoKeebs Scotto61 🔧 `534b:1021`
+- ScottoKeebs Scotto69 (PCB Edition) 🔧 `534b:0030`
+- ScottoKeebs Scotto9 🔧 `534b:0003`
+- ScottoKeebs ScottoAlp 🔧 `534b:0007`
+- ScottoKeebs ScottoCMD 🔧 `534b:0005`
+- ScottoKeebs ScottoDeck 🔧 `feed:0024`
+- ScottoKeebs ScottoErgo 🔧 `feed:0016`
+- ScottoKeebs ScottoFly 🔧 `feed:0009`
+- ScottoKeebs ScottoFrog 🔧 `534b:0017`
+- ScottoKeebs ScottoGame 🔧 `534b:0006`
+- ScottoKeebs ScottoHazard 🔧 `534b:0028`
+- ScottoKeebs ScottoInvader 🔧 `feed:0010`
+- ScottoKeebs ScottoKatana 🔧 `534b:0023`
+- ScottoKeebs ScottoLong 🔧 `feed:0011`
+- ScottoKeebs ScottoMacrodeck 🔧 `feed:0015`
+- ScottoKeebs ScottoMouse 🔧 `feed:0018`
+- ScottoKeebs ScottoNum 🔧 `534b:0014`
+- ScottoKeebs ScottoSlant 🔧 `534b:0004`
+- ScottoKeebs ScottoSplit 🔧 `feed:0012`
+- ScottoKeebs ScottoStarter 🔧 `feed:0008`
+- ScottoKeebs ScottoWing 🔧 `534b:1020`
+- ScottoKeebs ScottoWing (PCB Edition) 🔧 `534b:1026`
 - SCRAMBLE `6e61:6062`
 - Scylla `a8f8:1829`
+- Sebastian Morgenstern pttbutton 🔧 `736d:affe`
+- Sebastien Sauve-Hoover Ano 🔧 `8372:0651`
 - Sebelas `414c:0767`
+- sector245 S245 Streamdeck 🔧 `5345:0001`
 - Seigaiha `8968:4750`
+- Sejin EAT-1010R2 🔧 `515a:4d4d`
+- sekigon-gonnoc GRS-70EC 🔧 `feed:70ec`
 - selka40 `d772:0012`
 - SENSE75 `359b:0001`
+- senselessclay gos65 🔧 `4849:0650`
+- Sentraq Number Pad 🔧 `feed:0000`
+- Sentraq S60-X 🔧 `feed:6060`
+- Sentraq S60-X-RGB 🔧 `feed:6060`
+- Sentraq S65-Plus 🔧 `feed:6060`
+- Sentraq S65-X PCB 🔧 `feed:6060`
+- Serene Studio Icebreaker HS 🔧 `5363:6503`
 - Serenity `ca04:0017`
+- SergioPoverony Creator Pro 🔧 `8b1e:0c00`
 - serneity65 `906b:0003`
 - Serpent65 `4353:6501`
 - Serratus Rev. 1 `4d4c:0870`
 - Sesame `a68c:e2bd`
 - Sessanta `4273:17ac`
+- Seth Tanuki 🔧 `feed:6464`
+- Seth-Senpai GameNum 🔧 `1234:5678`
 - sf2040 `5346:0001`
 - SHADOW80 `0011:0011`
+- ShandonCodes Flygone60 Rev3 🔧 `7877:0001`
+- ShandonCodes Mino Plus (Hotswap) 🔧 `7877:0004`
+- Shanduur Vagrant 10 🔧 `534c:5e99`
 - SheuBox Fallacy `bf00:bffa`
+- shiftux Redox Media 🔧 `feed:0000`
+- ShinoharaTa RURA66 🔧 `7335:0200`
 - Shisaku `4450:0003`
 - shu89 `5348:0001`
 - sick68 `5e68:5f00`
+- SiddersKb Majbritt Rev1 🔧 `534b:0001`
+- SiddersKb Majbritt Rev2 🔧 `534b:0001`
+- Sife Periboard 512 🔧 `feed:0000`
 - Silhouette `5453:0080`
+- Simon Hengel CHORD ZERO 🔧 `1d50:617c`
 - Simpler61 `c3c3:c361`
 - Simpler64 `c3c3:c364`
 - Sinanju `7074:1022`
 - Sinanju WK `7074:1023`
+- Sinc LM Rev. 1 `cb10:1667`
 - Sinc Rev. 1 `cb10:1367`
 - Sinc Rev. 1 `cb10:1267`
-- Sinc Rev. 2 `cb10:2267`
 - Sinc Rev. 2 `cb10:2367`
+- Sinc Rev. 2 `cb10:2267`
 - Sinc Rev. 3 `cb10:3267`
 - Sinc Rev. 4 `cb10:4267`
 - Singa `736b:7575`
 - SINGA Kohaku `4c27:8888`
+- SINGA Stinga `4c27:888a`
 - Singa x TGR Unikorn `5354:556b`
+- SIRIND Brick65S 🔧 `4552:0012`
+- SIRIND Tomak79H 🔧 `4552:0014`
+- SIRIND Tomak79S 🔧 `4552:0013`
 - Siris `04d8:e96c`
+- SiRius Uni660 V2 ISO 🔧 `5352:0203`
+- Sirius UniGo66 🔧 `feed:1001`
+- SISUN KA80 `3555:3665`
+- SithLord slz40 🔧 `feed:0000`
 - Six Pack `4025:5350`
+- Six Pack `3430:5350`
 - SIXKEYBOARD `746b:736b`
+- SK65 `342d:e40e`
+- skakunm Dactyl Min (3x5_5) 🔧 `feed:3060`
 - Skeletn87 `f984:b5e8`
 - Skeletn87 Hotswap `f984:b5e9`
+- skeletonkbd Frost68 🔧 `1209:68a0`
+- SkeletonKBD SkeletonNumPad 🔧 `736c:6e70`
 - Skelett 40 `8968:7337`
 - Skelett 60 `8968:7336`
 - Skeletyl `a8f8:1830`
 - SKErgo `4b49:534b`
 - SKILLER SGK50 S2 `6332:3662`
+- SKILLER SGK50 S2 `3555:3668`
 - SKILLER SGK50 S3 `6332:3663`
+- SKILLER SGK50 S3 `3555:3663`
 - SKILLER SGK50 S4 `6332:1020`
 - SKME Zeno 60% Ergo `4048:0001`
 - SKMT 15k `fefe:3488`
 - SKYLINE `414c:0799`
 - Skyloong DT40 ✚ `1ea7:6040`
+- Skyloong GK61 iamdanielv `1ea7:6062`
 - Skyloong Gk61 Pro ✚ `1ea7:6a61`
 - Skyloong Gk61 Pro_48 ✚ `1ea7:6a62`
 - Skyloong Gk61 V1 ✚ `1ea7:6061`
+- Skyloong GK87 `1ea7:6a87`
 - Skyloong qk21 V1 ✚ `1ea7:6021`
 - Slamz `9624:0011`
+- Sleepy Craft Studios sleepy_keeb 🔧 `7373:0001`
+- Sleepy Craft Studios sleepy_keeb_split 🔧 `7373:0002`
 - Slice Rev 1 `04d8:ec17`
 - Slice RGB rev1 `04d8:ec15`
 - slice65 `504b:707c`
@@ -1821,14 +3763,21 @@
 - Smith and Rune Iron165 R2 `8384:1652`
 - Smith and Rune IRON180 `8384:1180`
 - Smith and Rune Magnus `8384:1675`
+- SmithRune Iron180 Sv2 🔧 `8384:1181`
+- SmithRune Iron180H v2 🔧 `8384:1182`
 - SMK65v2 RevF `4c46:565f`
 - Smolka `5644:0010`
+- SmollChungus Lefty 🔧 `5363:0001`
+- smssmssms POS78 🔧 `feed:7878`
 - Snagpad `4443:5350`
+- Snamellit snampad 🔧 `feed:0000`
 - SNAP `6e61:6063`
 - Snappy Pad v1 `16d0:1451`
 - Sneakbox Alice Clone `5342:0001`
 - Sneakbox Alice Clone `5342:0006`
+- Sneakbox M4 & M5 🔧 `5342:0005`
 - SNOP60 `7070:2416`
+- Snowfox 61M `1ea7:9005`
 - SnR I160-H `8384:1648`
 - SnR I160-S `8384:1653`
 - SnR Magnus M75H `8384:1676`
@@ -1838,14 +3787,20 @@
 - Sofle Pico `4a54:5350`
 - Sofle Pro ✚ `7171:0004`
 - Sofle v2 RGB `fc32:1287`
+- SOFT/HRUF Splitography 🔧 `feed:6060`
 - Solanis `7074:0017`
+- Soldered Electronics Soldered Macro Pad 🔧 `feed:ab3c`
+- sotoba contender 🔧 `feed:c010`
 - Soulstone `b030:0001`
 - soup10 `5375:0001`
 - Southern Breeze `616c:0005`
 - SouthPad v2 `4d57:0002`
+- Southpaw Design Centromere 🔧 `feed:6060`
 - Southpaw Fullsize `a103:0017`
 - Southpaw66 `9907:5366`
 - Southpaw75 `484f:5350`
+- Sowbug 68keys 🔧 `feed:8888`
+- Sowbug ANSI TKL 🔧 `feed:8889`
 - Soy20 `4452:534f`
 - Soyuz `5757:0004`
 - Soyuz `a103:0018`
@@ -1853,42 +3808,95 @@
 - SP-111 `5644:5112`
 - SP-111 `5644:5111`
 - SpaccBoard `6776:5342`
+- Space City Keyboards NEISO 🔧 `feed:0000`
 - space80: apollo `4753:3001`
+- SpaceCityKeyboards GTM Pad 🔧 `feed:6090`
+- Spaceman Curiosity 🔧 `5342:4355`
+- Spaceman DDG_56 🔧 `feed:b195`
+- Spaceman Yun 65 🔧 `5342:594e`
 - spaceman_2_milk `5342:3225`
 - spaceman_pancake `5342:504b`
 - Spacey `5641:2045`
+- Spade65-QMK `342d:e49f`
 - Span `c3ac:3140`
+- Specs32 Specskeys 🔧 `cafe:0080`
+- SpiderIsland Split 78-key 🔧 `feed:f4e4`
 - SPIN Macropad `a455:0001`
 - Split67 `cccd:bbbc`
 - SplitKB Kyria `8d1d:9d9d`
 - SplitKB Zima `8d1d:f75b`
+- splitkb.com Aurora Corne rev1 🔧 `8d1d:343a`
+- splitkb.com Aurora Helix rev1 🔧 `8d1d:b4c4`
+- splitkb.com Aurora Lily58 rev1 🔧 `8d1d:b4c2`
+- splitkb.com Aurora Sofle v2 rev1 🔧 `8d1d:ec32`
+- splitkb.com Aurora Sweep rev1 🔧 `8d1d:ec17`
+- splitkb.com Halcyon Corne rev2 🔧 `8d1d:3a07`
+- splitkb.com Halcyon Elora rev2 🔧 `8d1d:a392`
+- splitkb.com Halcyon Ferris rev1 🔧 `8d1d:e050`
+- splitkb.com Halcyon Kyria rev4 🔧 `8d1d:7fce`
+- splitkb.com Halcyon Lily58 rev2 🔧 `8d1d:ea1d`
+- splitkb.com Kyria rev3 🔧 `8d1d:cf44`
+- sporewoh banime40 🔧 `beaf:0001`
 - Spring `4f53:5350`
+- Squalius-cephalus silakka54 🔧 `feed:1212`
 - Square.X `694e:5336`
+- squashkb free willy 🔧 `5351:4657`
 - Squishy65 `b16b:10b5`
 - SquishyFRL `b16b:4be5`
 - SquishyTKL `b16b:00b1`
 - Sriwedari70 `414c:0770`
 - Star75 `4b35:6060`
 - Starry FRL `534c:0a01`
+- Stars StarDustN0 🔧 `4e54:0000`
+- Stars21 `342d:e403`
+- Stars75 `342d:e402`
+- Stars80 `342d:e401`
 - Stealth `9624:0010`
+- SteelSeries Prime 🔧 `feed:0000`
+- SteelSeries Prime+ 🔧 `feed:0000`
 - Steezy60 Rev A `4444:0002`
 - Steezy60 Rev B `4444:0013`
+- Stef9998 Split_5x7 🔧 `57ef:6063`
 - Stello65 `5559:0004`
 - Stello65 `5559:0005`
 - Stelo65 `5559:0003`
+- stenokeyboards The Uni 🔧 `9000:0001`
+- Steven Karrmann Cata 🔧 `feed:0000`
+- Steven Karrmann Horizon 🔧 `feed:0000`
+- Steven Karrmann Janus 🔧 `feed:9a25`
+- Steven Karrmann Morizon 🔧 `feed:0000`
+- Steven Karrmann Sha 🔧 `feed:0000`
+- stevendlander Unicomp Mini M 🔧 `feed:0000`
+- STHLM kb lagom 🔧 `8086:5656`
+- STHLM kb litl 🔧 `8086:5353`
 - stickey4 `5946:0010`
+- Stowaway Converter 🔧 `feed:0001`
 - Stratos `d5d0:992d`
 - Stratum 80 `8968:4c57`
+- Stream Cheap 2x3 🔧 `7363:1213`
 - Stream Cheap 2x4 `7363:1214`
+- Stream Cheap 2x5 🔧 `7363:1215`
+- Stream Cheap Console Keyboard 18 🔧 `6761:3332`
+- Stream Cheap Console Keyboard 20 🔧 `6761:3432`
+- Stream Cheap Console Keyboard 27 🔧 `6761:3433`
 - stream15 `4e49:0002`
+- Streap Cheap Console Keyboard 30 🔧 `6761:3433`
+- strobo5 converter/thinkpad_t6x/rpi_pico 🔧 `feed:0000`
+- Studio Kestra Fairholme 🔧 `7c10:6002`
+- Stuple Networks Pico 3x3 Macropad 🔧 `1209:3739`
 - Styrka - Topre `5644:5354`
+- Suavity Designs ehan 🔧 `5344:4548`
+- subrezon la_nc 🔧 `feed:1a7c`
+- subrezon lancer 🔧 `feed:1a7d`
 - Sugar Glider `6d77:1710`
 - suika15tone `4b48:0301`
 - suika27melo `4b48:0201`
 - suika85ergo `4b48:0002`
+- suikagiken suika83opti 🔧 `4b48:0101`
 - Suit80 ANSI `4f53:5355`
 - Suit80 ISO `4f53:5349`
 - Summer Breeze `616c:0004`
+- Sun Keyboard Converter 🔧 `feed:3333`
 - Sunsetter `4344:5353`
 - Sunsetter R2 `4344:5335`
 - Super16 `6f75:5516`
@@ -1909,58 +3917,121 @@
 - Swift 65 Hotswap `bbeb:d4c4`
 - Swift 65 Solder `bbeb:d4c3`
 - Swiss `4c43:0420`
+- Switchmod Keyboards Meme 🔧 `feed:0000`
 - Switchplate 910 `54f3:2065`
+- Switchplate Peripherals Southpaw Extended 65% 🔧 `7f00:4084`
 - Swordfish `7074:0024`
 - SX60 `5154:0010`
 - SyenaKeyboards Aswagata `5373:4173`
 - SyenaKeyboards Elaruus `5373:6172`
+- Synth and Keys synthandkeys/the_debit_card 🔧 `feed:0000`
 - Synth Labs 060 `534e:3630`
+- Synth Labs 065 🔧 `534e:3635`
 - Synth Labs Solo `534e:3031`
+- Synth-and-Keys bento_box 🔧 `feed:0000`
 - Synthesis60 rev2 `d772:0017`
+- System76 Launch Configurable Keyboard (launch_1) 🔧 `3384:0001`
+- SZRKB SZR35 🔧 `44df:45d4`
 
-### T (84)
+### T (192)
 
+- t-miyajima Chavdai40 🔧 `16d0:0f95`
+- t-miyajima Chavdai40 rev2 🔧 `16d0:0f95`
+- T.Shinohara Shiro 🔧 `feed:0000`
 - TAC-K1 `342d:e431`
+- TAC-K1 `3555:3669`
 - Tada68 `5441:0001`
+- takashicompany Baumkuchen 🔧 `7463:0045`
+- takashicompany Center x Enter 🔧 `7463:0012`
+- takashicompany Compacx 🔧 `7463:0014`
+- takashicompany DogTag 🔧 `7463:0018`
+- takashicompany Ejectix 🔧 `7463:0049`
+- takashicompany EndZone34 🔧 `7463:0006`
+- takashicompany Ergomirage 🔧 `7463:0044`
+- takashicompany GOAT51 🔧 `7463:0029`
+- takashicompany Heavy Left 🔧 `7463:0015`
+- takashicompany Jourkey 🔧 `7463:0062`
+- takashicompany KLEC-01 🔧 `7463:1001`
+- takashicompany KLEC-02 🔧 `7463:1002`
+- takashicompany miniDivide 🔧 `7463:0037`
+- takashicompany miniDivide MAX 🔧 `7463:0054`
+- takashicompany miniZone 🔧 `7463:0021`
+- takashicompany MirageiX 🔧 `7463:0065`
+- takashicompany Palmbrain 🔧 `7463:0066`
+- takashicompany Palmslave 🔧 `7463:0063`
+- takashicompany QooLee 🔧 `7463:0013`
+- takashicompany Radialex 🔧 `7463:0019`
+- takashicompany Rookey 🔧 `7463:0056`
+- takashicompany Spreadwriter 🔧 `7463:0023`
+- takashicompany Tightwriter 🔧 `7463:0025`
+- takashiski hecomi_alpha 🔧 `feed:0000`
+- takashiski namecard2x4 🔧 `feed:0000`
+- takashiski otaku split rev.0 🔧 `feed:0000`
+- takashiski otaku split rev.1 🔧 `feed:0000`
 - Taleguers75 `8476:0075`
 - TAN67R2 `4d4b:6067`
-- Tata80 `2365:0169`
+- tarneaux supersplit 🔧 `feed:0000`
 - Tata80 `2365:0168`
+- Tata80 `2365:0169`
+- taukeyboards tau4 🔧 `feed:6060`
+- Taylore101 BigMac 🔧 `feed:1010`
 - TBK Mini `a8f8:1828`
 - TC-V3 `444b:5443`
+- Teahouse Ayleen 🔧 `5448:4141`
+- TealTechnik Technika 🔧 `8484:6049`
+- Team.Mechlovin Adelais AVR 🔧 `4d4c:ad04`
+- team0110 p1800fl 🔧 `feed:3eae`
 - TeaQueen `4743:0000`
+- Tech Bear 80 `320f:5055`
 - TechnicPad `4e57:5450`
 - Technik-O `4273:0079`
 - Technik-S `4273:0083`
+- Telophase 🔧 `feed:6060`
 - TENKI `5058:5445`
+- Terra Nostra `342d:e412`
+- Terra Nostra `342d:e413`
+- Terra Nova `342d:e414`
+- Terra Nova `342d:e40b`
 - TG4x `4d4d:0458`
 - TG67 `4552:6667`
 - TG67_Y&R `aa96:aa8d`
 - TGR 910 CE `5447:910c`
+- TGR Alice 🔧 `20a0:422e`
 - TGR Jane V2 `5447:4a4e`
 - TGR Jane V2 CE `5447:4a43`
 - TGR LENA `4b50:00a2`
 - TGR-910 `5447:9100`
 - TH1800 `4d4c:1800`
+- That-Canadian 6-Ball 🔧 `ceeb:0007`
+- That-Canadian Lets Split Eh? 🔧 `feed:e401`
+- That-Canadian MiniDox 🔧 `feed:3060`
 - The Galleon `04d8:ea2d`
 - The Grid v2 `6167:0001`
+- The Mad Noodle NCC-1701-KB v2 🔧 `6a6c:0021`
 - The Mark: 65 `4273:0001`
 - The Pegasus Hoof `4245:6050`
 - The Q ✚ `4273:7552`
 - The Stick Rev. 1 `cb10:111c`
+- The Teleport TKL 🔧 `7470:0004`
 - The Tiger Lily `4245:544c`
 - The Vector `4152:4f47`
 - The_Black_Hellebore `3141:4467`
 - THE30 `4c44:0030`
+- TheFourthCow Funky40 🔧 `feed:c4b5`
+- TheRoyalSweatshirt The Schwann PCB 🔧 `feed:3521`
 - Theseus75 ✚ `6877:0001`
+- thesiscamper Kira 75 🔧 `feed:0000`
+- TheVan Keyboards Roadkit Micro 🔧 `feae:8846`
 - things are going well `6770:6501`
 - Thirty `de29:7342`
 - TIDBIT `6e61:6064`
 - TIGER80 `4b42:0011`
 - tiger910 `7764:5447`
+- tiltowait IBM Model M Space-Saving Keyboard 🔧 `feed:0000`
 - Timber Wolf `6d6d:5754`
 - Tinny50 RGB `7a79:5450`
 - tinyneko `534c:e260`
+- tinyneko `5350:e260`
 - Titan 60 `ace1:5449`
 - Titan65 `5054:bb91`
 - Titan65 (soldered) `5054:bb92`
@@ -1970,45 +4041,102 @@
 - TKL-FF `b16b:00ff`
 - TKL-FF `b16b:10ff`
 - TKLFRLNRLMLAO `4a4c:0000`
+- tkw Grandiceps Split 🔧 `feed:7812`
+- tkw Grandiceps Split rev2 🔧 `feed:7812`
+- TKW stoutgat 🔧 `feed:7811`
+- TKW Stoutgat v2 65% 🔧 `feed:7811`
 - tlprt NumPad `7470:0001`
+- TMKB T81 Pro `36b0:31c5`
 - TMKL `4d4c:c601`
 - tmo50 `fbfb:0050`
 - TMOv2 `ca04:70f2`
 - TOFU_II `445a:1427`
 - TOFU_JR `445a:1426`
+- TogKey Pad 🔧 `feed:8686`
+- TogKey Pad Plus 🔧 `feed:8687`
+- TogKey Pad Pocket 🔧 `feed:8688`
 - Tokki `414c:0768`
 - Tokyo60 Rev.1 `5436:6060`
+- Tom Swartz LeftyNumpad 🔧 `feed:beef`
 - Tomak ✚ `4552:0006`
+- tominabox1 Adalyn 🔧 `7431:6164`
+- tominabox1 BigBoy 🔧 `7431:6262`
+- tominabox1 Littlefoot LX 🔧 `7431:6c78`
 - Tomo - MNK75 `8968:4d37`
+- tomsaleeba Ergoslab Keyboard 🔧 `feed:5148`
 - Torn `7274:0001`
+- tps40a `1ea7:1f42`
+- Trackpoint Demo 🔧 `1234:5678`
+- Tractyl Manuform (4x6) 🔧 `44dd:3537`
+- Tractyl Manuform (5x6) BlackPill 🔧 `44dd:3536`
+- Tractyl Manuform (5x6) Elite-C 🔧 `44dd:3536`
+- Tractyl Manuform (5x6) Proton-C 🔧 `44dd:3536`
+- Tractyl Manuform (5x6) Teensy 2.0++ 🔧 `44dd:3536`
+- Tractyl Manuform (5x6) WeAct STM32F405 🔧 `44dd:3536`
+- Tractyl Manuform(5x6) Arduino Micro (r)/ Pro Micro (l) 🔧 `44dd:3536`
+- Tracy Wadleigh TP69 🔧 `beef:caca`
 - trainPad `416b:0003`
 - Transition TKL `aa96:aa6f`
+- trash man Ketch 🔧 `feae:8947`
+- Traveller 🔧 `feed:6060`
+- Treasure Type-9 🔧 `feed:0000`
 - Treasure TYPE-9 Series II `5452:5492`
 - Treasure TYPE-9 Series III ✚ `5452:5493`
+- Trey Wax cloud_macro 🔧 `feed:0000`
+- Triangle Lab TR60W 🔧 `feed:4140`
 - Trifecta `04d8:eaf3`
 - TRINITY XT TKL `5845:5854`
+- trip_trap Dumbo 🔧 `feed:25e3`
 - Tris `5447:5452`
+- Trojan_Pinata Model-B 🔧 `e739:a500`
+- Troy Fletcher Signum 3.0 🔧 `feed:6060`
+- troyle/macro_keys_dual 🔧 `7472:0001`
 - TS60 `5453:0050`
+- tshort Dactyl Ergo(6x6) 🔧 `feed:3060`
+- tshort Dactyl-Manuform (6x6) 🔧 `444d:3636`
+- tshort Dactyl-Manuform (6x6+4) 🔧 `444d:3636`
+- tshort Dactyl-Manuform (6x7) 🔧 `444d:3636`
+- tsubuan145 meow48 🔧 `f048:f048`
 - Tsukuyomi `ca04:0002`
+- tszaboo Ortho4exent 🔧 `5453:7934`
+- TuckTuckFloof EU ISOlation 🔧 `feed:4373`
+- ture_hhkb `28e9:cb25`
 - TutelPad `cb00:f09f`
+- Tvrd Rad Keyboards TRK1 🔧 `5452:0001`
+- Tvrd Rad Keyboards TRK2 🔧 `5452:0002`
 - TW40 `503d:5457`
+- Tweetys Wild Thinking Chameleon 🔧 `feed:23b0`
+- Tweetys Wild Thinking Little Big Scroll 4 🔧 `feed:23b0`
+- Tweetys Wild Thinking Little Big Scroll 6 🔧 `feed:23b0`
+- Tweetys Wild Thinking Lotus 58 Glow 🔧 `feed:23b0`
 - Twelvekey `a68c:9879`
+- twig50 🔧 `feed:6060`
 - Twilight `5453:0077`
 - Txuu `6d64:2809`
 - Typ65+ `4b50:065e`
 - Type B `ca04:001b`
-- Type-K EC ⚡ `6369:6bb4`
 - Type-K EC ⚡ `6369:6bcc`
+- Type-K EC ⚡ `6369:6bb4`
 - Type-K EC ⚡ `6369:6bf8`
 - TYPE30 `5452:3330`
+- TyraelWasTaken Equanimity 🔧 `6571:5343`
+- Tyson.Keebs Tyson88 🔧 `5453:6f38`
 - Tyson60 `5453:3633`
 - Tyson60s `5453:2311`
 - Tyson65 `5453:6533`
+- Tzarc Ghoul_RP2040 🔧 `1209:4920`
+- Tzarc Ghoul_STM32 🔧 `1209:4920`
+- Tzarc Kobold 🔧 `1209:4921`
 
-### U (16)
+### U (34)
 
+- u/ergorius Sticc14 🔧 `feed:0000`
+- u/waxpoetic southpole 🔧 `feed:6060`
 - UC-1 `4d65:5543`
 - UD40_Ortho_Alt `7070:7030`
+- Udon:13 `6a6c:0012`
+- Udon:13 v.2 `6a6c:0013`
+- UK Keyboards UK78 🔧 `554b:004e`
 - UM-70 `4d65:3222`
 - UM-80 `4d65:3241`
 - UM-A `4d65:3232`
@@ -2017,26 +4145,54 @@
 - Undead 60M `4d4b:3c4d`
 - Unextended Standard Rev A `4444:0012`
 - Ungodly Design Launch Pad `5544:4c50`
+- Ungodly Design The Nines 🔧 `5544:544e`
 - Uni660 `5352:0201`
 - Uni660 V2 `5352:0202`
 - Unicorne `4273:7563`
+- UniKeyboard Diverge TM 2 🔧 `feed:1256`
+- UniKeyboard Diverge3 🔧 `feed:1257`
+- UniKeyboard Felix 🔧 `feed:6060`
+- Universal60 `5342:5536`
 - UnSplit `04d8:eab1`
+- URX Core75 `36b0:3002`
+- URX Core75 `36b0:3130`
+- USB to USB Converter 🔧 `feed:005b`
 - ut472 `a103:0472`
+- UTD80 🔧 `feed:001c`
+- UtholOne 🔧 `feed:67f3`
+- UtholThree 🔧 `feed:67f3`
+- UtholTwo 🔧 `feed:67f3`
+- uuid.uk rpi pico 25x1 keyboard 🔧 `feed:5a19`
 - uzu42 `6e74:3060`
 
-### V (31)
+### V (61)
 
+- v3lmx cornifi 🔧 `feed:0000`
+- Vaarai Cornia v0.6 🔧 `feed:0600`
+- Vaarai Cornia v1 🔧 `feed:1000`
+- Valdydesu_ MakrOSU 🔧 `ab69:8585`
 - Valhalla `4e58:5648`
 - Valhalla V2 `4e58:5649`
 - VALOR `5845:5652`
 - VALOR FRL TKL `5845:4654`
 - VALOR REV 2 `5845:5653`
 - Varanidae `5369:0001`
+- Varmilo Minilo75 `19f5:3305`
+- Varmilo Minilo98 `19f5:3301`
+- Varmilo VA100 `19f5:3303`
+- Varmilo VA80 `19f5:3304`
+- VARO V21 `320f:5055`
 - VCL65 by VCL x SawnsProjects `5350:1727`
 - Vector `ca04:000c`
 - Vega `a103:0015`
+- veikman DMOTE 🔧 `444d:3632`
 - Velvet Hotswap `7667:0008`
 - Velvet Solder `7667:0007`
+- ven0mtr0n 0-Sixty-underglow 🔧 `7654:0061`
+- VENOM-60MX-6.25U `0483:5206`
+- VENOM-60MX-7U `0483:5204`
+- VENOM-80MX-6.25U `0483:5205`
+- VENOM-80MX-7U `0483:5207`
 - Vermillion's Ergo - Armored Edition `fffe:4155`
 - Vero EC ⚡ `6369:6bc1`
 - Vertex `a68c:6b47`
@@ -2044,21 +4200,36 @@
 - Vida `ca04:0032`
 - Vida HS `ca04:0035`
 - Viendi8L `8673:0877`
+- Viktor Eikman Concertina 🔧 `444d:3632`
+- Viktus Design KHS-01 🔧 `5644:4b48`
+- Viktus Design LLC Bacca70 🔧 `baca:6970`
+- Viktus Design LLC SP_Mini 🔧 `5644:534d`
+- Viktus Design LLC TX Roundup Pad 🔧 `5644:5458`
 - Viktus Styrka `5644:0001`
+- Vinh Le Uncertainty 🔧 `564c:0000`
 - Virgo EC ⚡ `6369:6bc0`
 - Vision `5454:5649`
 - Vitamins Included `1209:bee5`
+- vitvlkv Avalanche 🔧 `cee2:0001`
+- vitvlkv Chocofly 🔧 `cee2:1001`
 - VKR-94 ✚ `5644:3934`
+- vladantrhlik vt40 🔧 `feed:0000`
+- vladkvit Orthograph 🔧 `564b:0602`
 - VN `6d66:0868`
 - Voice65 `4f53:5657`
 - Voice65 Hotswap `4f53:564f`
 - VOID65H `51d7:5517`
 - VOLCANO660 `445a:0002`
+- Volt R2 `8101:2305`
+- VoltPad `8101:2401`
+- VortexSeries GT-65 `320f:5055`
+- VortexSeries GT-65 `320f:5088`
+- Vosechu Shapeshifter 4060 🔧 `1209:a1f1`
 - Voyager60-Alps `a103:060a`
 - VRYNBOARD `4154:4445`
 - Vulcan `a103:0011`
 
-### W (86)
+### W (154)
 
 - W1-AT `8968:5754`
 - waffling60 Rev A `4444:0003`
@@ -2074,18 +4245,36 @@
 - waffling80 Rev B `4444:000f`
 - waffling80 Rev B ANSI HS `4444:0017`
 - Waldo 60 `4744:6060`
+- Walletburner Cajal 🔧 `5742:6361`
 - Walter `04d8:e964`
+- Walter Hanley wren 🔧 `feed:0000`
 - Wampus `0200:e600`
 - Wang Ergo `9624:0008`
 - Wang V2 `9624:0004`
+- wangfuco IBM Model M 101/102 🔧 `feed:0000`
+- WAVE 75 `36b0:3008`
+- WAVE 75 RGB `36b0:3009`
 - wave75_Y&R `aa96:aa8e`
+- Waveshare RP2040-Keyboard-3 🔧 `feed:0000`
 - Wazowski 23-19 rev0 `4b5a:53fc`
+- WD75 `8888:2222`
 - WE27 `5559:0001`
+- WEEYEE WY.demo01 `3555:0001`
 - wendy `586a:a001`
 - werk.technica's One `7774:0001`
+- westfoxtrot cyclops 🔧 `21ff:0a66`
+- westfoxtrot cypher 🔧 `21ff:aa97`
+- WestM68 🔧 `574d:0101`
+- WestM9 🔧 `574d:0301`
+- WestMErgo 🔧 `574d:0201`
 - Wete `b16b:00b5`
 - Wete R2 `b16b:00b3`
+- weteor 3w6 🔧 `feed:4658`
 - WH66 `4d4c:6602`
+- Whale Mo Splite Keyboard v3 🔧 `feed:0495`
+- Wheat Field Peripherals MT980 🔧 `feed:6060`
+- WhirlwindFX Element 🔧 `0483:a33e`
+- Whitefacemountain Ampersand 🔧 `feed:2626`
 - wilba.tech WT45-G `6582:0044`
 - wilba.tech WT45-H1 `6582:0045`
 - wilba.tech WT6-KH ✚ `6582:0043`
@@ -2126,6 +4315,7 @@
 - wilba.tech WT75-A `6582:075a`
 - wilba.tech WT75-B `6582:075b`
 - wilba.tech WT75-C `6582:075c`
+- wilba.tech WT75-C2 `6582:0032`
 - wilba.tech WT8-A `6582:008a`
 - wilba.tech WT8-KH `6582:0033`
 - wilba.tech WT80-A `6582:080a`
@@ -2133,86 +4323,239 @@
 - wilba.tech WT80-G `6582:0023`
 - wilba.tech WT80-H1 `6582:0037`
 - wilba.tech WT90-A `6582:0027`
+- will-hedges bear_face v1 🔧 `feed:09f5`
+- will-hedges bear_face v2 🔧 `feed:09f5`
+- will-hedges bear_face v3 🔧 `feed:09f5`
 - Willou.com Keypad `574a:4b50`
+- Windstudio Wind X R1 🔧 `6f75:6801`
 - Wings `594d:2975`
 - Wings Hotswap `594d:4975`
 - wings42 `5946:0003`
 - wings42 extkeys `5946:0004`
+- Winkeyless B.mini 🔧 `20a0:424d`
+- Winkeyless B.mini EX 🔧 `20a0:4258`
+- Winkeyless B87 🔧 `20a0:0b87`
 - Winry25T `f1f1:0025`
 - Winry315 `f1f1:0315`
+- WiredIn Protagonist PRO-H 🔧 `5749:5048`
+- WiredIn Protagonist PRO-S 🔧 `5749:5053`
+- WISH40-HE `0483:5307`
+- WISH60-HE-7U `0483:5304`
+- WISH61-HE `0483:5305`
 - WITF `1ef5:343f`
+- wizardkeyboards Ergo-V-1 🔧 `feed:97c4`
+- WK61 PRO `36b0:307b`
+- WK84 `342d:e417`
+- WK87 `342d:e406`
+- WOBKEY Crush 80 `320f:5055`
+- WOBKEY Crush 80 `320f:5088`
+- WOBKEY Rainy 75 `320f:5055`
+- WOBKEY Rainy 75 `320f:5088`
+- WOBKEY Rainy 75 (JIS) `320f:5055`
+- WOBKEY Rainy 75 (JIS) `320f:5088`
+- Wolfmark Club WM1 🔧 `feed:2b29`
+- WOMIER Q61 `36b0:3020`
+- Womier SK75 `320f:5055`
+- Womier SK75 `320f:5088`
+- WoodKeys.click 2Key2Crawl 🔧 `feed:6090`
+- WoodKeys.click BigSeries 1-Key 🔧 `feed:6071`
+- WoodKeys.click BigSeries 2-Key 🔧 `feed:6071`
+- WoodKeys.click BigSeries 3-Key 🔧 `feed:6073`
+- WoodKeys.click BigSeries 4-Key 🔧 `feed:6074`
+- WoodKeys.Click Crawlpad 🔧 `feed:6070`
+- WoodKeys.click Meira 🔧 `feed:6061`
+- WoodKeys.click Scarlet Bandana Version IV Mark 2 🔧 `feed:6969`
+- WoodKeys.click Woodpad 🔧 `feed:6069`
+- Wootpatoot Lets Split v1 🔧 `feed:3060`
+- wootpatoot maxipad 🔧 `feed:6060`
 - Work Board `574c:dcd0`
 - Work Board `574c:dcd1`
+- Worldspawn00 Alpha9 🔧 `5753:692a`
+- Worldspawn00 G4M3Ralpha 🔧 `5753:56d9`
+- Worldspawn00 Gothic50 🔧 `feed:04ef`
+- Worldspawn00 Gothic70 🔧 `5753:63cc`
+- Worldspawn00 Houndstooth 🔧 `feed:fa9c`
+- Worldspawn00 Jerkin 🔧 `feed:79ae`
+- Worldspawn00 Kodachi50 🔧 `feed:72d4`
+- Worldspawn00 PAIN27 🔧 `feed:9e8c`
+- Worldspawn00 SL40 🔧 `feed:c456`
+- Worldspawn00 TKL30 🔧 `feed:0b7f`
+- worthlessowl Owlet60 🔧 `feed:da19`
 - WT20-H1 `6582:0041`
 - WTF60 Rev. 1 `cb10:1337`
+- Wulkan Handwired48Keys 🔧 `feed:6060`
 - Wyvern `4d59:0001`
 
-### X (18)
+### X (35)
 
+- X-BOWS NUMPAD_V2 🔧 `5842:4e76`
+- X-BOWS WOO-DY 🔧 `feed:1224`
+- X.Tips X8 Keyboard `5262:4e4b`
+- X80 `342d:e4a8`
+- XD Boards xdboards/recon 🔧 `feed:02f7`
 - XD60 rev 2 `7844:6060`
 - XD60 rev 3 `7844:6363`
 - XD68 `7844:6868`
 - XD84 Pro `7844:8450`
 - XD87 `7844:8787`
 - xd96 `7844:9696`
+- XeaLouS XeaL60 🔧 `4131:5141`
+- Xelus AkiS 🔧 `5845:a04b`
 - Xelus LA+ `5845:4c50`
+- Xelus RS108 🔧 `5845:5208`
 - Xelus Snap96 `5845:5396`
+- xia0 handwired/3dp660_oled 🔧 `6662:3661`
+- xia0 snatchpad 🔧 `6662:7370`
+- xia0 Wakizashi 40 🔧 `6662:7740`
+- Xiaomi MK02 🔧 `feed:0b91`
+- Xinmeng M87 `0c45:8006`
+- XIUDI XD002 🔧 `7844:0202`
+- XIUDI XD004 🔧 `7844:0404`
 - XOX70 `6653:3370`
 - XR63GL `8686:0001`
 - XS108 `5845:0108`
 - XS60 Hotswap `5845:5861`
 - XS60 Soldered `5845:5860`
+- xSteins Ergocheap 🔧 `fede:6942`
 - XT60 `4b50:0600`
 - XT60_SINGAKBD `4b50:0601`
 - XT65 `4b50:0650`
 - XT87 `4b50:8700`
 - XT8x `4b50:8788`
+- xyxjj DeltaSplit75 🔧 `feed:3060`
 
-### Y (18)
+### Y (60)
 
 - Yakiimo Rev A `4444:000a`
 - Yampad `5950:8369`
+- yanfali fruity60 🔧 `feed:b170`
+- Yang Cui evk v1_3 🔧 `feed:0000`
+- YANG YD68v2 🔧 `feed:6060`
+- yang ydkb/ydpm40 🔧 `feed:0240`
+- yanghu Unicorne 🔧 `feed:0204`
 - Yasui `726b:7973`
+- Yaya-alone-Team Kepler-33 🔧 `feed:0000`
 - YDKB Grape `5945:6772`
+- YDKB Just60 🔧 `feed:1960`
 - Yeehaw `5351:5458`
 - Yeti `525c:9f9f`
 - Yeti RGB `525c:9f9e`
+- yfuku wings42 rev2 🔧 `5946:0005`
+- Yiancar Baguette 🔧 `feed:5050`
+- Yiancar Mechboards Micropad 🔧 `8968:0001`
+- Yiancar-Designs ASK55 🔧 `8968:3535`
+- Yiancar-Designs Doppelganger 🔧 `8968:4447`
+- Yiancar-Designs Float 65 🔧 `8968:5334`
+- Yiancar-Designs HS60 🔧 `feed:0257`
+- Yiancar-Designs Siemens Tastatur 🔧 `8968:4353`
+- Yiancar/CapsUnlocked CU24 🔧 `feed:0000`
 - YMD 75 VIA `20a0:422d`
+- YMDK Air40 🔧 `45d4:0911`
 - YMDK Bface `594d:4266`
 - YMDK Melody 96 `594d:4d96`
+- YMDK Melody96 Hotswap 🔧 `594d:4d97`
 - YMDK NP21 `594d:5021`
+- YMDK NP24 U4 RGB6 🔧 `594d:5024`
 - YMDK SP64 `594d:5364`
+- YMDK Split75 🔧 `594d:0001`
 - YMDK YD60MQ `594d:604d`
+- YMDK YM68 `594d:d896`
 - YMDK YMD09 `594d:4409`
+- YMDK YMD21 v2 🔧 `45d4:0110`
 - YMDK YMD40 v2 `594d:4440`
+- YMDK YMD62 ISO QMK 🔧 `45d4:0062`
+- YMDK YMD67 🔧 `594d:6060`
+- YMDK YMD75 V4 🔧 `594d:7549`
+- Yncognito Batpad 🔧 `7979:6602`
+- yohewi NumAtreus 🔧 `feed:e80a`
+- yohewi UraNuma 🔧 `feed:112d`
+- yoichiro Lunakey Macro 🔧 `5954:0002`
+- yoichiro Lunakey Pico 🔧 `5954:0003`
+- yossiyossy maJIStic 🔧 `feed:6e55`
 - YR6095_Y&R `aa96:aa0c`
 - YR80_Y&R `aa96:aa0d`
+- YT281 `3555:3664`
+- Yugo-M (IBM Model M replacment controller) 🔧 `feed:8e81`
+- YUNZII B75 PRO MAX Keyboard `28e9:31c8`
 - Yuri `9624:0003`
+- yushakobo ergo68 🔧 `3265:0011`
+- Yushakobo Helix Beta 🔧 `3265:0000`
+- Yushakobo Helix Pico 🔧 `3265:0001`
+- yushakobo navpad 1.0 🔧 `3265:0008`
+- yushakobo navpad 1.0 with helix keyboard 🔧 `3265:0008`
+- yushakobo quick17 🔧 `3265:0006`
+- yynmt Acperience12 🔧 `04d8:ea51`
+- yynmt KagaMidget 🔧 `feed:0000`
 
-### Z (25)
+### Z (70)
 
 - Z40 Ortho `8490:2801`
 - Z60 Hotswap `8490:3c02`
 - Z60 Solder `8490:3c01`
 - Z67 Hotswap `8490:4102`
 - Z67 Solder `8490:4101`
+- Zach White DirectPins ProMicro 🔧 `feed:2320`
+- Zach White DirectPins Proton C 🔧 `feed:2321`
+- Zach White DirectPins Teensy 2.0 🔧 `feed:2322`
+- Zach White DirectPins Teensy 2.0++ 🔧 `feed:2323`
+- Zach White DirectPins Teensy LC 🔧 `feed:2325`
+- zacke.dev 5x6_split 🔧 `feed:0057`
 - ZEAL60 `5a45:0060`
 - ZEAL65 `5a45:0065`
 - Zed60 Rev.1 ✚ `4d4c:0602`
 - Zed65 Mono LED - Dolch65 `4d4c:6503`
 - Zed65 Rev.1 ✚ `4d4c:6505`
 - Zed65-Cor65 `4d4c:6504`
+- ZEN 65 RGB `36b0:3025`
+- ZEN75 `36b0:3118`
+- Zer0Pad `03a8:0001`
+- zFrontier Red Comet Big Switch 🔧 `feed:0a01`
 - zhou65_Y&R `aa96:aaad`
+- zhouqiong19840119 smallkeyboard 🔧 `7a71:736b`
 - Ziggurat `5453:0084`
 - Ziggurat `8f5d:5258`
+- zigotica z12 🔧 `7a74:0001`
+- zigotica z34 🔧 `7a74:0002`
 - Zinc `04d8:ea3b`
+- Ziptyze ZlantXL 🔧 `feed:6800`
 - ziyoulang k3 mod `5006:e002`
 - ZLABKEEB 15PAD `4154:4454`
 - ZLABKEEB 6PAD `4154:7a77`
+- zlkb IRIS65 🔧 `5a4c:4953`
 - Zodiark `f901:f902`
 - Zoom 87 `906f:0007`
+- ZOOM 98 `1ea7:cd68`
+- ZOOM LPAD `1ea7:cba0`
+- ZOOM PAD `1ea7:cb97`
 - zoom65 `806c:0005`
 - zoom65 `1ea7:8888`
+- zoom65 `806b:0004`
+- zoom65 v2.5 wireless `1ea7:ccc3`
+- zoom65 wireless `1ea7:cc65`
+- Zoom65 Wireless `1ea7:7777`
 - zoom75 `806d:0006`
+- Zoom75 Tiga `1ea7:cedd`
+- Zoom87 Wireless `1ea7:7777`
+- ZOS Keyboards ZOS 65s 🔧 `5918:0001`
+- ZSA Technology Labs ErgoDox EZ Glow 🔧 `3297:4976`
+- ZSA Technology Labs ErgoDox EZ Shine 🔧 `3297:4975`
+- ZSA Technology Labs Planck EZ 🔧 `3297:c6ce`
+- ZSA Technology Labs Planck EZ Glow 🔧 `3297:c6cf`
+- ZSA Technology Labs Voyager 🔧 `3297:1977`
+- ZTBoards After 🔧 `0927:0001`
+- ZUOYA GMK104 `320f:5055`
+- ZUOYA GMK104 `320f:5088`
+- ZUOYA GMK26 `28e9:3014`
+- ZUOYA GMK61 `36b0:3036`
+- ZUOYA GMK67 / Epomaker EK68 `05ac:024f`
+- ZUOYA GMK67 V2 `36b0:3068`
+- ZUOYA GMK67-S `320f:5055`
+- ZUOYA GMK67-S `320f:5088`
+- ZUOYA GMK87 `320f:5055`
+- ZUOYA GMK87 `320f:5088`
+- zvecr split_blackpill 🔧 `5a56:0001`
+- zvecr zv48 🔧 `5a56:0048`
 - Zwag75 `5102:0001`
 - ZX60 `404a:0001`
+- zzeneg pica40 🔧 `feed:0841`
+- zzeneg stront 🔧 `feed:0844`
